@@ -1,52 +1,52 @@
 [
   {
-    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "blurb": "**Problem:** An unpatched Cacti flaw reportedly gives remote code execution in four HTTP requests using only guest access. **Note:** thehackernews.com is blocked by this session's network policy, so the article was not read. Approach, result and glossary are left out rather than guessed. **Why it matters:** Cacti monitoring servers often sit inside networks with broad reach, and a public PoC with no patch shortens the window to act. Restrict guest access now."
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "blurb": "**Problem:** Official downloads of the Q-Dir and DesktopOK Windows utilities were reportedly compromised to deliver a Python-based remote access trojan. **Note:** The article was not read: bleepingcomputer.com answered with a bot-check page (HTTP 403). Approach, result and glossary are left out rather than guessed. **Why it matters:** This is a supply-chain attack through a trusted vendor's own download. Anyone who installed these tools recently should check their copies."
   },
   {
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "blurb": "A Microsoft Store app shipped the Vinci RAT, so a trusted Windows distribution channel was used to deliver full remote control."
+    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "blurb": "A suspected Vietnam-linked espionage campaign is hitting Southeast Asian targets tied to the South China Sea dispute."
   },
   {
-    "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-    "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-    "blurb": "NFS2ROOT is a new Linux privilege-escalation path through NFS to root. Check servers that export or mount NFS shares."
+    "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+    "blurb": "Researchers report 'God Mode' flaws in border-control systems, where one bug could give attackers full control of critical checkpoints."
   },
   {
-    "title": "The Witcher 3's new patch adds 40 cross-platform mods, fixes plenty of game-breaking bugs and \"various lighting issues\"",
-    "link": "https://www.eurogamer.net/the-witcher-3-patch-40-mods-bugs",
-    "blurb": "The Witcher 3 patch adds 40 cross-platform mods and fixes game-breaking bugs, extending mod support to consoles."
+    "title": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations",
+    "link": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
+    "blurb": "Fatshark released official tools for custom levels, models and animations in Vermintide 2, a big expansion of what modders can build."
   },
   {
-    "title": "Rockstar Games employees vote against union recognition",
-    "link": "https://www.eurogamer.net/rockstar-games-employees-vote-against-union-recognition",
-    "blurb": "75% of Rockstar staff voted against union recognition. It was a landmark test for organised labour at a AAA studio."
+    "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+    "link": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+    "blurb": "Hello Games says its QSSR upscaling upgrade makes No Man's Sky on PS5 look \"night and day\" better, an example of engine work after launch."
   },
   {
-    "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-    "link": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
-    "blurb": "Hera imaged a stadium-sized crater left by the DART impact, giving measured data on how well asteroid deflection works."
+    "title": "New research establishes fundamental complexity limit for quantum circuit optimization",
+    "link": "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html",
+    "blurb": "**Problem:** New research reportedly sets a basic complexity limit on how well quantum circuits can be optimized. **Note:** The article was not read: phys.org answered with a bot-check page. Approach, result and glossary are left out rather than guessed. **Why it matters:** If optimal circuit simplification is provably hard, compilers have to rely on heuristics. That caps how much overhead tooling can remove on near-term hardware."
   },
   {
-    "title": "Denisovan remains and an unknown archaic human lineage discovered in southern China",
-    "link": "https://phys.org/news/2026-11-denisovan-unknown-archaic-human-lineage.html",
-    "blurb": "Fossils from southern China include Denisovan remains and a previously unknown archaic human lineage."
+    "title": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail",
+    "link": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html",
+    "blurb": "The Event Horizon Telescope imaged the shape and motion of a black hole's jet in extreme detail, giving direct data on how jets form."
   },
   {
-    "title": "Painting 1990s anime scenes in Python",
-    "link": "https://www.fofr.ai/greenhouse-after-the-typhoon",
-    "blurb": "**Problem:** Recreating the look of a 1990s anime background painting with Python code. **Note:** www.fofr.ai is blocked by this session's network policy, so the writeup was not read. Approach, result and glossary are left out rather than guessed. **Why it matters:** a documented procedural-art build. It is worth reading in full once the host is allowed."
+    "title": "FARTing Packets Over the Mountains with LinHT SDR",
+    "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+    "blurb": "A documented SDR build on LinHT that sends packet data across mountain terrain."
   },
   {
-    "title": "How to Make a Nixie Tube",
-    "link": "https://hackaday.com/2026/11/27/how-to-make-a-nixie-tube/",
-    "blurb": "A documented build of a Nixie tube from scratch: glasswork, electrodes and gas fill."
+    "title": "Robot Jellyfish Swims On Solar Power",
+    "link": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
+    "blurb": "A solar-powered robot jellyfish that swims, with the build written up on Hackaday."
   },
   {
-    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "link": "https://tabernet.es/",
-    "blurb": "Tabernetes is a Kubernetes cluster that uses browser tabs as nodes, an odd but working distributed-systems build."
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "link": "https://tinysfo.com/",
+    "blurb": "A small live replica of SFO airport, built and shared as a Show HN."
   }
 ]
