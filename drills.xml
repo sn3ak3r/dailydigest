@@ -1,34 +1,34 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-11-28: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-11-28
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-11-29: crackme</title><link></link><description># Crackme: count the loops (Windows x64, arg in ecx)
 
-Target: Windows x86-64 (unsigned arg in `ecx`; return in `eax`).
+`ecx` holds an unsigned 32-bit number `x`.
 
-Reverse this function to equivalent C. Two new things here: `shr` drops a bit into the carry flag, and `adc` (&quot;add with carry&quot;) adds that flag back in.
-
-```asm
-mystery:
-    mov     eax, ecx
-    shr     eax, 1           ; CF = the bit shifted out (old bit 0)
-    adc     eax, 0           ; eax = eax + 0 + CF
+```
+check:
+    test   ecx, ecx      ; is x zero?
+    jz     fail          ; reject x = 0
+    xor    eax, eax      ; eax = 0
+again:
+    add    eax, 7        ; eax += 7
+    dec    ecx           ; ecx -= 1, sets ZF when it hits 0
+    jnz    again         ; loop until ecx reaches 0
+    cmp    eax, 54h      ; 54h = 84
+    jne    fail
+    mov    eax, 1
+    ret
+fail:
+    xor    eax, eax
     ret
 ```
 
-What does it return for 7, 8 and 0xFFFFFFFF?
+What value of `x` makes `check` return 1?
+
+Hint: `ecx` here is a counter. Work out how many times the body runs.
 
 ---
 
-## Answer
+**Answer:** `x = 12` (0Ch)
 
-```c
-unsigned mystery(unsigned x) {
-    return (x &gt;&gt; 1) + (x &amp; 1);   // x / 2, rounding halves up
-}
-```
-
-Results: 4, 4 and 0x80000000.
-
-## Explanation
-
-- The last bit a shift pushes out lands in CF. For `shr eax, 1` that&#x27;s the old bit 0, so CF = 1 exactly when x is odd.
-- `adc eax, 0` adds nothing except the carry, so odd inputs get +1: 7 → 3 + 1 = 4, 8 → 4 + 0 = 4.
-- It&#x27;s the same as `(x + 1) / 2` but can&#x27;t overflow. For 0xFFFFFFFF, `x + 1` wraps to 0, while this gives 0x7FFFFFFF + 1 = 0x80000000.
-</description><guid isPermaLink='false'>2026-11-28</guid><pubDate>Sat, 28 Nov 2026 02:31:01 +0000</pubDate></item></channel></rss>
+1. `dec ecx` / `jnz again` is a countdown loop: the body runs once per unit of `x`, stopping when `ecx` reaches 0. So `eax = 7 * x`.
+2. 84 / 7 = 12. The loop is just multiplication done by repeated adding.
+3. The `test`/`jz` guard matters: with x = 0, the first `dec` wraps ecx to 0FFFFFFFFh and the loop runs 2^32 times (eax wraps back to 0), so the guard blocks that case.
+</description><guid isPermaLink='false'>2026-11-29</guid><pubDate>Sun, 29 Nov 2026 02:31:41 +0000</pubDate></item></channel></rss>

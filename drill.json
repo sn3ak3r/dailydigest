@@ -1,8 +1,8 @@
 [
  {
-  "title": "Assembly Drill 2026-11-28: reverse-function",
-  "guid": "2026-11-28",
-  "blurb": "# Reverse-a-function drill \u2014 2026-11-28\n\nTarget: Windows x86-64 (unsigned arg in `ecx`; return in `eax`).\n\nReverse this function to equivalent C. Two new things here: `shr` drops a bit into the carry flag, and `adc` (\"add with carry\") adds that flag back in.\n\n```asm\nmystery:\n    mov     eax, ecx\n    shr     eax, 1           ; CF = the bit shifted out (old bit 0)\n    adc     eax, 0           ; eax = eax + 0 + CF\n    ret\n```\n\nWhat does it return for 7, 8 and 0xFFFFFFFF?\n\n---\n\n## Answer\n\n```c\nunsigned mystery(unsigned x) {\n    return (x >> 1) + (x & 1);   // x / 2, rounding halves up\n}\n```\n\nResults: 4, 4 and 0x80000000.\n\n## Explanation\n\n- The last bit a shift pushes out lands in CF. For `shr eax, 1` that's the old bit 0, so CF = 1 exactly when x is odd.\n- `adc eax, 0` adds nothing except the carry, so odd inputs get +1: 7 \u2192 3 + 1 = 4, 8 \u2192 4 + 0 = 4.\n- It's the same as `(x + 1) / 2` but can't overflow. For 0xFFFFFFFF, `x + 1` wraps to 0, while this gives 0x7FFFFFFF + 1 = 0x80000000.\n",
+  "title": "Assembly Drill 2026-11-29: crackme",
+  "guid": "2026-11-29",
+  "blurb": "# Crackme: count the loops (Windows x64, arg in ecx)\n\n`ecx` holds an unsigned 32-bit number `x`.\n\n```\ncheck:\n    test   ecx, ecx      ; is x zero?\n    jz     fail          ; reject x = 0\n    xor    eax, eax      ; eax = 0\nagain:\n    add    eax, 7        ; eax += 7\n    dec    ecx           ; ecx -= 1, sets ZF when it hits 0\n    jnz    again         ; loop until ecx reaches 0\n    cmp    eax, 54h      ; 54h = 84\n    jne    fail\n    mov    eax, 1\n    ret\nfail:\n    xor    eax, eax\n    ret\n```\n\nWhat value of `x` makes `check` return 1?\n\nHint: `ecx` here is a counter. Work out how many times the body runs.\n\n---\n\n**Answer:** `x = 12` (0Ch)\n\n1. `dec ecx` / `jnz again` is a countdown loop: the body runs once per unit of `x`, stopping when `ecx` reaches 0. So `eax = 7 * x`.\n2. 84 / 7 = 12. The loop is just multiplication done by repeated adding.\n3. The `test`/`jz` guard matters: with x = 0, the first `dec` wraps ecx to 0FFFFFFFFh and the loop runs 2^32 times (eax wraps back to 0), so the guard blocks that case.\n",
   "link": ""
  }
 ]
