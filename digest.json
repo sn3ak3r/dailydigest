@@ -1,52 +1,42 @@
 [
   {
-    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "blurb": "**Problem:** Official downloads of the Q-Dir and DesktopOK Windows utilities were reportedly compromised to deliver a Python-based remote access trojan. **Note:** The article was not read: bleepingcomputer.com answered with a bot-check page (HTTP 403). Approach, result and glossary are left out rather than guessed. **Why it matters:** This is a supply-chain attack through a trusted vendor's own download. Anyone who installed these tools recently should check their copies."
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "blurb": "pCloud's password manager saw a cyber attack that exposed email addresses and drove login attempts. Few technical details are public so far."
   },
   {
-    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "blurb": "A suspected Vietnam-linked espionage campaign is hitting Southeast Asian targets tied to the South China Sea dispute."
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "blurb": "College Board confirmed a breach that followed unauthorized password changes, which suggests the attackers took over accounts."
   },
   {
-    "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-    "blurb": "Researchers report 'God Mode' flaws in border-control systems, where one bug could give attackers full control of critical checkpoints."
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "blurb": "New Balance Japan reported a breach of 3.7 million customer records. It is a big exposure, but no technical detail has been released."
   },
   {
-    "title": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations",
-    "link": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-    "blurb": "Fatshark released official tools for custom levels, models and animations in Vermintide 2, a big expansion of what modders can build."
+    "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+    "blurb": "Rockstar says it rewrote GTA 6's vehicle simulation from scratch, which is why flying planes is now harder. This is real engine work in a major release."
   },
   {
-    "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
-    "link": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-    "blurb": "Hello Games says its QSSR upscaling upgrade makes No Man's Sky on PS5 look \"night and day\" better, an example of engine work after launch."
+    "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
+    "link": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+    "blurb": "Team Cherry is publishing a puzzle game about a mystery involving plants across a whole planet. It is made by the voice actor for Hornet in Silksong."
   },
   {
-    "title": "New research establishes fundamental complexity limit for quantum circuit optimization",
-    "link": "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html",
-    "blurb": "**Problem:** New research reportedly sets a basic complexity limit on how well quantum circuits can be optimized. **Note:** The article was not read: phys.org answered with a bot-check page. Approach, result and glossary are left out rather than guessed. **Why it matters:** If optimal circuit simplification is provably hard, compilers have to rely on heuristics. That caps how much overhead tooling can remove on near-term hardware."
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "link": "https://github.com/abedegno/borland-reborn",
+    "blurb": "**Problem:** Borland's classic DOS compilers survive only as binaries. Their source code was never released.\n\n**Note:** The repository was not read because github.com is blocked by this session's network policy. Approach, result and glossary are left out rather than guessed.\n\n**Why it matters:** The project reportedly rebuilds the compilers from their own binaries. That would make historic toolchains possible to study, build and maintain again."
   },
   {
-    "title": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail",
-    "link": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html",
-    "blurb": "The Event Horizon Telescope imaged the shape and motion of a black hole's jet in extreme detail, giving direct data on how jets form."
+    "title": "Z2RAM: a Layered, Twin Take on Single-Transistor DRAM",
+    "link": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/",
+    "blurb": "**Problem:** A normal DRAM cell needs a capacitor, and capacitors get harder to make as cells shrink. DRAM also loses its charge, so it has to be refreshed all the time.\n\n**Approach:** Nagare Labs' experimental Z2RAM drops the capacitor. A pair of transistors writes the charge and reads it back without erasing it, and the cells are meant to be stacked in many layers.\n\n**Result:** No figures for density, retention or speed have been published. The design still has stability problems and remains in R&D.\n\n**Why it matters:** If it works, it would give SRAM-like speed at DRAM-like density, possibly without refresh.\n\n**Glossary:** *1T-1C* — the usual one-transistor, one-capacitor cell. *Floating body* — charge held inside the transistor itself. *Non-destructive read* — reading a value does not wipe it. *Refresh* — rewriting cells periodically so the data is not lost."
   },
   {
-    "title": "FARTing Packets Over the Mountains with LinHT SDR",
-    "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
-    "blurb": "A documented SDR build on LinHT that sends packet data across mountain terrain."
-  },
-  {
-    "title": "Robot Jellyfish Swims On Solar Power",
-    "link": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
-    "blurb": "A solar-powered robot jellyfish that swims, with the build written up on Hackaday."
-  },
-  {
-    "title": "Show HN: I made a tiny live replica of SFO",
-    "link": "https://tinysfo.com/",
-    "blurb": "A small live replica of SFO airport, built and shared as a Show HN."
+    "title": "Building an Interferometer with a Single Laser Diode",
+    "link": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
+    "blurb": "A documented build of an interferometer that uses a single laser diode as both the light source and the detector."
   }
 ]
