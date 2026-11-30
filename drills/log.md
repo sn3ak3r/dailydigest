@@ -106,3 +106,4 @@
 2026-11-27 | decode-instruction | Group-1 opcode 81 /4 id AND r/m32,imm32 full 4-byte immediate vs 83 sign-extended imm8 range -128..127, little-endian imm32, & 0xFFF page-offset mask
 2026-11-28 | reverse-function | shr shifts the dropped bit into CF, adc reg,0 adds the carry back, (x>>1)+(x&1) round-half-up halving, overflow-free (x+1)/2 at UINT_MAX
 2026-11-29 | crackme | dec/jnz countdown loop with ecx as loop counter, repeated add as multiplication (eax = 7*x), test/jz zero guard against dec wrapping 0 to 0FFFFFFFFh (2^32 iterations)
+2026-11-30 | decode-instruction | XCHG r/m32,r32 opcode 87 /r, mod=00 [rdx] no-disp ModRM, operand swap returning old value, implicit LOCK with memory operand (no F0 needed), spinlock acquire / InterlockedExchange
