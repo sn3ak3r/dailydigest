@@ -1,47 +1,52 @@
 [
   {
-    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-    "blurb": "A model backdoor that only fires on certain hardware would slip past testing done on other machines."
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "blurb": "**Problem:** A new Windows spyware family, Protopterus, targets relatives of Azerbaijani political prisoners.\n\n**Note:** thehackernews.com is blocked by this session's network policy, so the article was not read. Approach, result and glossary are left out rather than guessed. Why it matters: it is targeted surveillance of civil society, which is usually state-linked."
   },
   {
-    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-    "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-    "blurb": "Code execution on a package registry puts every downstream Ruby install at risk. This is a supply-chain issue at its root."
+    "title": "TraceLift: Execution-Distilled Binary Deobfuscation via Temporal Waypoint Repair and Two-Link Verification",
+    "link": "https://arxiv.org/abs/2611.38722",
+    "blurb": "**Problem:** Obfuscated binaries hide their logic behind junk code and indirection, which slows reverse engineers down.\n\n**Note:** arxiv.org is blocked by this session's network policy, so the paper was not read. The title says it recovers clean code from execution traces (\"temporal waypoint repair\") and checks the result in two steps (\"two-link verification\"). Approach details, results and glossary are left out rather than guessed."
   },
   {
-    "title": "LADA: Reverse Engineering Registers through Layout and Dataflow Analysis",
-    "link": "https://arxiv.org/abs/2611.35191",
-    "blurb": "Problem: Firmware talks to hardware through memory-mapped registers, and these are often undocumented. Reverse engineers have to work out what each register does before they can analyze or emulate the device.\n\nNote: arxiv.org is blocked by this session's network policy, so the paper was not read. Approach, result and glossary are left out rather than guessed.\n\nWhy it matters (from the title): The paper proposes recovering register meaning automatically, from how registers are laid out and how data flows through them. That would speed up firmware RE and the work of building device emulators."
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "blurb": "An 18-year-old firmware bug that bypasses Secure Boot breaks the trust chain before the OS even loads."
   },
   {
-    "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
-    "link": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
-    "blurb": "A major RTS release, and PC Gamer calls it the genre's best in over a decade."
+    "title": "\"Human developers should be at the forefront of software development\": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions",
+    "link": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+    "blurb": "A major indie engine is setting rules for AI-written code. Other engines and studios may follow."
   },
   {
-    "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff",
-    "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-    "blurb": "A rare look at how much animation work goes into a simple-looking feature: two characters holding many kinds of objects."
+    "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
+    "link": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
+    "blurb": "Next Fest is a key launch channel for indies, and the cancellation hints that Steam's submission backlog is overwhelming review."
   },
   {
-    "title": "Does Behavior Emerge From Beyond the Physical World?",
-    "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-    "blurb": "Quanta looks at where behavior comes from. This was the only science item that passed the filter, and it may be more essay than result."
+    "title": "Making cement in seconds just needs a really big microwave",
+    "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+    "blurb": "Microwave-driven cement production in seconds could cut the energy and CO2 of one of the dirtiest industries."
   },
   {
-    "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-    "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-    "blurb": "Problem: CDN77 traced unexpected TCP throughput limits on its nginx servers to behavior inside the Linux kernel.\n\nNote: www.cdn77.com is blocked by this session's network policy, so the post was not read. Approach, result and glossary are left out rather than guessed.\n\nWhy it matters (from the title/URL): The writeup appears to end in an upstream Linux contribution. Hidden throttling in the kernel's network stack would affect any busy server, not just CDN77's."
+    "title": "Earth just spent a full week above 2° C of warming for the first time",
+    "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+    "blurb": "The first full week above 2 °C is a milestone that the climate targets were meant to prevent."
   },
   {
-    "title": "A Better UTF-8 Automaton",
-    "link": "https://orlp.net/blog/utf8-dfa/",
-    "blurb": "A redesigned state machine for decoding UTF-8. UTF-8 decoding sits on the hot path of almost all text processing."
+    "title": "A 3D Printed Microscope Stage For Accurate Motion",
+    "link": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
+    "blurb": "A documented build of a cheap, precise 3D-printed motion stage for microscopy."
   },
   {
-    "title": "Ship Tracking On The Commodore 128",
-    "link": "https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/",
-    "blurb": "A documented build that turns a Commodore 128 into a live ship tracker."
+    "title": "Air Quality Monitor Runs For Months On Batteries",
+    "link": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/",
+    "blurb": "A low-power sensor build. Months on batteries shows careful power budgeting."
+  },
+  {
+    "title": "A design for a mechanical computer",
+    "link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+    "blurb": "A written-up design for a working mechanical computer, built from first principles."
   }
 ]
