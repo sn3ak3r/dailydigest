@@ -108,3 +108,4 @@
 2026-11-29 | crackme | dec/jnz countdown loop with ecx as loop counter, repeated add as multiplication (eax = 7*x), test/jz zero guard against dec wrapping 0 to 0FFFFFFFFh (2^32 iterations)
 2026-11-30 | decode-instruction | XCHG r/m32,r32 opcode 87 /r, mod=00 [rdx] no-disp ModRM, operand swap returning old value, implicit LOCK with memory operand (no F0 needed), spinlock acquire / InterlockedExchange
 2026-12-01 | reverse-function | x & -x isolate lowest set bit, neg as ~x+1 flipping bits above the lowest 1, mov/neg/and on the same value, contrast with x & (x-1), BMI1 blsi
+2026-12-02 | crackme | popcnt population count (F3 0F B8 /r), counting 1 bits as a constraint, shr 4 discarding the low nibble, combining popcnt with a high-bits match to force unknown low bits to zero
