@@ -1,52 +1,52 @@
 [
   {
-    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "blurb": "**Problem:** A new Windows spyware family, Protopterus, targets relatives of Azerbaijani political prisoners.\n\n**Note:** thehackernews.com is blocked by this session's network policy, so the article was not read. Approach, result and glossary are left out rather than guessed. Why it matters: it is targeted surveillance of civil society, which is usually state-linked."
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "blurb": "A malicious USB device getting root on Linux with no login makes physical access a full compromise."
   },
   {
-    "title": "TraceLift: Execution-Distilled Binary Deobfuscation via Temporal Waypoint Repair and Two-Link Verification",
-    "link": "https://arxiv.org/abs/2611.38722",
-    "blurb": "**Problem:** Obfuscated binaries hide their logic behind junk code and indirection, which slows reverse engineers down.\n\n**Note:** arxiv.org is blocked by this session's network policy, so the paper was not read. The title says it recovers clean code from execution traces (\"temporal waypoint repair\") and checks the result in two steps (\"two-link verification\"). Approach details, results and glossary are left out rather than guessed."
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "blurb": "Microsoft's write-up shows AI-assisted intrusion moving from first access to three servers in 13 minutes."
   },
   {
-    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "blurb": "An 18-year-old firmware bug that bypasses Secure Boot breaks the trust chain before the OS even loads."
+    "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
+    "link": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
+    "blurb": "Fortnite's anti-cheat running on Linux removes one of the biggest blockers to gaming on SteamOS and Linux."
   },
   {
-    "title": "\"Human developers should be at the forefront of software development\": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions",
-    "link": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
-    "blurb": "A major indie engine is setting rules for AI-written code. Other engines and studios may follow."
+    "title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
+    "link": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
+    "blurb": "A notable remaster of the stealth classic, with a new campaign that reviewers call the main draw."
   },
   {
-    "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
-    "link": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
-    "blurb": "Next Fest is a key launch channel for indies, and the cancellation hints that Steam's submission backlog is overwhelming review."
+    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+    "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+    "blurb": "A counterexample settles an open fairness question in mathematics. It is a proven result, not a claim."
   },
   {
-    "title": "Making cement in seconds just needs a really big microwave",
-    "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-    "blurb": "Microwave-driven cement production in seconds could cut the energy and CO2 of one of the dirtiest industries."
+    "title": "How new materials can beat copper for internal chip wiring",
+    "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+    "blurb": "Nanowires that conduct better as they get thinner could replace copper as chip wiring keeps shrinking."
   },
   {
-    "title": "Earth just spent a full week above 2° C of warming for the first time",
-    "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
-    "blurb": "The first full week above 2 °C is a milestone that the climate targets were meant to prevent."
+    "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
+    "link": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
+    "blurb": "A documented $10 microcontroller build that emulates 15+ classic systems shows how far cheap MCUs go."
   },
   {
-    "title": "A 3D Printed Microscope Stage For Accurate Motion",
-    "link": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
-    "blurb": "A documented build of a cheap, precise 3D-printed motion stage for microscopy."
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "link": "https://8e9f.github.io/amber_eye/",
+    "blurb": "A documented Slay the Spire AI engine approaching top-level play, a full game-AI build log."
   },
   {
-    "title": "Air Quality Monitor Runs For Months On Batteries",
-    "link": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/",
-    "blurb": "A low-power sensor build. Months on batteries shows careful power budgeting."
+    "title": "Pushan: Trace-Free Deobfuscation of Virtualization-Obfuscated Binaries",
+    "link": "https://arxiv.org/abs/2603.18355",
+    "blurb": "**Problem:** Virtualization obfuscation hides a program's logic inside a custom bytecode run by an embedded interpreter, which is among the hardest protections to reverse.\n\n**Approach:** Per the title, Pushan recovers the original logic without first recording execution traces.\n\n**Note:** arxiv.org is blocked by this session's network policy, so the paper was not read. Result is left out rather than guessed.\n\n**Why it matters:** Trace-free means no need to run possibly hostile samples. That matters for malware analysts facing VMProtect-style packers.\n\n**Glossary:** *Virtualization obfuscation:* code turned into private bytecode for a built-in VM. *Deobfuscation:* recovering readable logic from protected code."
   },
   {
-    "title": "A design for a mechanical computer",
-    "link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
-    "blurb": "A written-up design for a working mechanical computer, built from first principles."
+    "title": "Implementing 128-bit atomics in Cranelift",
+    "link": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+    "blurb": "A compiler-internals write-up on adding 128-bit atomics to Cranelift."
   }
 ]
