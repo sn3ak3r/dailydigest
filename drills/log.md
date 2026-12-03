@@ -109,3 +109,4 @@
 2026-11-30 | decode-instruction | XCHG r/m32,r32 opcode 87 /r, mod=00 [rdx] no-disp ModRM, operand swap returning old value, implicit LOCK with memory operand (no F0 needed), spinlock acquire / InterlockedExchange
 2026-12-01 | reverse-function | x & -x isolate lowest set bit, neg as ~x+1 flipping bits above the lowest 1, mov/neg/and on the same value, contrast with x & (x-1), BMI1 blsi
 2026-12-02 | crackme | popcnt population count (F3 0F B8 /r), counting 1 bits as a constraint, shr 4 discarding the low nibble, combining popcnt with a high-bits match to force unknown low bits to zero
+2026-12-03 | decode-instruction | Group-3 opcode F7 /7 IDIV r/m64 (vs /6 DIV), REX.W, register-direct ModRM F9, 128-bit rdx:rax dividend, cqo (48 99) sign-extension setup vs xor edx,edx for unsigned, quotient in rax / remainder in rdx, truncation toward zero, #DE on /0 or INT64_MIN/-1
