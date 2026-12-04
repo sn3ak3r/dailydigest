@@ -1,22 +1,36 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-03: decode-instruction</title><link></link><description># Decode-one-instruction drill — 2026-12-03
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-04: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-04
 
-Target: Windows x86-64.
+Target: Windows x86-64 (unsigned args in `ecx` and `edx`; return in `eax`).
 
-A function computing `a / b` and `a % b` on signed 64-bit values has `rax` = -7 and `rcx` = 2. The previous instruction was `cqo` (`48 99`), which copies the sign bit of rax into every bit of rdx, so `rdx` = -1 (all ones). Next comes:
+Reverse this function to equivalent C. You&#x27;ve met every instruction here; the trick is how they combine.
 
+```asm
+mystery:
+    mov     eax, ecx
+    and     eax, edx     ; eax = a &amp; b
+    xor     ecx, edx     ; ecx = a ^ b
+    shr     ecx, 1       ; ecx = (a ^ b) &gt;&gt; 1
+    add     eax, ecx
+    ret
 ```
-48 F7 F9
-```
 
-Decode it. What are `rax` and `rdx` afterwards? Why did the compiler need that `cqo` first?
+What does it return for (6, 10), (7, 4) and (0xFFFFFFFF, 0xFFFFFFFF)? Why not just write the obvious one-liner?
 
 ---
 
 ## Answer
 
-`idiv rcx`. Afterwards `rax` = **-3** (the quotient) and `rdx` = **-1** (the remainder). In C: `q = a / b; r = a % b;`.
+```c
+unsigned mystery(unsigned a, unsigned b) {
+    return (a &amp; b) + ((a ^ b) &gt;&gt; 1);   // floor((a + b) / 2), no overflow
+}
+```
 
-- `48` is REX.W (64-bit operands). `F7` is the Group-3 opcode, where the ModRM reg field picks the operation. ModRM `F9` = `11 111 001`: mod=11 means register-direct, reg=111 is /7 = IDIV (/6 is unsigned DIV), and rm=001 is rcx.
-- IDIV divides the 128-bit value rdx:rax by its operand. That&#x27;s why `cqo` sign-extends rax into rdx first: if rdx still held leftover junk, the dividend would be wrong. (For unsigned DIV, the compiler zeroes rdx with `xor edx, edx` instead.)
-- IDIV rounds toward zero, the same as C, so -7/2 = -3 and the remainder takes the dividend&#x27;s sign. An arithmetic shift right (SAR, from the Nov 21 drill) rounds toward -inf instead and would give -4. Dividing by 0, or INT64_MIN by -1, raises a #DE divide-error exception.
-</description><guid isPermaLink='false'>2026-12-03</guid><pubDate>Thu, 03 Dec 2026 02:31:46 +0000</pubDate></item></channel></rss>
+Results: 8, 5 and 0xFFFFFFFF.
+
+## Explanation
+
+- Adding is &quot;XOR plus carries&quot;: a + b = (a ^ b) + 2*(a &amp; b). Bits that are 1 in both inputs (`a &amp; b`) count twice, and bits that are 1 in only one (`a ^ b`) count once. Halving gives (a &amp; b) + (a ^ b)/2.
+- Check (6, 10): `0110 &amp; 1010` = 2, `0110 ^ 1010` = 12, 12 &gt;&gt; 1 = 6, so 2 + 6 = 8. Check (7, 4): 4 + (3 &gt;&gt; 1) = 5 = floor(11/2).
+- The naive `(a + b) / 2` wraps when a + b passes 2^32: for two 0xFFFFFFFF inputs it returns 0x7FFFFFFF. This version never forms the full sum, so it can&#x27;t overflow.
+</description><guid isPermaLink='false'>2026-12-04</guid><pubDate>Fri, 04 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
