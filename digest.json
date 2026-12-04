@@ -1,52 +1,52 @@
 [
   {
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "blurb": "A malicious USB device getting root on Linux with no login makes physical access a full compromise."
+    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+    "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+    "blurb": "**Problem:** Talos found an exposed server of the threat actor UAT-10147 holding 6,360 files (~15GB): target lists, exploits, logs, web shells. Too much to read by hand.\n\n**Approach:** Scripts first hashed, deduplicated and linked each exploit to its output log, shrinking 15GB to a ~1MB summary. LLMs then built timelines from it, and analysts checked each claim against the raw files.\n\n**Result:** 656,857 scanned targets, 209 files likely AI-written, and few confirmed compromises. One chain hit a Vietnamese government ArcGIS server. A 512-bit RSA factoring attempt stalled when a tool lacked execute permission.\n\n**Why it matters:** LLMs sped up description and diagnosis. Guessing intent still needed people.\n\n**Glossary:** *Open directory:* a server listing its files publicly. *GNFS:* the standard algorithm for factoring big numbers."
   },
   {
-    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-    "blurb": "Microsoft's write-up shows AI-assisted intrusion moving from first access to three servers in 13 minutes."
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "blurb": "A firewall bypass in Linux's IPv6 handling that went unnoticed for 21 years affects many hosts."
   },
   {
-    "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
-    "link": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
-    "blurb": "Fortnite's anti-cheat running on Linux removes one of the biggest blockers to gaming on SteamOS and Linux."
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "blurb": "The malware hides its payload behind the package's dependencies, which slips past single-package scanners."
   },
   {
-    "title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
-    "link": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
-    "blurb": "A notable remaster of the stealth classic, with a new campaign that reviewers call the main draw."
+    "title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
+    "link": "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
+    "blurb": "Larian's engine-side upgrades to mocap, lighting and crowds for Divinity, compared directly with Baldur's Gate 3."
   },
   {
-    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-    "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-    "blurb": "A counterexample settles an open fairness question in mathematics. It is a proven result, not a claim."
+    "title": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch",
+    "link": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
+    "blurb": "A small studio puts a dollar figure on Steam's approval backlog: more than $80k of debt from a delayed launch."
   },
   {
-    "title": "How new materials can beat copper for internal chip wiring",
-    "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-    "blurb": "Nanowires that conduct better as they get thinner could replace copper as chip wiring keeps shrinking."
+    "title": "Earth's first major rise in oxygen may have left traces in modern proteins",
+    "link": "https://phys.org/news/2026-12-earth-major-oxygen-left-modern.html",
+    "blurb": "Traces of the first big rise in oxygen may still be visible in the proteins of living organisms."
   },
   {
-    "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
-    "link": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
-    "blurb": "A documented $10 microcontroller build that emulates 15+ classic systems shows how far cheap MCUs go."
+    "title": "Researchers engineer giant atom that reshapes how light and matter interact",
+    "link": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
+    "blurb": "An engineered 'giant atom' couples to light in ways ordinary atoms cannot, which may help quantum devices."
   },
   {
-    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-    "link": "https://8e9f.github.io/amber_eye/",
-    "blurb": "A documented Slay the Spire AI engine approaching top-level play, a full game-AI build log."
+    "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+    "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+    "blurb": "**Problem:** Holding one billion simultaneous network connections on a single laptop. That is a thousand times the classic C10K target, and it hits kernel and memory limits.\n\n**Approach / Result:** Not available. The author's site is blocked by this session's network policy, so the write-up was not read. Details are left out rather than guessed.\n\n**Why it matters:** A documented C1B build shows where per-connection memory and kernel overhead really go.\n\n**Glossary:** *C10K/C1B:* the 10-thousand and 1-billion concurrent connection challenges."
   },
   {
-    "title": "Pushan: Trace-Free Deobfuscation of Virtualization-Obfuscated Binaries",
-    "link": "https://arxiv.org/abs/2603.18355",
-    "blurb": "**Problem:** Virtualization obfuscation hides a program's logic inside a custom bytecode run by an embedded interpreter, which is among the hardest protections to reverse.\n\n**Approach:** Per the title, Pushan recovers the original logic without first recording execution traces.\n\n**Note:** arxiv.org is blocked by this session's network policy, so the paper was not read. Result is left out rather than guessed.\n\n**Why it matters:** Trace-free means no need to run possibly hostile samples. That matters for malware analysts facing VMProtect-style packers.\n\n**Glossary:** *Virtualization obfuscation:* code turned into private bytecode for a built-in VM. *Deobfuscation:* recovering readable logic from protected code."
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "blurb": "A documented build running the unmodified 748B-parameter DeepSeek model on a single consumer GPU."
   },
   {
-    "title": "Implementing 128-bit atomics in Cranelift",
-    "link": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
-    "blurb": "A compiler-internals write-up on adding 128-bit atomics to Cranelift."
+    "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+    "link": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+    "blurb": "A clock build pairing vintage VFD tubes with period logic ICs, with the circuit documented."
   }
 ]
