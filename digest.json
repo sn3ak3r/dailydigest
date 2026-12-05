@@ -1,52 +1,52 @@
 [
   {
-    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-    "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-    "blurb": "**Problem:** Talos found an exposed server of the threat actor UAT-10147 holding 6,360 files (~15GB): target lists, exploits, logs, web shells. Too much to read by hand.\n\n**Approach:** Scripts first hashed, deduplicated and linked each exploit to its output log, shrinking 15GB to a ~1MB summary. LLMs then built timelines from it, and analysts checked each claim against the raw files.\n\n**Result:** 656,857 scanned targets, 209 files likely AI-written, and few confirmed compromises. One chain hit a Vietnamese government ArcGIS server. A 512-bit RSA factoring attempt stalled when a tool lacked execute permission.\n\n**Why it matters:** LLMs sped up description and diagnosis. Guessing intent still needed people.\n\n**Glossary:** *Open directory:* a server listing its files publicly. *GNFS:* the standard algorithm for factoring big numbers."
+    "title": "From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries",
+    "link": "https://arxiv.org/abs/2612.05213",
+    "blurb": "**Not digested:** arxiv.org was blocked by this session's network policy (proxy 403), so the paper could not be read. No other URL was fetched, per run rules. Title only: From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries. Re-run with arxiv.org allowed for a full digest."
   },
   {
-    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "blurb": "A firewall bypass in Linux's IPv6 handling that went unnoticed for 21 years affects many hosts."
+    "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+    "link": "https://arxiv.org/abs/2612.04546",
+    "blurb": "**Not digested:** arxiv.org was blocked by this session's network policy (proxy 403), so the paper could not be read. No other URL was fetched, per run rules. Title only: Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents. Re-run with arxiv.org allowed for a full digest."
   },
   {
-    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-    "blurb": "The malware hides its payload behind the package's dependencies, which slips past single-package scanners."
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "blurb": "A 52-command spy plugin targets Russia and Belarus; the write-up details the backdoor's plugin design."
   },
   {
-    "title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
-    "link": "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
-    "blurb": "Larian's engine-side upgrades to mocap, lighting and crowds for Divinity, compared directly with Baldur's Gate 3."
+    "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+    "link": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+    "blurb": "How an audio check caught a sound that could have drawn a Silent Hill copyright claim before the Thief remaster shipped."
   },
   {
-    "title": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch",
-    "link": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
-    "blurb": "A small studio puts a dollar figure on Steam's approval backlog: more than $80k of debt from a delayed launch."
+    "title": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
+    "link": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+    "blurb": "AMD confirms neural rendering work to match Nvidia and explains why it backported FSR to older cards."
   },
   {
-    "title": "Earth's first major rise in oxygen may have left traces in modern proteins",
-    "link": "https://phys.org/news/2026-12-earth-major-oxygen-left-modern.html",
-    "blurb": "Traces of the first big rise in oxygen may still be visible in the proteins of living organisms."
+    "title": "Rewriting the rules on how a spin glass can form",
+    "link": "https://phys.org/news/2026-12-rewriting-glass.html",
+    "blurb": "A new result changes the conditions under which a spin glass, a disordered magnet, can form."
   },
   {
-    "title": "Researchers engineer giant atom that reshapes how light and matter interact",
-    "link": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
-    "blurb": "An engineered 'giant atom' couples to light in ways ordinary atoms cannot, which may help quantum devices."
+    "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+    "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+    "blurb": "A midpoint amplifier could get past signal loss, which currently limits how far quantum links can reach."
   },
   {
-    "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
-    "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-    "blurb": "**Problem:** Holding one billion simultaneous network connections on a single laptop. That is a thousand times the classic C10K target, and it hits kernel and memory limits.\n\n**Approach / Result:** Not available. The author's site is blocked by this session's network policy, so the write-up was not read. Details are left out rather than guessed.\n\n**Why it matters:** A documented C1B build shows where per-connection memory and kernel overhead really go.\n\n**Glossary:** *C10K/C1B:* the 10-thousand and 1-billion concurrent connection challenges."
+    "title": "A Look at the TMC2208 Stepper Driver Die",
+    "link": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
+    "blurb": "A die-level teardown of the TMC2208 stepper driver, showing how the silent-stepping chip is laid out."
   },
   {
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "blurb": "A documented build running the unmodified 748B-parameter DeepSeek model on a single consumer GPU."
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "link": "https://github.com/weavon/weavon",
+    "blurb": "A Rust rewrite of Pandoc: 99.93% compatible, 9.3 MB, 15-50x faster, and makes PDFs without TeX."
   },
   {
-    "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
-    "link": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
-    "blurb": "A clock build pairing vintage VFD tubes with period logic ICs, with the circuit documented."
+    "title": "Open Source Volumetric Capture",
+    "link": "https://ritmps.github.io/chumps/",
+    "blurb": "An open-source volumetric video capture rig, with hardware and software published."
   }
 ]
