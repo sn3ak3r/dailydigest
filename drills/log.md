@@ -111,3 +111,4 @@
 2026-12-02 | crackme | popcnt population count (F3 0F B8 /r), counting 1 bits as a constraint, shr 4 discarding the low nibble, combining popcnt with a high-bits match to force unknown low bits to zero
 2026-12-03 | decode-instruction | Group-3 opcode F7 /7 IDIV r/m64 (vs /6 DIV), REX.W, register-direct ModRM F9, 128-bit rdx:rax dividend, cqo (48 99) sign-extension setup vs xor edx,edx for unsigned, quotient in rax / remainder in rdx, truncation toward zero, #DE on /0 or INT64_MIN/-1
 2026-12-04 | reverse-function | overflow-free unsigned average (a&b)+((a^b)>>1), a+b = (a^b) + 2*(a&b) xor-as-sum-without-carry / and-as-carry decomposition, two-arg ecx/edx, naive (a+b)/2 wraparound at 2^32
+2026-12-05 | crackme | bsf bit-scan-forward (0F BC) lowest set bit index, ZF set and undefined dest on zero source with jz guard, bsf == bsr meaning exactly one set bit (power-of-two test)
