@@ -1,30 +1,22 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-05: crackme</title><link></link><description># Crackme: lowest bit meets highest bit (Windows x64, arg in ecx)
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-06: decode-instruction</title><link></link><description># Decode-one-instruction drill — 2026-12-06
 
-`ecx` holds an unsigned 32-bit number `x`. New instruction: `bsf dst, src` (&quot;bit scan forward&quot;, 0F BC /r) writes the index of the *lowest* 1 bit of `src` into `dst`. If `src` is 0 there is no 1 bit: it sets ZF and leaves `dst` undefined. You met its mirror, `bsr` (highest 1 bit), on 11-04.
+Target: Windows x86-64.
+
+A function has just read a 4-byte length field from a network packet into `ecx`. Packet headers store numbers big-endian (most significant byte first), but x86 is little-endian, so `ecx` holds `0x78563412` while the sender meant `0x12345678`. Next comes:
 
 ```
-check:
-    bsf    eax, ecx      ; eax = index of lowest 1 bit
-    jz     fail          ; x == 0 -&gt; no bits, reject
-    bsr    edx, ecx      ; edx = index of highest 1 bit
-    cmp    eax, edx
-    jne    fail          ; lowest and highest must be the same bit
-    cmp    eax, 5
-    jne    fail
-    mov    eax, 1
-    ret
-fail:
-    xor    eax, eax
-    ret
+0F C9
 ```
 
-What value of `x` makes `check` return 1?
+Decode it. What is `ecx` afterwards, and which C/Windows function does this implement?
 
 ---
 
-**Answer:** `x = 20h` (32)
+## Answer
 
-1. If the lowest 1 bit and the highest 1 bit are at the same index, there is exactly one 1 bit, so x is a power of two. `bsf == bsr` is a classic &quot;is power of two&quot; test.
-2. That single bit must be bit 5, so x = 1 &lt;&lt; 5 = 20h.
-3. The `jz` matters: on x = 0 both scans leave garbage in their destinations, which could pass the compare by accident. Compilers emit `bsf`/`tzcnt` for `_BitScanForward` / `__builtin_ctz`.
-</description><guid isPermaLink='false'>2026-12-05</guid><pubDate>Sat, 05 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
+`bswap ecx`. Afterwards `ecx` = **0x12345678**. This is `ntohl()` / `_byteswap_ulong()`: reverse the byte order of a 32-bit value.
+
+- `0F` is the two-byte escape (Oct 18). `C8`–`CF` is BSWAP with the register packed into the opcode&#x27;s low 3 bits, like push/pop (Sep 3): `C9` = `C8 + 1`, and register 1 is ecx. There is no ModRM byte.
+- BSWAP reverses the four bytes: byte 0 swaps with byte 3, byte 1 with byte 2. `78 56 34 12` becomes `12 34 56 78`. Bits inside each byte stay in order.
+- With REX.W (`48 0F C9`) it becomes `bswap rcx` and swaps all 8 bytes (`_byteswap_uint64`). For 16-bit values compilers use `rol cx, 8` instead, because BSWAP on 16-bit operands is undefined.
+</description><guid isPermaLink='false'>2026-12-06</guid><pubDate>Sun, 06 Dec 2026 02:30:46 +0000</pubDate></item></channel></rss>

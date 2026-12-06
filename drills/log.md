@@ -112,3 +112,4 @@
 2026-12-03 | decode-instruction | Group-3 opcode F7 /7 IDIV r/m64 (vs /6 DIV), REX.W, register-direct ModRM F9, 128-bit rdx:rax dividend, cqo (48 99) sign-extension setup vs xor edx,edx for unsigned, quotient in rax / remainder in rdx, truncation toward zero, #DE on /0 or INT64_MIN/-1
 2026-12-04 | reverse-function | overflow-free unsigned average (a&b)+((a^b)>>1), a+b = (a^b) + 2*(a&b) xor-as-sum-without-carry / and-as-carry decomposition, two-arg ecx/edx, naive (a+b)/2 wraparound at 2^32
 2026-12-05 | crackme | bsf bit-scan-forward (0F BC) lowest set bit index, ZF set and undefined dest on zero source with jz guard, bsf == bsr meaning exactly one set bit (power-of-two test)
+2026-12-06 | decode-instruction | BSWAP r32 opcode 0F C8+rd register-in-opcode (no ModRM), byte-order reversal big-endian to little-endian, ntohl/_byteswap_ulong, REX.W 64-bit swap, rol r16,8 for 16-bit
