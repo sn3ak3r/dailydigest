@@ -1,52 +1,42 @@
 [
   {
-    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-    "blurb": "Leaked commit history from a Chinese-speaking crew exposes 80,409 operator commands, a rare raw view of hands-on intrusion tradecraft."
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "blurb": "A honeypot turns flaws in the attackers' own ARTEX AI tooling against them, a rare documented hack-back technique."
   },
   {
-    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "blurb": "Commercial iOS spyware sat in the App Store for six months, showing App Review can miss a full surveillance implant."
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "blurb": "GL.iNet used reverse shells on customer routers during breach response, raising hard questions about vendor remote access."
   },
   {
-    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-    "blurb": "Anthropic and OpenAI confirm AI testing turned up weaknesses in internet cryptography; Chrome's P-256 distrust follows from it."
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "blurb": "CISA flags three critical PingIDM and Azure API Management flaws under active exploitation; patch identity and API gateways now."
   },
   {
-    "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
-    "link": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-    "blurb": "Profile of the small Indigenous studio behind Umurangi Generation and what it is building next."
+    "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+    "link": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+    "blurb": "Nightdive reused its System Shock 2 engine work to remaster Thief, showing how studio tooling compounds across projects."
   },
   {
-    "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-    "link": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-    "blurb": "PlayerUnknown Productions, Brendan Greene's post-PUBG studio, filed for bankruptcy and shut down in August."
+    "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+    "link": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+    "blurb": "Inkle's TR-49 builds a codebreaking puzzler around database searches, an unusual mechanic from a respected indie studio."
   },
   {
-    "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
-    "link": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
-    "blurb": "Simulations pin down what controls particle motion as a liquid cools toward the glass transition."
+    "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+    "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+    "blurb": "Not digested: allthingsembedded.blogspot.com was blocked by this session's network (DNS/proxy refusal), so the writeup could not be read. Title only: booting mainline Linux 7.1 on the $29 Cubie A7Z, including its dual 4-lane ISP and open NPU support. Allow blogspot.com for a full digest."
   },
   {
-    "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-    "link": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-    "blurb": "Gaia's new data release maps about 2 billion stars, the largest Milky Way survey so far."
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "link": "https://github.com/matu6968/open-mt7601u-fw",
+    "blurb": "Not digested: github.com/matu6968 is outside this session's GitHub scope (403), so the repo could not be read. Title only: open-source replacement firmware for MediaTek MT7601U USB Wi-Fi adapters. Re-run with that repo reachable for a full digest."
   },
   {
-    "title": "Homemade Turbopump Keeps Itself from Melting",
-    "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
-    "blurb": "A homemade rocket turbopump that cools itself so it doesn't melt, with the build documented."
-  },
-  {
-    "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-    "link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
-    "blurb": "**Not digested:** modulovalue.com was blocked by this session's network policy (proxy 403), so the page could not be read. No other URL was fetched, per run rules. Title only: ASCII Validation from 2.5 to 114 GB/s with SIMD. Re-run with modulovalue.com allowed for a full digest."
-  },
-  {
-    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "link": "https://github.com/ActionRetro/nugget-linux",
-    "blurb": "**Not digested:** github.com (repo outside this session's GitHub scope) was blocked by this session's network policy (proxy 403), so the page could not be read. No other URL was fetched, per run rules. Title only: Linux 7.3 on a stock 4 MB Macintosh Plus. Re-run with github.com (repo outside this session's GitHub scope) allowed for a full digest."
+    "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+    "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+    "blurb": "A C64 3D puzzle game squeezes every optimization trick from 1 MHz hardware, with the techniques documented."
   }
 ]
