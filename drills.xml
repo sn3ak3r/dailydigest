@@ -1,22 +1,39 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-06: decode-instruction</title><link></link><description># Decode-one-instruction drill — 2026-12-06
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-07: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-07
 
-Target: Windows x86-64.
+Target: Windows x86-64 (signed args in `ecx` and `edx`; return in `eax`).
 
-A function has just read a 4-byte length field from a network packet into `ecx`. Packet headers store numbers big-endian (most significant byte first), but x86 is little-endian, so `ecx` holds `0x78563412` while the sender meant `0x12345678`. Next comes:
+`report(int value, int flags)` is another function in the same program. Reverse this one to equivalent C:
 
+```asm
+checked_area:
+    test    ecx, ecx
+    js      .bad          ; jump if sign flag set
+    imul    ecx, edx      ; ecx = w * h
+    xor     edx, edx      ; edx = 0
+    jmp     report        ; jmp, not call!
+.bad:
+    mov     eax, -1
+    ret
 ```
-0F C9
-```
 
-Decode it. What is `ecx` afterwards, and which C/Windows function does this implement?
+What does it return for (-2, 5)? For (3, 4), who actually returns to the caller, and why is there no `ret` on that path?
 
 ---
 
 ## Answer
 
-`bswap ecx`. Afterwards `ecx` = **0x12345678**. This is `ntohl()` / `_byteswap_ulong()`: reverse the byte order of a 32-bit value.
+```c
+int checked_area(int w, int h) {
+    if (w &lt; 0) return -1;
+    return report(w * h, 0);
+}
+```
 
-- `0F` is the two-byte escape (Oct 18). `C8`–`CF` is BSWAP with the register packed into the opcode&#x27;s low 3 bits, like push/pop (Sep 3): `C9` = `C8 + 1`, and register 1 is ecx. There is no ModRM byte.
-- BSWAP reverses the four bytes: byte 0 swaps with byte 3, byte 1 with byte 2. `78 56 34 12` becomes `12 34 56 78`. Bits inside each byte stay in order.
-- With REX.W (`48 0F C9`) it becomes `bswap rcx` and swaps all 8 bytes (`_byteswap_uint64`). For 16-bit values compilers use `rol cx, 8` instead, because BSWAP on 16-bit operands is undefined.
-</description><guid isPermaLink='false'>2026-12-06</guid><pubDate>Sun, 06 Dec 2026 02:30:46 +0000</pubDate></item></channel></rss>
+(-2, 5) returns -1. (3, 4) calls `report(12, 0)`, and **`report`&#x27;s own `ret`** goes straight back to whoever called `checked_area`.
+
+## Explanation
+
+- `imul`/`xor` load the arguments into `ecx` and `edx` exactly as a normal call would: first arg `ecx` = w*h, second `edx` = 0.
+- `jmp` instead of `call` is a **tail call**: `report`&#x27;s result is returned unchanged, so there is no work left to do after it. No new return address is pushed, so `report`&#x27;s `ret` uses the one our caller pushed.
+- A real `call` here would need a prologue (`sub rsp, 40` for the 32-byte shadow space plus alignment) and an epilogue. The tail call skips both and doesn&#x27;t grow the stack.
+</description><guid isPermaLink='false'>2026-12-07</guid><pubDate>Mon, 07 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
