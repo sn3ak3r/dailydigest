@@ -114,3 +114,4 @@
 2026-12-05 | crackme | bsf bit-scan-forward (0F BC) lowest set bit index, ZF set and undefined dest on zero source with jz guard, bsf == bsr meaning exactly one set bit (power-of-two test)
 2026-12-06 | decode-instruction | BSWAP r32 opcode 0F C8+rd register-in-opcode (no ModRM), byte-order reversal big-endian to little-endian, ntohl/_byteswap_ulong, REX.W 64-bit swap, rol r16,8 for 16-bit
 2026-12-07 | reverse-function | tail call via jmp instead of call (callee's ret returns to our caller), loading ecx/edx args before the jump, js sign-flag early return, no prologue/shadow space needed
+2026-12-08 | crackme | parity flag PF (even count of 1 bits in the result's low byte only), jpo/jpe (7B/7A) branching on PF, test cl,1 odd check, shr 4 high-nibble match, multiple valid inputs (smallest A3h), ucomiss NaN sets PF
