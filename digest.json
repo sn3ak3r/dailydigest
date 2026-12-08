@@ -1,42 +1,47 @@
 [
   {
-    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-    "blurb": "A honeypot turns flaws in the attackers' own ARTEX AI tooling against them, a rare documented hack-back technique."
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "blurb": "Unpatched Exchange Server zero-day under active exploitation; on-prem admins need mitigations now."
   },
   {
-    "title": "GL.iNet admits using reverse shells on routers during breach response",
-    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-    "blurb": "GL.iNet used reverse shells on customer routers during breach response, raising hard questions about vendor remote access."
+    "title": "Retrofitting CHERI Pure-Capability Hardware Security to Legacy x86-64 Binaries",
+    "link": "https://arxiv.org/abs/2612.06491",
+    "blurb": "Not digested: arxiv.org was refused by this session's network proxy (403), so the paper could not be read. Title only: retrofitting CHERI pure-capability memory protection onto legacy x86-64 binaries without source. Allow arxiv.org in the environment for a full digest."
   },
   {
-    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-    "blurb": "CISA flags three critical PingIDM and Azure API Management flaws under active exploitation; patch identity and API gateways now."
+    "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+    "link": "https://arxiv.org/abs/2612.06370",
+    "blurb": "Not digested: arxiv.org was refused by this session's network proxy (403), so the paper could not be read. Title only: a benchmark measuring how well AI agents reverse-engineer real-world black-box applications. Allow arxiv.org in the environment for a full digest."
   },
   {
-    "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-    "link": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
-    "blurb": "Nightdive reused its System Shock 2 engine work to remaster Thief, showing how studio tooling compounds across projects."
+    "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
+    "link": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+    "blurb": "Thief remaster team chose to push past NewDark engine limits rather than ship a faithful old-school port."
   },
   {
-    "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
-    "link": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-    "blurb": "Inkle's TR-49 builds a codebreaking puzzler around database searches, an unusual mechanic from a respected indie studio."
+    "title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+    "link": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+    "blurb": "PUBG creator's studio files for bankruptcy months after halting Prologue: Go Wayback."
   },
   {
-    "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-    "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
-    "blurb": "Not digested: allthingsembedded.blogspot.com was blocked by this session's network (DNS/proxy refusal), so the writeup could not be read. Title only: booting mainline Linux 7.1 on the $29 Cubie A7Z, including its dual 4-lane ISP and open NPU support. Allow blogspot.com for a full digest."
+    "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+    "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+    "blurb": "Quanta explainer on why Boltzmann brains are used as a sanity check on cosmological models (essay, not a new result)."
   },
   {
-    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-    "link": "https://github.com/matu6968/open-mt7601u-fw",
-    "blurb": "Not digested: github.com/matu6968 is outside this session's GitHub scope (403), so the repo could not be read. Title only: open-source replacement firmware for MediaTek MT7601U USB Wi-Fi adapters. Re-run with that repo reachable for a full digest."
+    "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
+    "link": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
+    "blurb": "Self-contained flying robot at paperclip weight, power and control onboard, build documented."
   },
   {
-    "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
-    "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
-    "blurb": "A C64 3D puzzle game squeezes every optimization trick from 1 MHz hardware, with the techniques documented."
+    "title": "SDR Software Running On A Microcontroller",
+    "link": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+    "blurb": "SDR signal processing squeezed onto a microcontroller instead of a PC."
+  },
+  {
+    "title": "LinuxRunner Brings Linux to Modern iPhones",
+    "link": "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/",
+    "blurb": "LinuxRunner gets Linux booting on modern iPhones."
   }
 ]
