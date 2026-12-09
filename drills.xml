@@ -1,32 +1,22 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-08: crackme</title><link></link><description># Crackme: the parity flag (Windows x64, arg in ecx)
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-09: decode-instruction</title><link></link><description># Decode-one-instruction drill — 2026-12-09
 
-`ecx` holds an unsigned number `x`. New flag: **PF** (parity flag). After `test`, `cmp`, `add`, etc., PF = 1 if the *lowest byte* of the result has an **even** number of 1 bits. `jpe` jumps on PF=1 (&quot;parity even&quot;), `jpo` (7B rel8) jumps on PF=0 (&quot;parity odd&quot;).
+Target: Windows x86-64.
+
+`rcx` points to an object&#x27;s reference count, which currently holds `5`. Several threads may touch it at once. The code sets `eax = 1`, then runs:
 
 ```
-check:
-    cmp    ecx, 0FFh
-    ja     fail          ; x must fit in one byte
-    test   cl, 1
-    jz     fail          ; x must be odd
-    test   cl, cl        ; PF from the bits of cl
-    jpo    fail          ; odd count of 1 bits -&gt; reject
-    shr    ecx, 4
-    cmp    ecx, 0Ah
-    jne    fail
-    mov    eax, 1
-    ret
-fail:
-    xor    eax, eax
-    ret
+F0 0F C1 01
 ```
 
-What is the **smallest** `x` that makes `check` return 1? How many inputs pass in total?
+Decode it. What are `[rcx]` and `eax` afterwards, and which Windows API does this implement?
 
 ---
 
-**Answer:** `x = 0A3h` (163). Four inputs pass: A3h, A5h, A9h, AFh.
+## Answer
 
-1. `shr 4` must leave 0Ah, so x = A?h. High nibble 1010 already has two 1 bits (even), so the low nibble also needs an even count of 1 bits.
-2. `test cl,1` forces the low nibble to be odd: of 1, 3, 5, 7, 9, B, D, F only 3 (0011), 5, 9 and F (1111) have an even bit count. The smallest is 3, so x = A3h.
-3. PF only ever looks at the low 8 bits, even after a 32- or 64-bit op. It&#x27;s an 8080 leftover; today it mostly flags NaN after `ucomiss`.
-</description><guid isPermaLink='false'>2026-12-08</guid><pubDate>Tue, 08 Dec 2026 02:31:07 +0000</pubDate></item></channel></rss>
+`lock xadd dword ptr [rcx], eax`. Afterwards `[rcx]` = **6** and `eax` = **5** (the old value). This is `InterlockedExchangeAdd` (`_InterlockedExchangeAdd`), which atomically adds and returns the previous value.
+
+- `F0` is the LOCK prefix. `0F C1 /r` is XADD r/m32,r32. ModRM `01` = mod 00, reg 000 (eax), rm 001 (rcx), so the operand is `[rcx]` with no displacement, the same shape as the XCHG drill (Nov 30).
+- XADD swaps then adds: the destination gets the sum, the source gets the old destination. Combined, that is a fetch-and-add in one step.
+- Unlike XCHG, XADD is *not* locked automatically, so `F0` is required. Without it, two threads could both read 5 and both write 6. `InterlockedIncrement` returns the *new* value, so compilers emit this and then `inc eax`.
+</description><guid isPermaLink='false'>2026-12-09</guid><pubDate>Wed, 09 Dec 2026 02:30:42 +0000</pubDate></item></channel></rss>
