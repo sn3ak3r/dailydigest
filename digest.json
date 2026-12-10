@@ -1,52 +1,52 @@
 [
   {
-    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-    "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-    "blurb": "Talos breaks down December's record Patch Tuesday, including the exploited Exchange zero-day, with detection rules defenders can deploy now."
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "blurb": "Researchers chained four gVisor bugs into a full escape from the container sandbox to root on the host, which undercuts gVisor's main selling point."
   },
   {
-    "title": "New macOS malware hides remote access behind virtual display",
-    "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "blurb": "New macOS malware hides its remote-access session behind a virtual display, so the victim never sees the attacker working."
+    "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
+    "link": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+    "blurb": "A report says Switch 2 games use Nintendo's own \"NDSR\" upscaling, which would explain how the handheld gets sharp images from little GPU power."
   },
   {
-    "title": "REFORGE: A Laboratory for Benchmarking LLM Reverse Engineering with Auditable Ground Truth",
-    "link": "https://arxiv.org/abs/2607.07738",
-    "blurb": "arXiv benchmark scoring LLMs on reverse engineering against auditable ground truth, a step toward trusting AI in RE tooling."
+    "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+    "link": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+    "blurb": "After almost six years of filings, the Steam monopoly lawsuit against Valve goes to a jury. The verdict could change store fees across PC gaming."
   },
   {
-    "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
-    "link": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-    "blurb": "An RCE exploit in Source 1 multiplayer forced Valve to disable Portal 2 co-op, showing the risk of old engine netcode still online."
+    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+    "blurb": "Quanta reports AI-assisted work that partly solves the Yang-Mills mass-gap Millennium Problem, a real result in quantum field theory."
   },
   {
-    "title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
-    "link": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-    "blurb": "Square Enix is relaunching Collective, the indie publishing arm behind PowerWash Simulator."
+    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "blurb": "Ancient DNA shows that Europe's distinct dog breeds only appear in the Middle Ages, much later than people usually assume."
   },
   {
-    "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-    "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
-    "blurb": "Analysis of Toba's magma finds enough fuel for future eruptions, but well short of its past supereruptions."
+    "title": "Building a home wifi router",
+    "link": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+    "blurb": "A full home wifi router built from parts, with the hardware and software choices walked through on video."
   },
   {
-    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-    "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-    "blurb": "First images from NASA's Roman telescope show the wide-field survey working as designed."
+    "title": "Taming An Aircon, Without Touching It",
+    "link": "https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/",
+    "blurb": "A Hackaday build that controls an air conditioner from outside, without opening it or modifying it."
   },
   {
-    "title": "An SSB Transceiver Using Polar Modulation",
-    "link": "https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/",
-    "blurb": "A homebrew SSB radio transceiver built around polar modulation instead of the usual phasing or filter design."
+    "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+    "link": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+    "blurb": "A step-by-step install of current NetBSD 11.1 on a 1998 HP Jornada 680 SH-3 handheld."
   },
   {
-    "title": "Finding a zero-day RCE in Zoom's custom video codec",
-    "link": "https://mrbruh.com/zoom/",
-    "blurb": "Not digested: mrbruh.com could not be reached from this session's network, so the writeup could not be read. Title only: a researcher's account of finding a remote-code-execution zero-day in Zoom's custom video codec. Allow mrbruh.com in the environment for a full digest."
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+    "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+    "blurb": "**Problem:** Microsoft patched two IIS-side bugs on Dec 8. NemesIIS (CVSS 9.8) is code injection in ASP.NET's dynamic compilation on .NET Framework. IIS2Bleed (7.5) is an out-of-bounds read in HTTP.sys. **Approach:** NemesIIS needs one crafted unauthenticated request to run code as the app pool. IIS2Bleed sends multipart byte-range requests over HTTP/2 or HTTP/3, and HTTP.sys answers with heap memory beyond the file. **Result:** NemesIIS was exploited within a day: command execution, theft of machine keys, and Cobalt Strike installs. Exchange, SharePoint, WSUS and RD Web are exposed. .NET Core and .NET 5+ are not affected. **Why it matters:** IIS2Bleed can leak the machineKey, which turns a 'mere' memory leak into code execution. Install both patches, since neither one covers the other. **Glossary:** HTTP.sys – the kernel HTTP driver; app pool – the IIS worker identity; machineKey – the ASP.NET signing key; byte-range – a partial-content request."
   },
   {
-    "title": "Inside the Intel 8087 chip: logarithm algorithms",
-    "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-    "blurb": "Not digested: www.righto.com could not be reached from this session's network, so the article could not be read. Title only: a die-level look at how the Intel 8087 math coprocessor computes logarithms in microcode. Allow www.righto.com in the environment for a full digest."
+    "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+    "link": "https://arxiv.org/abs/2612.12500",
+    "blurb": "**Not digested:** arxiv.org was blocked by this session's network policy (403), so the paper could not be read. From the title only: Rosetta uses reinforcement learning to train a binary decompiler. The reward comes from differential execution, meaning it runs the original binary and the recompiled output and compares their behaviour. **Why it matters:** RE tooling ranks highest in the criteria, and checking output by running it is a more honest measure than matching text. Allow arxiv.org in the environment to get a full digest."
   }
 ]
