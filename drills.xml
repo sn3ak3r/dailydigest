@@ -1,22 +1,53 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-09: decode-instruction</title><link></link><description># Decode-one-instruction drill — 2026-12-09
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-10: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-10
 
-Target: Windows x86-64.
+Target: Windows x86-64 (unsigned arg in `ecx`; return in `eax`).
 
-`rcx` points to an object&#x27;s reference count, which currently holds `5`. Several threads may touch it at once. The code sets `eax = 1`, then runs:
+Reverse this to equivalent C:
 
+```asm
+fee:
+    mov     eax, ecx              ; zero-extend into rax
+    cmp     ecx, 3
+    ja      .dflt                 ; unsigned: also catches &quot;negative&quot;
+    lea     rdx, [rip+.table]
+    movsxd  rax, dword ptr [rdx+rax*4]
+    add     rax, rdx
+    jmp     rax                   ; indirect jump
+.c0: mov    eax, 10
+     ret
+.c12: mov   eax, 25
+     ret
+.c3: mov    eax, 40
+     ret
+.dflt: mov  eax, -1
+     ret
+.table:                           ; 4-byte offsets from .table
+    dd .c0-.table, .c12-.table, .c12-.table, .c3-.table
 ```
-F0 0F C1 01
-```
 
-Decode it. What are `[rcx]` and `eax` afterwards, and which Windows API does this implement?
+What does it return for 2? For 7?
 
 ---
 
 ## Answer
 
-`lock xadd dword ptr [rcx], eax`. Afterwards `[rcx]` = **6** and `eax` = **5** (the old value). This is `InterlockedExchangeAdd` (`_InterlockedExchangeAdd`), which atomically adds and returns the previous value.
+```c
+int fee(unsigned kind) {
+    switch (kind) {
+    case 0:  return 10;
+    case 1:
+    case 2:  return 25;
+    case 3:  return 40;
+    default: return -1;
+    }
+}
+```
 
-- `F0` is the LOCK prefix. `0F C1 /r` is XADD r/m32,r32. ModRM `01` = mod 00, reg 000 (eax), rm 001 (rcx), so the operand is `[rcx]` with no displacement, the same shape as the XCHG drill (Nov 30).
-- XADD swaps then adds: the destination gets the sum, the source gets the old destination. Combined, that is a fetch-and-add in one step.
-- Unlike XCHG, XADD is *not* locked automatically, so `F0` is required. Without it, two threads could both read 5 and both write 6. `InterlockedIncrement` returns the *new* value, so compilers emit this and then `inc eax`.
-</description><guid isPermaLink='false'>2026-12-09</guid><pubDate>Wed, 09 Dec 2026 02:30:42 +0000</pubDate></item></channel></rss>
+`fee(2)` = 25 (entry 2 points at `.c12`); `fee(7)` = -1.
+
+## Explanation
+
+- A dense `switch` becomes a **jump table**: one `cmp`/`ja` bounds check (unsigned, so one test covers both ends), then the index picks a 4-byte entry.
+- Entries are *offsets* relative to the table (`movsxd` + `add`), so the code works wherever Windows loads the image. Two entries pointing at one label means grouped `case`s.
+- `mov eax, ecx` clears rax&#x27;s upper 32 bits. The caller may leave junk there, and `[rdx+rax*4]` uses all 64.
+</description><guid isPermaLink='false'>2026-12-10</guid><pubDate>Thu, 10 Dec 2026 02:30:59 +0000</pubDate></item></channel></rss>
