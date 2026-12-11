@@ -1,53 +1,30 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-10: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-10
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-11: crackme</title><link></link><description># Crackme: high-byte registers (Windows x64, arg in ecx)
 
-Target: Windows x86-64 (unsigned arg in `ecx`; return in `eax`).
+`ecx` holds an unsigned number `x`. New idea: `cl` is bits 0–7 of `ecx`, and **`ch` is bits 8–15**. Both are separate 8-bit views of the same register, and 8-bit math on them wraps at 256.
 
-Reverse this to equivalent C:
-
-```asm
-fee:
-    mov     eax, ecx              ; zero-extend into rax
-    cmp     ecx, 3
-    ja      .dflt                 ; unsigned: also catches &quot;negative&quot;
-    lea     rdx, [rip+.table]
-    movsxd  rax, dword ptr [rdx+rax*4]
-    add     rax, rdx
-    jmp     rax                   ; indirect jump
-.c0: mov    eax, 10
-     ret
-.c12: mov   eax, 25
-     ret
-.c3: mov    eax, 40
-     ret
-.dflt: mov  eax, -1
-     ret
-.table:                           ; 4-byte offsets from .table
-    dd .c0-.table, .c12-.table, .c12-.table, .c3-.table
+```
+check:
+    cmp    ecx, 0FFFFh
+    ja     fail          ; x must fit in 16 bits
+    cmp    cl, 4Bh       ; low byte must be &#x27;K&#x27;
+    jne    fail
+    sub    ch, cl        ; high byte minus low byte (8-bit)
+    cmp    ch, 2
+    jne    fail
+    mov    eax, 1
+    ret
+fail:
+    xor    eax, eax
+    ret
 ```
 
-What does it return for 2? For 7?
+What `x` makes `check` return 1? Give it in hex and decimal. Bonus: what 2-character string has these bytes in memory?
 
 ---
 
-## Answer
+**Answer:** `x = 4D4Bh` (19787). In memory it&#x27;s the string &quot;KM&quot;.
 
-```c
-int fee(unsigned kind) {
-    switch (kind) {
-    case 0:  return 10;
-    case 1:
-    case 2:  return 25;
-    case 3:  return 40;
-    default: return -1;
-    }
-}
-```
-
-`fee(2)` = 25 (entry 2 points at `.c12`); `fee(7)` = -1.
-
-## Explanation
-
-- A dense `switch` becomes a **jump table**: one `cmp`/`ja` bounds check (unsigned, so one test covers both ends), then the index picks a 4-byte entry.
-- Entries are *offsets* relative to the table (`movsxd` + `add`), so the code works wherever Windows loads the image. Two entries pointing at one label means grouped `case`s.
-- `mov eax, ecx` clears rax&#x27;s upper 32 bits. The caller may leave junk there, and `[rdx+rax*4]` uses all 64.
-</description><guid isPermaLink='false'>2026-12-10</guid><pubDate>Thu, 10 Dec 2026 02:30:59 +0000</pubDate></item></channel></rss>
+1. `cl` must be 4Bh. Working backwards, `ch - 4Bh = 2` gives `ch = 4Dh`. The high byte sits above the low byte, so x = 4D4Bh.
+2. Memory is little-endian, so the bytes are 4Bh, 4Dh (&quot;K&quot;, &quot;M&quot;). The low byte comes first.
+3. `ah/bh/ch/dh` are leftovers from the 8086. They can&#x27;t be encoded in an instruction that has a REX prefix, so `mov ch, r8b` is impossible.
+</description><guid isPermaLink='false'>2026-12-11</guid><pubDate>Fri, 11 Dec 2026 02:30:57 +0000</pubDate></item></channel></rss>
