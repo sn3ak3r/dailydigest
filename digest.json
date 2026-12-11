@@ -1,52 +1,52 @@
 [
   {
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-    "blurb": "Researchers chained four gVisor bugs into a full escape from the container sandbox to root on the host, which undercuts gVisor's main selling point."
+    "title": "Orchestrated Chaos: Transforming Stochastic Race Conditions into Deterministic Exploits",
+    "link": "https://arxiv.org/abs/2612.14634",
+    "blurb": "**Problem:** Kernel race-condition bugs usually win only a tiny timing window, so exploits are unreliable and crash the target. **Approach:** The authors control scheduling and timing so the racing threads land in the window every time, which turns a lucky race into a repeatable one. **Result:** Races that were stochastic become deterministic exploit primitives. (Based on the title and abstract listing only: arxiv.org is blocked here.) **Why it matters:** Bugs written off as \"too racy to exploit\" need to be patched with the same urgency as clean bugs. **Glossary:** race condition – the outcome depends on thread timing; race window – the brief span in which the bug triggers; primitive – a reusable exploit capability; deterministic – it gives the same result every run."
   },
   {
-    "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
-    "link": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
-    "blurb": "A report says Switch 2 games use Nintendo's own \"NDSR\" upscaling, which would explain how the handheld gets sharp images from little GPU power."
+    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+    "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "blurb": "Two Linux TCP/IP stack bugs let a low-privilege user become root without needing user namespaces, so a common hardening step does not block them."
   },
   {
-    "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-    "link": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
-    "blurb": "After almost six years of filings, the Steam monopoly lawsuit against Valve goes to a jury. The verdict could change store fees across PC gaming."
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "blurb": "TURNTAG is ICS malware that changes alarm and safety settings on internet-exposed Rockwell PLCs, and it has been used against water utilities."
   },
   {
-    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-    "blurb": "Quanta reports AI-assisted work that partly solves the Yang-Mills mass-gap Millennium Problem, a real result in quantum field theory."
+    "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+    "link": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+    "blurb": "Dave Plummer explains that the bundled Windows games had a job: Solitaire taught drag-and-drop, and Minesweeper taught left- and right-clicking."
   },
   {
-    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-    "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-    "blurb": "Ancient DNA shows that Europe's distinct dog breeds only appear in the Middle Ages, much later than people usually assume."
+    "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+    "link": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+    "blurb": "Reflex 2 ships in The Finals. Nvidia claims up to 74% lower latency by warping the finished frame to the newest mouse input."
   },
   {
-    "title": "Building a home wifi router",
-    "link": "https://www.youtube.com/watch?v=XJ351LOvpf0",
-    "blurb": "A full home wifi router built from parts, with the hardware and software choices walked through on video."
+    "title": "Mistakes in DNA repair and copying may explain a widespread mutation pattern",
+    "link": "https://phys.org/news/2026-12-dna-widespread-mutation-pattern.html",
+    "blurb": "A study ties a widespread mutation pattern to errors during DNA repair and copying."
   },
   {
-    "title": "Taming An Aircon, Without Touching It",
-    "link": "https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/",
-    "blurb": "A Hackaday build that controls an air conditioner from outside, without opening it or modifying it."
+    "title": "X-rays reveal how a protein senses light by slowly unfolding",
+    "link": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
+    "blurb": "Time-resolved X-ray work shows a light-sensing protein that signals by slowly unfolding, not by a fast snap."
   },
   {
-    "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-    "link": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
-    "blurb": "A step-by-step install of current NetBSD 11.1 on a 1998 HP Jornada 680 SH-3 handheld."
+    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+    "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "blurb": "**Problem:** HDCP 2.x protects HDMI video with keys that are supposed to stay secret inside devices. **Approach:** The authors reverse-engineer device firmware in Binary Ninja and find the HDCP key material stored inside it. **Result:** Part 1 shows the keys can be pulled from firmware. (Based on the title only: binary.ninja is blocked here.) **Why it matters:** If extracted keys are not revoked, HDCP protection falls for every device that shares them. The post is also a worked RE example. **Glossary:** HDCP – High-bandwidth Digital Content Protection; firmware – software stored on the device itself; RE – reverse engineering; revocation – blacklisting leaked keys."
   },
   {
-    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-    "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-    "blurb": "**Problem:** Microsoft patched two IIS-side bugs on Dec 8. NemesIIS (CVSS 9.8) is code injection in ASP.NET's dynamic compilation on .NET Framework. IIS2Bleed (7.5) is an out-of-bounds read in HTTP.sys. **Approach:** NemesIIS needs one crafted unauthenticated request to run code as the app pool. IIS2Bleed sends multipart byte-range requests over HTTP/2 or HTTP/3, and HTTP.sys answers with heap memory beyond the file. **Result:** NemesIIS was exploited within a day: command execution, theft of machine keys, and Cobalt Strike installs. Exchange, SharePoint, WSUS and RD Web are exposed. .NET Core and .NET 5+ are not affected. **Why it matters:** IIS2Bleed can leak the machineKey, which turns a 'mere' memory leak into code execution. Install both patches, since neither one covers the other. **Glossary:** HTTP.sys – the kernel HTTP driver; app pool – the IIS worker identity; machineKey – the ASP.NET signing key; byte-range – a partial-content request."
+    "title": "Faradaic Printer Extrudes, Electroplates",
+    "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+    "blurb": "A Hackaday build: a printer that extrudes a part and then electroplates metal onto it in the same machine."
   },
   {
-    "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
-    "link": "https://arxiv.org/abs/2612.12500",
-    "blurb": "**Not digested:** arxiv.org was blocked by this session's network policy (403), so the paper could not be read. From the title only: Rosetta uses reinforcement learning to train a binary decompiler. The reward comes from differential execution, meaning it runs the original binary and the recompiled output and compares their behaviour. **Why it matters:** RE tooling ranks highest in the criteria, and checking output by running it is a more honest measure than matching text. Allow arxiv.org in the environment to get a full digest."
+    "title": "Building an optical device to set high altitude balloon's camera",
+    "link": "https://www.growmesh.io/posts/balloon-camera-focus",
+    "blurb": "A documented build of an optical rig that sets the camera focus for a high-altitude balloon flight before launch."
   }
 ]
