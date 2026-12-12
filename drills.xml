@@ -1,30 +1,22 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-11: crackme</title><link></link><description># Crackme: high-byte registers (Windows x64, arg in ecx)
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-12: decode-instruction</title><link></link><description># Decode-one-instruction drill — 2026-12-12
 
-`ecx` holds an unsigned number `x`. New idea: `cl` is bits 0–7 of `ecx`, and **`ch` is bits 8–15**. Both are separate 8-bit views of the same register, and 8-bit math on them wraps at 256.
+Target: Windows x86-64.
+
+Almost every `Nt*` function in `ntdll.dll` starts with these three bytes:
 
 ```
-check:
-    cmp    ecx, 0FFFFh
-    ja     fail          ; x must fit in 16 bits
-    cmp    cl, 4Bh       ; low byte must be &#x27;K&#x27;
-    jne    fail
-    sub    ch, cl        ; high byte minus low byte (8-bit)
-    cmp    ch, 2
-    jne    fail
-    mov    eax, 1
-    ret
-fail:
-    xor    eax, eax
-    ret
+4C 8B D1
 ```
 
-What `x` makes `check` return 1? Give it in hex and decimal. Bonus: what 2-character string has these bytes in memory?
+Decode it. You already know `8B` (MOV load, Nov 15) and the REX.B and REX.X bits (Sep 3, Sep 12). Today&#x27;s new piece is the last REX bit, **REX.R**. Bonus: why does a syscall stub need this instruction at all?
 
 ---
 
-**Answer:** `x = 4D4Bh` (19787). In memory it&#x27;s the string &quot;KM&quot;.
+## Answer
 
-1. `cl` must be 4Bh. Working backwards, `ch - 4Bh = 2` gives `ch = 4Dh`. The high byte sits above the low byte, so x = 4D4Bh.
-2. Memory is little-endian, so the bytes are 4Bh, 4Dh (&quot;K&quot;, &quot;M&quot;). The low byte comes first.
-3. `ah/bh/ch/dh` are leftovers from the 8086. They can&#x27;t be encoded in an instruction that has a REX prefix, so `mov ch, r8b` is impossible.
-</description><guid isPermaLink='false'>2026-12-11</guid><pubDate>Fri, 11 Dec 2026 02:30:57 +0000</pubDate></item></channel></rss>
+`mov r10, rcx`, which copies the first argument into r10.
+
+- `4C` = `0100 1100`: W=1 (64-bit), **R=1**, X=0, B=0. REX.R adds a 4th bit to the front of the ModRM **reg** field, so it can name r8–r15.
+- `8B /r` is MOV r64, r/m64, where reg is the destination. ModRM `D1` = `11 010 001`: mod=11 (register-direct), reg=010 → with R=1 it&#x27;s `1010` = **r10**, rm=001 = **rcx**.
+- The `syscall` instruction overwrites rcx with the return address (and r11 with RFLAGS). So the kernel can&#x27;t receive argument 1 in rcx, and the stub moves it into r10 first. Next comes `mov eax, &lt;syscall number&gt;`, then `syscall`.
+</description><guid isPermaLink='false'>2026-12-12</guid><pubDate>Sat, 12 Dec 2026 02:30:50 +0000</pubDate></item></channel></rss>
