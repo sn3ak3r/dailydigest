@@ -1,52 +1,52 @@
 [
   {
-    "title": "Orchestrated Chaos: Transforming Stochastic Race Conditions into Deterministic Exploits",
-    "link": "https://arxiv.org/abs/2612.14634",
-    "blurb": "**Problem:** Kernel race-condition bugs usually win only a tiny timing window, so exploits are unreliable and crash the target. **Approach:** The authors control scheduling and timing so the racing threads land in the window every time, which turns a lucky race into a repeatable one. **Result:** Races that were stochastic become deterministic exploit primitives. (Based on the title and abstract listing only: arxiv.org is blocked here.) **Why it matters:** Bugs written off as \"too racy to exploit\" need to be patched with the same urgency as clean bugs. **Glossary:** race condition – the outcome depends on thread timing; race window – the brief span in which the bug triggers; primitive – a reusable exploit capability; deterministic – it gives the same result every run."
+    "title": "CET Shadow Stacks Demystified",
+    "link": "https://arxiv.org/abs/2612.15916",
+    "blurb": "**Problem:** Intel CET shadow stacks are meant to block return-address overwrites, but how they really behave in OS and compiler code is poorly understood.\n\n**Approach:** The paper explains how shadow stacks are set up and enforced, and where real-world support has gaps.\n\n**Result:** It gives a clearer map of what CET stops and what it misses. (Based on the title only: arxiv.org is blocked here.)\n\n**Why it matters:** Windows enables CET for user and kernel code, so knowing its edge cases shapes both exploit work and hardening.\n\n**Glossary:** CET – Intel Control-flow Enforcement Technology; shadow stack – a protected copy of return addresses; ROP – return-oriented programming; CFI – control-flow integrity."
   },
   {
-    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-    "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-    "blurb": "Two Linux TCP/IP stack bugs let a low-privilege user become root without needing user namespaces, so a common hardening step does not block them."
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "blurb": "Microsoft shipped another out-of-band fix for an IIS RCE that is already exploited, the second this month after NemesIIS."
   },
   {
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "blurb": "TURNTAG is ICS malware that changes alarm and safety settings on internet-exposed Rockwell PLCs, and it has been used against water utilities."
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "blurb": "A SharePoint 0-day was exploited for two months before the patch, and NetScaler appliances were hit with a bootkit that survives firmware reflashing."
   },
   {
-    "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-    "link": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-    "blurb": "Dave Plummer explains that the bundled Windows games had a job: Solitaire taught drag-and-drop, and Minesweeper taught left- and right-clicking."
+    "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+    "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+    "blurb": "Unreal Engine 5.9 adds generative-AI tooling and lets games run in web browsers."
   },
   {
-    "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
-    "link": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-    "blurb": "Reflex 2 ships in The Finals. Nvidia claims up to 74% lower latency by warping the finished frame to the newest mouse input."
+    "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+    "link": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+    "blurb": "FromSoftware's next single-player game is a larger Armored Core with co-op, due 2027."
   },
   {
-    "title": "Mistakes in DNA repair and copying may explain a widespread mutation pattern",
-    "link": "https://phys.org/news/2026-12-dna-widespread-mutation-pattern.html",
-    "blurb": "A study ties a widespread mutation pattern to errors during DNA repair and copying."
+    "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
+    "link": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+    "blurb": "Under pressure, nickelate superconductors now reach nearly 77 K, which brings cheap liquid-nitrogen cooling within range."
   },
   {
-    "title": "X-rays reveal how a protein senses light by slowly unfolding",
-    "link": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
-    "blurb": "Time-resolved X-ray work shows a light-sensing protein that signals by slowly unfolding, not by a fast snap."
+    "title": "We may have spotted the first exomoons",
+    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+    "blurb": "Astronomers report candidate signals of moons orbiting exoplanets. If confirmed, these would be the first exomoons."
   },
   {
-    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-    "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-    "blurb": "**Problem:** HDCP 2.x protects HDMI video with keys that are supposed to stay secret inside devices. **Approach:** The authors reverse-engineer device firmware in Binary Ninja and find the HDCP key material stored inside it. **Result:** Part 1 shows the keys can be pulled from firmware. (Based on the title only: binary.ninja is blocked here.) **Why it matters:** If extracted keys are not revoked, HDCP protection falls for every device that shares them. The post is also a worked RE example. **Glossary:** HDCP – High-bandwidth Digital Content Protection; firmware – software stored on the device itself; RE – reverse engineering; revocation – blacklisting leaked keys."
+    "title": "Sony's Camera BootROM Backdoor",
+    "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+    "blurb": "**Problem:** Camera BootROMs run first and cannot be patched, so a hidden entry point in one is permanent.\n\n**Approach:** The author reverse-engineers the BootROM of a Sony camera and documents a backdoor path into it.\n\n**Result:** It shows an undocumented way to get code running at the earliest boot stage. (Based on the title only: the blog host is blocked here.)\n\n**Why it matters:** Mask-ROM flaws cannot be fixed in shipped units. That opens the hardware to homebrew, and also to attackers.\n\n**Glossary:** BootROM – read-only code that runs at power-on; mask ROM – ROM fixed at manufacture; backdoor – a hidden access path; RE – reverse engineering."
   },
   {
-    "title": "Faradaic Printer Extrudes, Electroplates",
-    "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
-    "blurb": "A Hackaday build: a printer that extrudes a part and then electroplates metal onto it in the same machine."
+    "title": "Show HN: I built a retro game console for my kids",
+    "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "blurb": "A documented build of a homemade retro game console for kids, from hardware to software."
   },
   {
-    "title": "Building an optical device to set high altitude balloon's camera",
-    "link": "https://www.growmesh.io/posts/balloon-camera-focus",
-    "blurb": "A documented build of an optical rig that sets the camera focus for a high-altitude balloon flight before launch."
+    "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
+    "link": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
+    "blurb": "A Hackaday writeup on getting old 22-segment bubble LED displays working again."
   }
 ]
