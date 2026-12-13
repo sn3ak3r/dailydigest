@@ -1,8 +1,8 @@
 [
  {
-  "title": "Assembly Drill 2026-12-12: decode-instruction",
-  "guid": "2026-12-12",
-  "blurb": "# Decode-one-instruction drill \u2014 2026-12-12\n\nTarget: Windows x86-64.\n\nAlmost every `Nt*` function in `ntdll.dll` starts with these three bytes:\n\n```\n4C 8B D1\n```\n\nDecode it. You already know `8B` (MOV load, Nov 15) and the REX.B and REX.X bits (Sep 3, Sep 12). Today's new piece is the last REX bit, **REX.R**. Bonus: why does a syscall stub need this instruction at all?\n\n---\n\n## Answer\n\n`mov r10, rcx`, which copies the first argument into r10.\n\n- `4C` = `0100 1100`: W=1 (64-bit), **R=1**, X=0, B=0. REX.R adds a 4th bit to the front of the ModRM **reg** field, so it can name r8\u2013r15.\n- `8B /r` is MOV r64, r/m64, where reg is the destination. ModRM `D1` = `11 010 001`: mod=11 (register-direct), reg=010 \u2192 with R=1 it's `1010` = **r10**, rm=001 = **rcx**.\n- The `syscall` instruction overwrites rcx with the return address (and r11 with RFLAGS). So the kernel can't receive argument 1 in rcx, and the stub moves it into r10 first. Next comes `mov eax, <syscall number>`, then `syscall`.\n",
+  "title": "Assembly Drill 2026-12-13: reverse-function",
+  "guid": "2026-12-13",
+  "blurb": "# Reverse-a-function drill \u2014 2026-12-13\n\nTarget: Windows x86-64 (int args; return in `eax`).\n\nReverse this to equivalent C:\n\n```asm\nf5:\n    lea     eax, [rcx+rdx]\n    add     eax, r8d\n    add     eax, r9d\n    imul    eax, dword ptr [rsp+28h]\n    ret\n```\n\nHow many arguments does it take, and where does the last one come from? What does `f5(1, 2, 3, 4, 10)` return?\n\n---\n\n## Answer\n\n```c\nint f5(int a, int b, int c, int d, int e) {\n    return (a + b + c + d) * e;\n}\n```\n\n`f5(1, 2, 3, 4, 10)` = (1+2+3+4) * 10 = **100**.\n\n## Explanation\n\n- Windows x64 passes only the first **four** integer args in registers: rcx, rdx, r8, r9. `r8d`/`r9d` are their low 32 bits, just like `ecx` is for rcx.\n- Arg 5 and beyond go on the **stack**. At function entry `[rsp]` is the return address (8 bytes), and above it sits the caller's 32-byte shadow space. So arg 5 is at 8 + 32 = 40 = **`[rsp+28h]`**.\n- If the function had pushed anything or done `sub rsp`, that offset would grow. The `+28h` here only works because nothing touched rsp first.\n",
   "link": ""
  }
 ]
