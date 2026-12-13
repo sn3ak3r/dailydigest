@@ -1,52 +1,52 @@
 [
   {
-    "title": "CET Shadow Stacks Demystified",
-    "link": "https://arxiv.org/abs/2612.15916",
-    "blurb": "**Problem:** Intel CET shadow stacks are meant to block return-address overwrites, but how they really behave in OS and compiler code is poorly understood.\n\n**Approach:** The paper explains how shadow stacks are set up and enforced, and where real-world support has gaps.\n\n**Result:** It gives a clearer map of what CET stops and what it misses. (Based on the title only: arxiv.org is blocked here.)\n\n**Why it matters:** Windows enables CET for user and kernel code, so knowing its edge cases shapes both exploit work and hardening.\n\n**Glossary:** CET – Intel Control-flow Enforcement Technology; shadow stack – a protected copy of return addresses; ROP – return-oriented programming; CFI – control-flow integrity."
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "blurb": "**Problem:** Microsoft found a Windows backdoor, ShadowWraith, that avoids dropping compiled payloads on disk.\n\n**Approach:** It carries C# source and compiles it at runtime, then loads and runs the result entirely in memory. (Based on the title only: thehackernews.com is blocked here.)\n\n**Result:** There are no static binaries for antivirus to scan, and every build can be different.\n\n**Why it matters:** On-host compilation weakens hash- and file-based detection, so defenders need to watch for compiler use and in-memory assembly loads.\n\n**Glossary:**\n- *In-memory execution:* running code that is never written to disk.\n- *C#/.NET assembly:* a compiled .NET module.\n- *Backdoor:* covert remote access.\n- *Runtime compilation:* building code on the victim machine."
   },
   {
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "blurb": "Microsoft shipped another out-of-band fix for an IIS RCE that is already exploited, the second this month after NemesIIS."
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "blurb": "Attackers are probing a new IIS flaw, IIS2Bleed, while NemesIIS attacks hunting ASP.NET machine keys have now hit over 3,200 servers."
   },
   {
-    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "blurb": "A SharePoint 0-day was exploited for two months before the patch, and NetScaler appliances were hit with a bootkit that survives firmware reflashing."
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "blurb": "Attackers exploit a critical Vite dev-server flaw and deliver the Havoc C2 framework, with the shellcode hidden inside battery-chemistry data files."
   },
   {
-    "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
-    "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
-    "blurb": "Unreal Engine 5.9 adds generative-AI tooling and lets games run in web browsers."
+    "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+    "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+    "blurb": "CD Projekt Red's patch 2.51 adds 18 modders to the Cyberpunk 2077 credits, a studio formally crediting community tooling work."
   },
   {
-    "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
-    "link": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
-    "blurb": "FromSoftware's next single-player game is a larger Armored Core with co-op, due 2027."
+    "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+    "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+    "blurb": "Mandrake is an indie rural life sim where the river ecosystem reacts audibly to overfishing, a systemic take on the genre."
   },
   {
-    "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
-    "link": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
-    "blurb": "Under pressure, nickelate superconductors now reach nearly 77 K, which brings cheap liquid-nitrogen cooling within range."
+    "title": "Light can be tied into bright, complex knots",
+    "link": "https://phys.org/news/2026-12-bright-complex.html",
+    "blurb": "Researchers tied light into bright, complex knots, giving more control over structured light fields."
   },
   {
-    "title": "We may have spotted the first exomoons",
-    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-    "blurb": "Astronomers report candidate signals of moons orbiting exoplanets. If confirmed, these would be the first exomoons."
+    "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
+    "link": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+    "blurb": "A butchered giant elephant from 2.6 million years ago is direct evidence of early hominin large-animal processing."
   },
   {
-    "title": "Sony's Camera BootROM Backdoor",
-    "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-    "blurb": "**Problem:** Camera BootROMs run first and cannot be patched, so a hidden entry point in one is permanent.\n\n**Approach:** The author reverse-engineers the BootROM of a Sony camera and documents a backdoor path into it.\n\n**Result:** It shows an undocumented way to get code running at the earliest boot stage. (Based on the title only: the blog host is blocked here.)\n\n**Why it matters:** Mask-ROM flaws cannot be fixed in shipped units. That opens the hardware to homebrew, and also to attackers.\n\n**Glossary:** BootROM – read-only code that runs at power-on; mask ROM – ROM fixed at manufacture; backdoor – a hidden access path; RE – reverse engineering."
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "link": "https://github.com/tuct/alpstuga-esphome",
+    "blurb": "An IKEA air monitor was unlocked by writing directly to its sensor's I²C bus, documented as an ESPHome build."
   },
   {
-    "title": "Show HN: I built a retro game console for my kids",
-    "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "blurb": "A documented build of a homemade retro game console for kids, from hardware to software."
+    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "blurb": "**Problem:** OCaml normally runs its bytecode through a software interpreter, which adds overhead.\n\n**Approach:** Zinc is a CPU built on an FPGA whose instruction set is the OCaml bytecode itself, so the hardware runs those instructions directly. (Based on the title only: www.tunbury.org is blocked here.)\n\n**Result:** OCaml bytecode can run natively on a soft core. Performance figures were not available.\n\n**Why it matters:** It is a working example of a language-specific processor, a hardware/software co-design idea going back to the Lisp machines.\n\n**Glossary:**\n- *FPGA:* a reprogrammable logic chip.\n- *Bytecode:* a portable instruction format for a virtual machine.\n- *Soft core:* a CPU defined in FPGA logic.\n- *ZINC:* the abstract machine behind OCaml's bytecode."
   },
   {
-    "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
-    "link": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
-    "blurb": "A Hackaday writeup on getting old 22-segment bubble LED displays working again."
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "link": "https://github.com/Pauli1Go/a12z-linux",
+    "blurb": "Debian booting on the 2020 iPad Pro's A12Z chip, a documented port to locked Apple hardware."
   }
 ]
