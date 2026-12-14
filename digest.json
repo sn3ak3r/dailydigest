@@ -1,52 +1,52 @@
 [
   {
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-    "blurb": "**Problem:** Microsoft found a Windows backdoor, ShadowWraith, that avoids dropping compiled payloads on disk.\n\n**Approach:** It carries C# source and compiles it at runtime, then loads and runs the result entirely in memory. (Based on the title only: thehackernews.com is blocked here.)\n\n**Result:** There are no static binaries for antivirus to scan, and every build can be different.\n\n**Why it matters:** On-host compilation weakens hash- and file-based detection, so defenders need to watch for compiler use and in-memory assembly loads.\n\n**Glossary:**\n- *In-memory execution:* running code that is never written to disk.\n- *C#/.NET assembly:* a compiled .NET module.\n- *Backdoor:* covert remote access.\n- *Runtime compilation:* building code on the victim machine."
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "blurb": "NemesIIS operators use an AI tool to collect ASP.NET machine keys, so patching IIS alone won't evict them. Rotate the keys too."
   },
   {
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "blurb": "Attackers are probing a new IIS flaw, IIS2Bleed, while NemesIIS attacks hunting ASP.NET machine keys have now hit over 3,200 servers."
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "blurb": "A signing flaw in 8 Ledger crypto apps could expose private keys, and affected users are told to move their funds."
   },
   {
-    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "blurb": "Attackers exploit a critical Vite dev-server flaw and deliver the Havoc C2 framework, with the shellcode hidden inside battery-chemistry data files."
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "blurb": "A China-linked group uses disaster-themed lures to deliver the open-source Sliver C2 implant to over 200 targets."
   },
   {
-    "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-    "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-    "blurb": "CD Projekt Red's patch 2.51 adds 18 modders to the Cyberpunk 2077 credits, a studio formally crediting community tooling work."
+    "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise",
+    "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+    "blurb": "Doom's creators explain the engine trade-offs behind its '2.5D' rendering."
   },
   {
-    "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
-    "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
-    "blurb": "Mandrake is an indie rural life sim where the river ecosystem reacts audibly to overfishing, a systemic take on the genre."
+    "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+    "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+    "blurb": "A leaked internal survey shows falling confidence in Xbox leadership after a year of studio closures."
   },
   {
-    "title": "Light can be tied into bright, complex knots",
-    "link": "https://phys.org/news/2026-12-bright-complex.html",
-    "blurb": "Researchers tied light into bright, complex knots, giving more control over structured light fields."
+    "title": "Scientists capture the first moments of electron motion in liquids",
+    "link": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+    "blurb": "**Problem:** Electrons freed by light in liquids drive chemistry and biology, but their first attoseconds were unmeasurable because they hit neighboring molecules almost immediately.\n\n**Approach:** A laser yanks an electron out and slams it back. The returning electron emits ultraviolet flashes whose timing acts as a clock. The team used two methods: two-colour lasers through a 1 µm liquid sheet, and interference from salt solutions.\n\n**Result:** Delays were about 124 as/eV in water (simulation: 125) and 208 as/eV in ethanol, more than 3× the gas-phase value. Most of the delay is travel time, not departure time.\n\n**Why it matters:** It is the first attosecond clock that works in solution, where electron transfer and radiation damage happen.\n\n**Glossary:** *Attosecond*: 10⁻¹⁸ s. *High-harmonic generation*: light emitted at multiples of the laser frequency. *Recollision*: an electron returning to its parent molecule. *TDDFT*: a quantum simulation method for electron dynamics."
   },
   {
-    "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
-    "link": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
-    "blurb": "A butchered giant elephant from 2.6 million years ago is direct evidence of early hominin large-animal processing."
+    "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
+    "link": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+    "blurb": "An unusual gamma-ray burst blurs the long/short split that astronomers use to infer what caused a burst."
   },
   {
-    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-    "link": "https://github.com/tuct/alpstuga-esphome",
-    "blurb": "An IKEA air monitor was unlocked by writing directly to its sensor's I²C bus, documented as an ESPHome build."
+    "title": "An offline computer fed through a webcam data diode",
+    "link": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
+    "blurb": "**Problem:** Getting data onto an air-gapped computer without opening any path for data to leak back out.\n\n**Approach:** The offline machine reads data only through a webcam pointed at a screen, which makes a one-way optical link. (Based on the title only: dataswamp.org is blocked by this session's network policy.)\n\n**Result:** A documented one-way transfer setup. Encoding and throughput details are not available here.\n\n**Why it matters:** Hardware-enforced one-way links are how high-security sites patch isolated systems. A webcam makes the idea cheap to build.\n\n**Glossary:** *Air gap*: a computer with no network connection. *Data diode*: a link that physically carries data in one direction only."
   },
   {
-    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-    "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-    "blurb": "**Problem:** OCaml normally runs its bytecode through a software interpreter, which adds overhead.\n\n**Approach:** Zinc is a CPU built on an FPGA whose instruction set is the OCaml bytecode itself, so the hardware runs those instructions directly. (Based on the title only: www.tunbury.org is blocked here.)\n\n**Result:** OCaml bytecode can run natively on a soft core. Performance figures were not available.\n\n**Why it matters:** It is a working example of a language-specific processor, a hardware/software co-design idea going back to the Lisp machines.\n\n**Glossary:**\n- *FPGA:* a reprogrammable logic chip.\n- *Bytecode:* a portable instruction format for a virtual machine.\n- *Soft core:* a CPU defined in FPGA logic.\n- *ZINC:* the abstract machine behind OCaml's bytecode."
+    "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
+    "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+    "blurb": "Cheap RTL-SDR receivers synced by GPS timing are used to locate radio transmitters."
   },
   {
-    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-    "link": "https://github.com/Pauli1Go/a12z-linux",
-    "blurb": "Debian booting on the 2020 iPad Pro's A12Z chip, a documented port to locked Apple hardware."
+    "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+    "link": "https://colo.to/vtv.html",
+    "blurb": "A write-up of 1994 software that ran photographic VR at 30 FPS on a 90 MHz Pentium."
   }
 ]
