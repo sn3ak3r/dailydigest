@@ -1,35 +1,34 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-13: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-13
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-14: crackme</title><link></link><description># Crackme drill — 2026-12-14
 
-Target: Windows x86-64 (int args; return in `eax`).
-
-Reverse this to equivalent C:
+Target: Windows x86-64. `check(const char *s)` returns 1 on success.
 
 ```asm
-f5:
-    lea     eax, [rcx+rdx]
-    add     eax, r8d
-    add     eax, r9d
-    imul    eax, dword ptr [rsp+28h]
+check:
+    push    rsi
+    push    rdi
+    mov     rsi, rcx              ; rsi = input string
+    lea     rdi, [rip+key]        ; rdi = key bytes
+    mov     ecx, 5                ; compare 5 bytes
+    repe    cmpsb
+    sete    al
+    movzx   eax, al
+    pop     rdi
+    pop     rsi
     ret
+key: db 52h, 33h, 56h, 21h, 00h
 ```
 
-How many arguments does it take, and where does the last one come from? What does `f5(1, 2, 3, 4, 10)` return?
+What input makes `check` return 1? Would `&quot;R3V!!&quot;` also pass?
 
 ---
 
 ## Answer
 
-```c
-int f5(int a, int b, int c, int d, int e) {
-    return (a + b + c + d) * e;
-}
-```
-
-`f5(1, 2, 3, 4, 10)` = (1+2+3+4) * 10 = **100**.
+**`R3V!`** (bytes 52 33 56 21, then the null terminator). `&quot;R3V!!&quot;` fails: its 5th byte is `!`, not `00h`.
 
 ## Explanation
 
-- Windows x64 passes only the first **four** integer args in registers: rcx, rdx, r8, r9. `r8d`/`r9d` are their low 32 bits, just like `ecx` is for rcx.
-- Arg 5 and beyond go on the **stack**. At function entry `[rsp]` is the return address (8 bytes), and above it sits the caller&#x27;s 32-byte shadow space. So arg 5 is at 8 + 32 = 40 = **`[rsp+28h]`**.
-- If the function had pushed anything or done `sub rsp`, that offset would grow. The `+28h` here only works because nothing touched rsp first.
-</description><guid isPermaLink='false'>2026-12-13</guid><pubDate>Sun, 13 Dec 2026 02:31:00 +0000</pubDate></item></channel></rss>
+- `repe cmpsb` compares byte `[rsi]` with `[rdi]`, steps both pointers forward, decrements `ecx`, and repeats while the bytes match and `ecx` is not 0. Afterwards ZF=1 only if the last compare matched, so `sete` means &quot;all 5 bytes equal&quot;. That makes it an inline `memcmp`.
+- Counting the trailing `00h` makes this an exact string match, not just a prefix check. Decode the key as ASCII: 52h=`R`, 33h=`3`, 56h=`V`, 21h=`!`.
+- `rsi`/`rdi` are callee-saved on Windows x64, which is why they get pushed and popped. The ABI guarantees the direction flag is clear, so the pointers move forward.
+</description><guid isPermaLink='false'>2026-12-14</guid><pubDate>Mon, 14 Dec 2026 02:30:47 +0000</pubDate></item></channel></rss>
