@@ -1,34 +1,26 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-14: crackme</title><link></link><description># Crackme drill — 2026-12-14
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-15: decode-instruction</title><link></link><description># Decode drill — 2026-12-15
 
-Target: Windows x86-64. `check(const char *s)` returns 1 on success.
+Target: Windows x86-64. This sits in a function prologue, right after `sub rsp, 38h`:
 
-```asm
-check:
-    push    rsi
-    push    rdi
-    mov     rsi, rcx              ; rsi = input string
-    lea     rdi, [rip+key]        ; rdi = key bytes
-    mov     ecx, 5                ; compare 5 bytes
-    repe    cmpsb
-    sete    al
-    movzx   eax, al
-    pop     rdi
-    pop     rsi
-    ret
-key: db 52h, 33h, 56h, 21h, 00h
+```
+0F 29 74 24 20
 ```
 
-What input makes `check` return 1? Would `&quot;R3V!!&quot;` also pass?
+Decode it: opcode, operands, addressing mode. Why does the prologue do this, and what would happen if `rsp+20h` were not a multiple of 16?
 
 ---
 
 ## Answer
 
-**`R3V!`** (bytes 52 33 56 21, then the null terminator). `&quot;R3V!!&quot;` fails: its 5th byte is `!`, not `00h`.
+**`movaps xmmword ptr [rsp+20h], xmm6`**: a 16-byte store of SSE register xmm6 to the stack.
+
+- `0F 29`: MOVAPS xmm/m128, xmm (the store direction; `0F 28` is the load). No `66` prefix, so it is the &quot;packed single&quot; form (`66 0F 29` = MOVAPD).
+- ModRM `74` = 01 110 100: mod=01 (disp8 follows), reg=110 = **xmm6**, rm=100 → SIB byte follows.
+- SIB `24` = 00 100 100: index=100 (none), base=100 = **rsp**. disp8 `20` → `[rsp+20h]`.
 
 ## Explanation
 
-- `repe cmpsb` compares byte `[rsi]` with `[rdi]`, steps both pointers forward, decrements `ecx`, and repeats while the bytes match and `ecx` is not 0. Afterwards ZF=1 only if the last compare matched, so `sete` means &quot;all 5 bytes equal&quot;. That makes it an inline `memcmp`.
-- Counting the trailing `00h` makes this an exact string match, not just a prefix check. Decode the key as ASCII: 52h=`R`, 33h=`3`, 56h=`V`, 21h=`!`.
-- `rsi`/`rdi` are callee-saved on Windows x64, which is why they get pushed and popped. The ABI guarantees the direction flag is clear, so the pointers move forward.
-</description><guid isPermaLink='false'>2026-12-14</guid><pubDate>Mon, 14 Dec 2026 02:30:47 +0000</pubDate></item></channel></rss>
+- On Windows x64, xmm6–xmm15 are callee-saved (nonvolatile). A function that uses xmm6 must store all 128 bits first and reload them before `ret`.
+- The &quot;A&quot; in MOVAPS means *aligned*: the address must be a multiple of 16, or the CPU raises #GP (an access violation crash). That&#x27;s one reason the ABI keeps rsp 16-byte aligned.
+- MOVUPS (`0F 11`) does the same copy with no alignment requirement. Compilers emit MOVAPS here because they know the frame is aligned.
+</description><guid isPermaLink='false'>2026-12-15</guid><pubDate>Tue, 15 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
