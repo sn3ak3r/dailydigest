@@ -1,52 +1,52 @@
 [
   {
-    "title": "Harvesting Private Keys at Internet Scale: A Ten Billion Signature Study of Weak Nonces in Digital Signatures",
-    "link": "https://arxiv.org/abs/2612.18307",
-    "blurb": "**Problem:** ECDSA-style signatures fail if the per-signature random number (nonce) is weak or repeated: anyone can then recover the private key.\n\n**Approach:** Per the title, the authors scanned about ten billion real-world signatures for weak nonces.\n\n**Result:** The paper page could not be fetched (arxiv.org is blocked by this run's network policy), so no figures are given here.\n\n**Why it matters:** A study at Internet scale shows how often deployed signers actually leak keys. Today's RUSTSEC-2026-0675 advisory (P-521 nonce reuse in the Rust ecdsa crate) is a live example.\n\n**Glossary:** *Nonce*: a one-time random value used in each signature. *ECDSA*: elliptic-curve digital signature algorithm. *RFC 6979*: deterministic nonce generation. *Lattice attack*: a way to recover a key from slightly biased nonces."
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "blurb": "A self-spreading worm (NemesIIS) uses a critical ASP.NET remote-code-execution flaw to infect Microsoft IIS servers, so unpatched Windows web servers are being compromised automatically."
   },
   {
-    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-    "blurb": "Official Mailbird installers and in-app updates for Windows shipped malware, so users who trusted the vendor's own channel were infected."
+    "title": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
+    "link": "https://arxiv.org/abs/2612.19419",
+    "blurb": "**Problem:** AI agents act by emitting tool calls. If the memory holding those calls can be corrupted, an attacker can steer what the agent does.\n\n**Approach:** Per the title, the authors use Rowhammer to flip bits in memory and hijack an agent's tool calls.\n\n**Result:** The paper page could not be fetched (arxiv.org is blocked by this run's network policy), so no figures are given here.\n\n**Why it matters:** It turns a hardware fault into control over the actions of agents running on shared hardware.\n\n**Glossary:** *Rowhammer*: repeatedly accessing DRAM rows to flip bits in neighbouring rows. *Tool call*: an agent's structured request to run an external function. *Bit flip*: a single 0↔1 change in memory."
   },
   {
-    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-    "blurb": "Attackers exploit a critical Vite dev-server bug to plant backdoors that target AI coding agents like Claude Code and Codex."
+    "title": "GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention",
+    "link": "https://arxiv.org/abs/2612.21982",
+    "blurb": "**Problem:** Web pages can use the GPU, and shared hardware can leak what other processes are doing.\n\n**Approach:** Per the title, a web page measures contention on the GPU's command queue to build a high-frequency side channel.\n\n**Result:** The paper page could not be fetched (arxiv.org is blocked by this run's network policy), so no figures are given here.\n\n**Why it matters:** If a web page alone can watch GPU activity at a fine time scale, it may be able to infer activity in other tabs or apps, with no install or permission needed.\n\n**Glossary:** *Side channel*: information leaked through timing or resource use, not through the data itself. *Contention*: slowdown caused by competing for a shared resource. *Command queue*: the GPU's list of pending work. *WebGPU*: the browser API that gives pages access to the GPU."
   },
   {
-    "title": "A year after Doom modding drama spawned a shiny new fork, the source port that underpins tons of popular Doom mods has been archived",
-    "link": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
-    "blurb": "The GZDoom source port, which many popular Doom mods depend on, has been archived a year after the fork that split its community."
+    "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+    "link": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+    "blurb": "Garry's Mod successor s&box, built on Source 2, goes free-to-play. Its creator says monetisation is still unsolved."
   },
   {
-    "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-    "link": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-    "blurb": "Path of Exile 2 hit nearly 1 million concurrent players at its 1.0 launch, a record for the game."
+    "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+    "link": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+    "blurb": "1047 Games' founders explain what went wrong with Splitgate 2 and say they seriously considered shutting the studio down."
   },
   {
-    "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
-    "link": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
-    "blurb": "Researchers created topological polar vortices in bulk piezoelectric crystals for the first time. Before this they had only been made in thin films."
+    "title": "X-ray method reveals hidden defects in qubits",
+    "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+    "blurb": "A new X-ray technique finds hidden material defects in qubits. Those defects are a known source of decoherence."
   },
   {
-    "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-    "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-    "blurb": "Monkeys solved knapsack-style choice problems using strategies that resemble known algorithms."
+    "title": "Thousands of tiny lab quakes reveal how water changes a chain reaction inside rock",
+    "link": "https://phys.org/news/2026-12-thousands-tiny-lab-quakes-reveal.html",
+    "blurb": "Thousands of small lab earthquakes show how water changes the chain reaction of rock failure."
   },
   {
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "link": "https://github.com/ds-kimi/keytremor",
-    "blurb": "**Problem:** Laptops contain motion sensors that any app may read, and typing makes the chassis vibrate.\n\n**Approach:** Per the title, keytremor reads the MacBook's built-in motion sensor and infers keystrokes from those vibrations.\n\n**Result:** The repo page could not be fetched (GitHub access to this repo is not enabled for this session), so no accuracy numbers are given here.\n\n**Why it matters:** If it works, it is a side channel that needs no microphone or keyboard permission. Sensor access on laptops then becomes a privacy concern.\n\n**Glossary:** *Side channel*: leaking data through physical effects. *Accelerometer/IMU*: a motion sensor. *Keystroke inference*: guessing typed keys from indirect signals."
+    "title": "Engine Tuning and Digital Dash on the Game Boy",
+    "link": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+    "blurb": "A Game Boy repurposed as an engine-tuning tool and digital dashboard for a car."
   },
   {
-    "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
-    "link": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
-    "blurb": "A metallurgical microscope with a motorized auto stage stitches gigapixel images."
+    "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+    "link": "https://luke8086.dev/neonterm/",
+    "blurb": "NeonTerm is a new terminal emulator for DOS that supports Unicode."
   },
   {
-    "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
-    "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
-    "blurb": "A cheap hotplate gets a new controller and enclosure, turning it into a better reflow or lab tool."
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "link": "https://github.com/rfgplk/fibmalloc",
+    "blurb": "Fibmalloc is a new general-purpose memory allocator whose author claims it is the fastest. Treat that as unverified until benchmarked."
   }
 ]
