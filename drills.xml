@@ -1,26 +1,39 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-15: decode-instruction</title><link></link><description># Decode drill — 2026-12-15
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-16: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-16
 
-Target: Windows x86-64. This sits in a function prologue, right after `sub rsp, 38h`:
+Target: Windows x86-64 (MSVC).
 
+Reverse this to equivalent C:
+
+```asm
+mk:
+    mov     dword ptr [rcx], edx
+    mov     dword ptr [rcx+4], r8d
+    lea     eax, [rdx+r8]
+    mov     dword ptr [rcx+8], eax
+    mov     rax, rcx
+    ret
 ```
-0F 29 74 24 20
-```
 
-Decode it: opcode, operands, addressing mode. Why does the prologue do this, and what would happen if `rsp+20h` were not a multiple of 16?
+The C source takes only **two** `int` parameters. So what is in `rcx`, and why does the function return it in `rax`?
 
 ---
 
 ## Answer
 
-**`movaps xmmword ptr [rsp+20h], xmm6`**: a 16-byte store of SSE register xmm6 to the stack.
+```c
+struct Trio { int a, b, sum; };   /* 12 bytes */
 
-- `0F 29`: MOVAPS xmm/m128, xmm (the store direction; `0F 28` is the load). No `66` prefix, so it is the &quot;packed single&quot; form (`66 0F 29` = MOVAPD).
-- ModRM `74` = 01 110 100: mod=01 (disp8 follows), reg=110 = **xmm6**, rm=100 → SIB byte follows.
-- SIB `24` = 00 100 100: index=100 (none), base=100 = **rsp**. disp8 `20` → `[rsp+20h]`.
+struct Trio mk(int a, int b) {
+    struct Trio t = { a, b, a + b };
+    return t;
+}
+```
+
+`rcx` is a **hidden pointer** to a 12-byte buffer the caller reserved for the result. The real args shift over by one: `a` is in `edx`, `b` in `r8d`.
 
 ## Explanation
 
-- On Windows x64, xmm6–xmm15 are callee-saved (nonvolatile). A function that uses xmm6 must store all 128 bits first and reload them before `ret`.
-- The &quot;A&quot; in MOVAPS means *aligned*: the address must be a multiple of 16, or the CPU raises #GP (an access violation crash). That&#x27;s one reason the ABI keeps rsp 16-byte aligned.
-- MOVUPS (`0F 11`) does the same copy with no alignment requirement. Compilers emit MOVAPS here because they know the frame is aligned.
-</description><guid isPermaLink='false'>2026-12-15</guid><pubDate>Tue, 15 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
+- On Windows x64, a struct is returned in `rax` only if it is 1, 2, 4 or 8 bytes. `struct Trio` is 12, so the caller passes a buffer address as a secret first argument in `rcx`.
+- Every visible argument moves one register to the right (rdx, r8, r9, then the stack). Seeing `rcx` used only as a base pointer and the &quot;first&quot; value in `edx` is the giveaway.
+- The ABI also requires the callee to return that same buffer address in `rax`, hence the final `mov rax, rcx`.
+</description><guid isPermaLink='false'>2026-12-16</guid><pubDate>Wed, 16 Dec 2026 02:30:41 +0000</pubDate></item></channel></rss>

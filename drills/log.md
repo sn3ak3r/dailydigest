@@ -122,3 +122,4 @@
 2026-12-13 | reverse-function | fifth integer argument passed on the stack at [rsp+28h] (8-byte return address + 32-byte shadow space), only rcx/rdx/r8/r9 in registers, r8d/r9d 32-bit sub-registers, offset shifts after push/sub rsp, imul with stack memory operand
 2026-12-14 | crackme | repe cmpsb string compare (inline memcmp), implicit rsi/rdi/ecx operands, ZF after repe meaning all bytes matched, counted null terminator forcing exact length, hex key bytes decoded as ASCII, rsi/rdi callee-saved
 2026-12-15 | decode-instruction | SSE MOVAPS store 0F 29 /r (vs 0F 28 load, 66 0F 29 MOVAPD, 0F 11 MOVUPS), ModRM reg field naming xmm6, rsp SIB base with disp8, xmm6-xmm15 callee-saved on Windows x64, 16-byte alignment #GP fault
+2026-12-16 | reverse-function | struct returned by value via hidden pointer in rcx (only 1/2/4/8-byte structs come back in rax), visible args shifted to rdx/r8, writes through [rcx+offset], callee returns the buffer address in rax
