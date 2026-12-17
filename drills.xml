@@ -1,39 +1,34 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-16: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-16
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-17: crackme</title><link></link><description># Crackme drill — 2026-12-17
 
-Target: Windows x86-64 (MSVC).
-
-Reverse this to equivalent C:
+Target: Windows x86-64. `int check(int x)` returns 1 on success.
 
 ```asm
-mk:
-    mov     dword ptr [rcx], edx
-    mov     dword ptr [rcx+4], r8d
-    lea     eax, [rdx+r8]
-    mov     dword ptr [rcx+8], eax
-    mov     rax, rcx
+check:
+    mov     eax, ecx          ; eax = x
+    sar     eax, 4            ; arithmetic shift right by 4
+    cmp     eax, -3           ; must be -3 (0FFFFFFFDh)
+    jne     fail
+    and     ecx, 0Fh          ; low nibble of x
+    cmp     ecx, 5
+    jne     fail
+    mov     eax, 1
+    ret
+fail:
+    xor     eax, eax
     ret
 ```
 
-The C source takes only **two** `int` parameters. So what is in `rcx`, and why does the function return it in `rax`?
+Which `x` passes? Is it unique? Bonus: for that `x`, does C&#x27;s `x / 16` equal the `sar` result?
 
 ---
 
 ## Answer
 
-```c
-struct Trio { int a, b, sum; };   /* 12 bytes */
-
-struct Trio mk(int a, int b) {
-    struct Trio t = { a, b, a + b };
-    return t;
-}
-```
-
-`rcx` is a **hidden pointer** to a 12-byte buffer the caller reserved for the result. The real args shift over by one: `a` is in `edx`, `b` in `r8d`.
+**x = -43** (0FFFFFFD5h), the only input that passes. Bonus: no. C&#x27;s `-43 / 16` is **-2**, but `sar` gives **-3**.
 
 ## Explanation
 
-- On Windows x64, a struct is returned in `rax` only if it is 1, 2, 4 or 8 bytes. `struct Trio` is 12, so the caller passes a buffer address as a secret first argument in `rcx`.
-- Every visible argument moves one register to the right (rdx, r8, r9, then the stack). Seeing `rcx` used only as a base pointer and the &quot;first&quot; value in `edx` is the giveaway.
-- The ABI also requires the callee to return that same buffer address in `rax`, hence the final `mov rax, rcx`.
-</description><guid isPermaLink='false'>2026-12-16</guid><pubDate>Wed, 16 Dec 2026 02:30:41 +0000</pubDate></item></channel></rss>
+- `sar` is a shift that keeps the sign. The vacated top bits get copies of the sign bit, so FFFFFFD5h &gt;&gt; 4 = FFFFFFFDh = -3. A plain `shr` would fill with zeros and give 0FFFFFFDh.
+- Work backward: `sar` result -3 fixes bits 4–31 as FFFFFFDh, and the `and`/`cmp` pins the low nibble to 5. So x = FFFFFFD5h = -3·16 + 5 = -43. Every bit is fixed, so the answer is unique.
+- `sar` rounds toward negative infinity (floor), but C&#x27;s `/` truncates toward zero. That&#x27;s why compilers emit extra fix-up instructions for a signed `x / 16`, not a lone `sar`.
+</description><guid isPermaLink='false'>2026-12-17</guid><pubDate>Thu, 17 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
