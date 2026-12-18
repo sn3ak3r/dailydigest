@@ -124,3 +124,4 @@
 2026-12-15 | decode-instruction | SSE MOVAPS store 0F 29 /r (vs 0F 28 load, 66 0F 29 MOVAPD, 0F 11 MOVUPS), ModRM reg field naming xmm6, rsp SIB base with disp8, xmm6-xmm15 callee-saved on Windows x64, 16-byte alignment #GP fault
 2026-12-16 | reverse-function | struct returned by value via hidden pointer in rcx (only 1/2/4/8-byte structs come back in rax), visible args shifted to rdx/r8, writes through [rcx+offset], callee returns the buffer address in rax
 2026-12-17 | crackme | sar arithmetic right shift (sign-fill vs shr zero-fill), backward-solving high bits from a negative sar result plus and-0Fh low-nibble pin (unique x=-43), sar floors toward -inf vs C signed / truncating toward zero
+2026-12-18 | decode-instruction | MOVSX r32,r/m8 (0F BE /r) sign-extending byte load vs MOVZX 0F B6, bit 7 copied into upper bits (9Ch -> -100 vs 156), mod=01 [rdx+8] disp8, second arg in rdx, MSVC plain char signed

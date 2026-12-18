@@ -1,34 +1,26 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-17: crackme</title><link></link><description># Crackme drill — 2026-12-17
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-18: decode-instruction</title><link></link><description># Decode drill — 2026-12-18
 
-Target: Windows x86-64. `int check(int x)` returns 1 on success.
+Target: Windows x86-64. This is the first instruction of a function `int f(int a, struct S *p)`:
 
-```asm
-check:
-    mov     eax, ecx          ; eax = x
-    sar     eax, 4            ; arithmetic shift right by 4
-    cmp     eax, -3           ; must be -3 (0FFFFFFFDh)
-    jne     fail
-    and     ecx, 0Fh          ; low nibble of x
-    cmp     ecx, 5
-    jne     fail
-    mov     eax, 1
-    ret
-fail:
-    xor     eax, eax
-    ret
+```
+0F BE 42 08
 ```
 
-Which `x` passes? Is it unique? Bonus: for that `x`, does C&#x27;s `x / 16` equal the `sar` result?
+Decode it: opcode, operands, addressing mode. If the byte in memory is `9Ch`, what ends up in eax? What would it be if the opcode were `0F B6` instead?
 
 ---
 
 ## Answer
 
-**x = -43** (0FFFFFFD5h), the only input that passes. Bonus: no. C&#x27;s `-43 / 16` is **-2**, but `sar` gives **-3**.
+**`movsx eax, byte ptr [rdx+8]`**: load one byte from `p+8` and sign-extend it to 32 bits.
+
+- `0F BE`: MOVSX r32, r/m8 (two-byte opcode; its sibling `0F B6` is MOVZX).
+- ModRM `42` = 01 000 010: mod=01 (disp8 follows), reg=000 = **eax** (destination), rm=010 = **rdx**. disp8 `08` → `[rdx+8]`.
+- Byte `9Ch`: MOVSX gives **FFFFFF9Ch = -100**. MOVZX (`0F B6`) would give **0000009Ch = 156**.
 
 ## Explanation
 
-- `sar` is a shift that keeps the sign. The vacated top bits get copies of the sign bit, so FFFFFFD5h &gt;&gt; 4 = FFFFFFFDh = -3. A plain `shr` would fill with zeros and give 0FFFFFFDh.
-- Work backward: `sar` result -3 fixes bits 4–31 as FFFFFFDh, and the `and`/`cmp` pins the low nibble to 5. So x = FFFFFFD5h = -3·16 + 5 = -43. Every bit is fixed, so the answer is unique.
-- `sar` rounds toward negative infinity (floor), but C&#x27;s `/` truncates toward zero. That&#x27;s why compilers emit extra fix-up instructions for a signed `x / 16`, not a lone `sar`.
-</description><guid isPermaLink='false'>2026-12-17</guid><pubDate>Thu, 17 Dec 2026 02:30:53 +0000</pubDate></item></channel></rss>
+- MOVSX copies the byte&#x27;s top bit (bit 7) into every higher bit. `9Ch` has bit 7 set, so the upper bits become all 1s. MOVZX always fills them with 0s.
+- `p` is the second argument, so it arrives in rdx (rcx holds `a`). `[rdx+8]` is a `char` field at offset 8 of the struct.
+- In MSVC, plain `char` is signed, so reading a `char` field compiles to MOVSX. Reading an `unsigned char` field compiles to MOVZX.
+</description><guid isPermaLink='false'>2026-12-18</guid><pubDate>Fri, 18 Dec 2026 02:30:52 +0000</pubDate></item></channel></rss>
