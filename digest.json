@@ -1,52 +1,52 @@
 [
   {
-    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-    "blurb": "A WeChat exploit linked to spyware vendor Candiru ran code on Android phones with no clicks, triggered by a friend request."
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "blurb": "**Problem:** Per the title, attackers are exploiting something called NemesIIS, apparently tied to Microsoft IIS web servers, and the activity ends in ransomware.\n\n**Approach:** The article traces the full intrusion chain, from scanning for targets through initial exploitation to deploying ransomware.\n\n**Result:** The article could not be fetched (BleepingComputer returned 403), so no technical details or victim counts are given here.\n\n**Why it matters:** IIS is common on Windows server estates, and a documented recon-to-ransomware chain gives defenders points to detect and break the attack. Hackaday's weekly security roundup also covers \"NemesIIS fallout\".\n\n**Glossary:** *IIS*: Microsoft's web server. *Reconnaissance*: scanning to find targets. *Initial access*: the first foothold. *Ransomware*: malware that encrypts data for extortion."
   },
   {
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "blurb": "Pendlock, a new Rust backdoor, runs only on machines the attacker has approved, which keeps it quiet inside sandboxes and analysis labs."
+    "title": "SoK: The Role of Metadata Recovery for Stripped Monolithic Firmware",
+    "link": "https://arxiv.org/abs/2612.28317",
+    "blurb": "**Problem:** Firmware for embedded devices is usually shipped as one stripped blob, with no symbols, function names or section layout. That makes reverse engineering and security analysis slow.\n\n**Approach:** Going by the title, this is a systematization-of-knowledge paper. It surveys and organizes the techniques for recovering that missing metadata (load address, function boundaries, names, types) from monolithic firmware.\n\n**Result:** The paper could not be fetched (arxiv.org is blocked by this run's network policy), so no findings are given here.\n\n**Why it matters:** Recovering metadata is the first step for every firmware RE tool, so a map of what works guides tooling and research.\n\n**Glossary:** *SoK*: a survey that organizes a research field. *Stripped*: debug symbols removed. *Monolithic firmware*: a single image with no OS file layout. *Base address*: where the image loads in memory."
   },
   {
-    "title": "Orchestrated Chaos: Transforming Stochastic Race Conditions into Deterministic Exploits",
-    "link": "https://arxiv.org/abs/2612.14634",
-    "blurb": "**Problem:** Race-condition bugs are real, but exploits that depend on them usually work only by luck, because thread timing is random.\n\n**Approach:** Per the title, the authors control scheduling and timing so that a race lands the same way every time.\n\n**Result:** The paper could not be fetched (arxiv.org is blocked by this run's network policy), so no figures are given here.\n\n**Why it matters:** If races can be made deterministic, bugs once rated 'hard to exploit' need higher severity and faster patching.\n\n**Glossary:** *Race condition*: a bug where the outcome depends on which thread runs first. *Stochastic*: random. *Deterministic*: the same result every run. *Exploit primitive*: a basic capability an attacker builds on."
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "blurb": "A side channel reportedly lets any website infer 1Password vault data. That would be a technique-level flaw, not a breach."
   },
   {
-    "title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
-    "link": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
-    "blurb": "GameMaker, the engine behind Undertale and Spelunky, is laying off staff and changing its business model. Indie developers who use it should watch for licensing changes."
+    "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+    "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+    "blurb": "Dean Hall, the DayZ creator, has released a new submarine management game on his own new platform. It is another indie attempt to distribute outside the big stores."
   },
   {
-    "title": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
-    "link": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-    "blurb": "The Long Dark 2 adds a detailed fire-building system that goes beyond most survival games. It is an example of a simulation system driving play."
+    "title": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
+    "link": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
+    "blurb": "More than 160 developers at Blackbird Interactive have unionised, one of the larger union drives at a North American studio."
   },
   {
-    "title": "Danish LEGO enthusiast and mathematician completes 20-year quest to figure out how many ways 11 bricks can fit together",
-    "link": "https://phys.org/news/2026-12-danish-lego-enthusiast-mathematician-year.html",
-    "blurb": "A mathematician has finished a 20-year count of how many ways 11 LEGO bricks can fit together, a hard problem in combinatorial enumeration."
+    "title": "Oil field microbes make methane with a chemical fingerprint once thought to signal geological origins",
+    "link": "https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html",
+    "blurb": "Microbes in oil fields make methane with an isotopic signature thought to mean a geological source. That weakens a common test for telling biological methane from geological methane."
   },
   {
-    "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
-    "link": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
-    "blurb": "A new model explains how the Moon lost light elements such as zinc without a giant impact, which challenges the standard account of how the Moon formed."
+    "title": "Physicists uncover a fundamental rule for magnetic memory switching",
+    "link": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+    "blurb": "A newly found rule for how magnetic bits switch could guide the design of faster, lower-power MRAM-style memory."
   },
   {
-    "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
-    "link": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
-    "blurb": "An ESP32-based software-defined radio now receives LTE signals. The writeup covers the build and warns about FCC rules on transmitting."
+    "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
+    "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+    "blurb": "A 50×9 mechanical flip display driven by only 9 solenoids and one motor, a clever way to cut down the number of actuators."
   },
   {
-    "title": "BX3D Engine for NES",
-    "link": "https://www.bxfoundry.com/bx3d/",
-    "blurb": "**Problem:** The NES has no 3D hardware, a slow 8-bit CPU and very little RAM, so real-time 3D is close to impossible on it.\n\n**Approach:** Per the title, BX3D is a 3D rendering engine written for stock NES hardware. Details could not be confirmed.\n\n**Result:** The project page could not be fetched (bxfoundry.com is blocked by this run's network policy), so no frame rates or techniques are given here.\n\n**Why it matters:** It shows how much careful engineering can get out of very old hardware, and homebrew NES developers could use it.\n\n**Glossary:** *NES*: Nintendo's 1985 8-bit console. *Homebrew*: software made by hobbyists for retail hardware. *PPU*: the NES graphics chip."
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "link": "https://github.com/V3sr/chonk.cpp",
+    "blurb": "chonk.cpp, an open-source inference engine, claims about 108 tokens/s for a 95B model on a single RTX 3090. The code is on GitHub."
   },
   {
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "link": "https://github.com/FedNazar/KittenRed",
-    "blurb": "Kitten Red is an open-source compressor that gets close to zlib -9 compression ratios while decoding at about LZ4 speed. Code is on GitHub."
+    "title": "Line Follower Uses Reinforcement Learning",
+    "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+    "blurb": "A line-following robot that learns to steer with reinforcement learning instead of a hand-tuned PID loop."
   }
 ]
