@@ -1,26 +1,40 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-18: decode-instruction</title><link></link><description># Decode drill — 2026-12-18
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-19: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-19
 
-Target: Windows x86-64. This is the first instruction of a function `int f(int a, struct S *p)`:
+Target: Windows x86-64 (MSVC). `g` is another function, `int g(int)`.
 
+Reverse this to equivalent C:
+
+```asm
+f:
+    push    rbx
+    sub     rsp, 20h
+    mov     ebx, edx
+    call    g
+    add     eax, ebx
+    add     rsp, 20h
+    pop     rbx
+    ret
 ```
-0F BE 42 08
-```
 
-Decode it: opcode, operands, addressing mode. If the byte in memory is `9Ch`, what ends up in eax? What would it be if the opcode were `0F B6` instead?
+Why does `f` copy `edx` into `ebx` instead of just using `edx` after the call? And why `sub rsp, 20h`?
 
 ---
 
 ## Answer
 
-**`movsx eax, byte ptr [rdx+8]`**: load one byte from `p+8` and sign-extend it to 32 bits.
+```c
+int g(int);
 
-- `0F BE`: MOVSX r32, r/m8 (two-byte opcode; its sibling `0F B6` is MOVZX).
-- ModRM `42` = 01 000 010: mod=01 (disp8 follows), reg=000 = **eax** (destination), rm=010 = **rdx**. disp8 `08` → `[rdx+8]`.
-- Byte `9Ch`: MOVSX gives **FFFFFF9Ch = -100**. MOVZX (`0F B6`) would give **0000009Ch = 156**.
+int f(int x, int y) {
+    return g(x) + y;
+}
+```
+
+`x` is already in `ecx`, which is exactly where `g` wants its first argument, so `f` never touches it. `y` arrives in `edx`.
 
 ## Explanation
 
-- MOVSX copies the byte&#x27;s top bit (bit 7) into every higher bit. `9Ch` has bit 7 set, so the upper bits become all 1s. MOVZX always fills them with 0s.
-- `p` is the second argument, so it arrives in rdx (rcx holds `a`). `[rdx+8]` is a `char` field at offset 8 of the struct.
-- In MSVC, plain `char` is signed, so reading a `char` field compiles to MOVSX. Reading an `unsigned char` field compiles to MOVZX.
-</description><guid isPermaLink='false'>2026-12-18</guid><pubDate>Fri, 18 Dec 2026 02:30:52 +0000</pubDate></item></channel></rss>
+- `rdx` is **volatile** (caller-saved): `g` may destroy it. `rbx` is **non-volatile** (callee-saved): `g` must give it back unchanged. So `y` is parked in `ebx` to survive the call, and `f` saves/restores the caller&#x27;s `rbx` with `push`/`pop`.
+- `sub rsp, 20h` reserves the 32-byte **shadow space** that every caller must provide before a `call`, even when the callee takes one argument.
+- Alignment: on entry `rsp` is 8 off a 16-byte boundary (return address). `push rbx` (+8) and `20h` (+32) bring it back to 16-aligned at the `call`, as the ABI requires.
+</description><guid isPermaLink='false'>2026-12-19</guid><pubDate>Sat, 19 Dec 2026 02:31:00 +0000</pubDate></item></channel></rss>
