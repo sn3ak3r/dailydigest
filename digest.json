@@ -1,52 +1,52 @@
 [
   {
-    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "blurb": "**Problem:** Per the title, attackers are exploiting something called NemesIIS, apparently tied to Microsoft IIS web servers, and the activity ends in ransomware.\n\n**Approach:** The article traces the full intrusion chain, from scanning for targets through initial exploitation to deploying ransomware.\n\n**Result:** The article could not be fetched (BleepingComputer returned 403), so no technical details or victim counts are given here.\n\n**Why it matters:** IIS is common on Windows server estates, and a documented recon-to-ransomware chain gives defenders points to detect and break the attack. Hackaday's weekly security roundup also covers \"NemesIIS fallout\".\n\n**Glossary:** *IIS*: Microsoft's web server. *Reconnaissance*: scanning to find targets. *Initial access*: the first foothold. *Ransomware*: malware that encrypts data for extortion."
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "blurb": "Google reportedly found a second path to a critical Linux kernel bug that no longer needs Multipath TCP, so turning MPTCP off may not protect you."
   },
   {
-    "title": "SoK: The Role of Metadata Recovery for Stripped Monolithic Firmware",
-    "link": "https://arxiv.org/abs/2612.28317",
-    "blurb": "**Problem:** Firmware for embedded devices is usually shipped as one stripped blob, with no symbols, function names or section layout. That makes reverse engineering and security analysis slow.\n\n**Approach:** Going by the title, this is a systematization-of-knowledge paper. It surveys and organizes the techniques for recovering that missing metadata (load address, function boundaries, names, types) from monolithic firmware.\n\n**Result:** The paper could not be fetched (arxiv.org is blocked by this run's network policy), so no findings are given here.\n\n**Why it matters:** Recovering metadata is the first step for every firmware RE tool, so a map of what works guides tooling and research.\n\n**Glossary:** *SoK*: a survey that organizes a research field. *Stripped*: debug symbols removed. *Monolithic firmware*: a single image with no OS file layout. *Base address*: where the image loads in memory."
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "blurb": "Fake 'fix' comments on OpenAI Codex and Claude Code GitHub issues push malware. This is supply-chain bait aimed at developers."
   },
   {
-    "title": "Side-channel attack could leak 1Password vault data to any site",
-    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "blurb": "A side channel reportedly lets any website infer 1Password vault data. That would be a technique-level flaw, not a breach."
+    "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+    "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+    "blurb": "Fans hit a modding milestone: Metal Gear Solid 1 now renders at 60fps, which takes real engine work on a frame-locked PS1 game."
   },
   {
-    "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
-    "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-    "blurb": "Dean Hall, the DayZ creator, has released a new submarine management game on his own new platform. It is another indie attempt to distribute outside the big stores."
+    "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+    "link": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+    "blurb": "Myst co-creator Rand Miller is leaving Cyan Worlds after 40 years, a big leadership change at a founding indie studio."
   },
   {
-    "title": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
-    "link": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
-    "blurb": "More than 160 developers at Blackbird Interactive have unionised, one of the larger union drives at a North American studio."
+    "title": "Most small near-Earth asteroids are spinning wildly fast",
+    "link": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+    "blurb": "A survey finds most small near-Earth asteroids spin very fast, which constrains how loosely bound rubble piles can be."
   },
   {
-    "title": "Oil field microbes make methane with a chemical fingerprint once thought to signal geological origins",
-    "link": "https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html",
-    "blurb": "Microbes in oil fields make methane with an isotopic signature thought to mean a geological source. That weakens a common test for telling biological methane from geological methane."
+    "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+    "link": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+    "blurb": "A 2-tesla magnetic field shifted exciton energies by a record amount in a layered semiconductor, a step toward magnetically tunable optoelectronics."
   },
   {
-    "title": "Physicists uncover a fundamental rule for magnetic memory switching",
-    "link": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
-    "blurb": "A newly found rule for how magnetic bits switch could guide the design of faster, lower-power MRAM-style memory."
+    "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+    "link": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
+    "blurb": "WiiDot ports the Godot engine to the Nintendo Wii, getting a modern engine running on 2006 hardware with 88MB of RAM."
   },
   {
-    "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
-    "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
-    "blurb": "A 50×9 mechanical flip display driven by only 9 solenoids and one motor, a clever way to cut down the number of actuators."
+    "title": "Making an Electron Source for your DIY Electron Microscope",
+    "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+    "blurb": "A documented build of an electron source, the hardest part of a DIY electron microscope."
   },
   {
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "link": "https://github.com/V3sr/chonk.cpp",
-    "blurb": "chonk.cpp, an open-source inference engine, claims about 108 tokens/s for a 95B model on a single RTX 3090. The code is on GitHub."
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "link": "https://mrbruh.com/zoom/#exploitation",
+    "blurb": "**Problem:** Zoom ships its own video codec, so the code that decodes it gets less outside review than standard codecs do.\n\n**Approach:** The researcher says they found a remote-code-execution zero-day in that codec. Writeups like this usually fuzz or reverse-engineer the decoder and then chain the memory bug into code execution.\n\n**Result:** The page could not be fetched (mrbruh.com is blocked by the network policy), so the bug class, the exploit chain and the patch status are unverified.\n\n**Why it matters:** Video sent by an attacker could run code on a call participant's machine, with no click needed.\n\n**Glossary:** *Codec*: video encoder/decoder. *Zero-day*: flaw with no patch yet. *RCE*: remote code execution. *Fuzzing*: feeding random inputs to find crashes."
   },
   {
-    "title": "Line Follower Uses Reinforcement Learning",
-    "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
-    "blurb": "A line-following robot that learns to steer with reinforcement learning instead of a hand-tuned PID loop."
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "blurb": "**Problem:** A new backdoor called SUOMIRAT is spreading through ClickFix lures, which trick users into pasting attacker commands themselves.\n\n**Approach:** Per the title, it is written in Rust and can spread on its own (worm). Rust binaries are harder to reverse-engineer than C ones.\n\n**Result:** The article could not be fetched (thehackernews.com is blocked by the network policy), so the infection chain, the C2 details and the targets are unverified.\n\n**Why it matters:** Pairing user-run commands with self-spreading lets one bad paste turn into a whole-network compromise.\n\n**Glossary:** *RAT*: remote access trojan. *ClickFix*: fake 'fix' prompt telling the user to run a command. *Worming*: self-propagation. *C2*: command-and-control server."
   }
 ]
