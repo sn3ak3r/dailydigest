@@ -126,3 +126,4 @@
 2026-12-17 | crackme | sar arithmetic right shift (sign-fill vs shr zero-fill), backward-solving high bits from a negative sar result plus and-0Fh low-nibble pin (unique x=-43), sar floors toward -inf vs C signed / truncating toward zero
 2026-12-18 | decode-instruction | MOVSX r32,r/m8 (0F BE /r) sign-extending byte load vs MOVZX 0F B6, bit 7 copied into upper bits (9Ch -> -100 vs 156), mod=01 [rdx+8] disp8, second arg in rdx, MSVC plain char signed
 2026-12-19 | reverse-function | non-leaf function calling another: value kept across call in callee-saved rbx (push/pop) because rdx is volatile, sub rsp,20h shadow space before call, push+20h restoring 16-byte rsp alignment at the call, ecx arg passed through untouched
+2026-12-20 | crackme | jo jump-on-overflow (opcode 70) after add eax,eax, OF signed overflow vs CF unsigned carry, two wraparound preimages of 2x = 0FFFFFFF6h (-5 and 7FFFFFFBh), jo rejecting the aliased one, jc picking the opposite input
