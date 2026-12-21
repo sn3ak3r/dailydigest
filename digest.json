@@ -1,52 +1,52 @@
 [
   {
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "blurb": "Google reportedly found a second path to a critical Linux kernel bug that no longer needs Multipath TCP, so turning MPTCP off may not protect you."
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "blurb": "A hacker was sentenced for Russian-backed attacks on the U.S. energy sector, a legal outcome for attacks on critical infrastructure."
   },
   {
-    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "blurb": "Fake 'fix' comments on OpenAI Codex and Claude Code GitHub issues push malware. This is supply-chain bait aimed at developers."
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "blurb": "Five fake Meta apps on Apple's App Store took over Facebook accounts even with 2FA on, likely by stealing session tokens."
   },
   {
-    "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-    "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-    "blurb": "Fans hit a modding milestone: Metal Gear Solid 1 now renders at 60fps, which takes real engine work on a frame-locked PS1 game."
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "blurb": "Attackers are using two flaws in an Acronis backup plugin, putting shared Linux hosting servers at risk. Patch now."
   },
   {
-    "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-    "link": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-    "blurb": "Myst co-creator Rand Miller is leaving Cyan Worlds after 40 years, a big leadership change at a founding indie studio."
+    "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+    "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+    "blurb": "Arrowhead says Helldivers 2's core systems were 'crumbling under their own weight' and it is reworking them, a rare look at live-service technical debt."
   },
   {
-    "title": "Most small near-Earth asteroids are spinning wildly fast",
-    "link": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
-    "blurb": "A survey finds most small near-Earth asteroids spin very fast, which constrains how loosely bound rubble piles can be."
+    "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+    "blurb": "Queen's Domain, made by two people, sold 500k copies in under two months, a notable indie success."
   },
   {
-    "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-    "link": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
-    "blurb": "A 2-tesla magnetic field shifted exciton energies by a record amount in a layered semiconductor, a step toward magnetically tunable optoelectronics."
+    "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+    "link": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+    "blurb": "Machine learning picked out thousands of earthquakes off Puerto Rico that earlier methods missed, giving a sharper picture of seismic hazard."
   },
   {
-    "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
-    "link": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
-    "blurb": "WiiDot ports the Godot engine to the Nintendo Wii, getting a modern engine running on 2006 hardware with 88MB of RAM."
+    "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+    "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+    "blurb": "Gaia's latest data release adds thousands of new exoplanet candidates from star wobble measurements."
   },
   {
-    "title": "Making an Electron Source for your DIY Electron Microscope",
-    "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
-    "blurb": "A documented build of an electron source, the hardest part of a DIY electron microscope."
+    "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+    "link": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+    "blurb": "Someone built a working web browser from scratch in 6000 lines of C, a small enough codebase to read and learn from."
   },
   {
-    "title": "Finding a zero-day RCE in Zoom's custom video codec",
-    "link": "https://mrbruh.com/zoom/#exploitation",
-    "blurb": "**Problem:** Zoom ships its own video codec, so the code that decodes it gets less outside review than standard codecs do.\n\n**Approach:** The researcher says they found a remote-code-execution zero-day in that codec. Writeups like this usually fuzz or reverse-engineer the decoder and then chain the memory bug into code execution.\n\n**Result:** The page could not be fetched (mrbruh.com is blocked by the network policy), so the bug class, the exploit chain and the patch status are unverified.\n\n**Why it matters:** Video sent by an attacker could run code on a call participant's machine, with no click needed.\n\n**Glossary:** *Codec*: video encoder/decoder. *Zero-day*: flaw with no patch yet. *RCE*: remote code execution. *Fuzzing*: feeding random inputs to find crashes."
+    "title": "Pwning the Wii: Contentbomb",
+    "link": "https://layle.me/posts/contentbomb/",
+    "blurb": "**Problem:** The Wii's security has been studied for years, but new entry points still turn up. **Approach:** The author describes a new exploit chain called \"Contentbomb\". Judging by the name, it abuses how the console handles installed content files to get unsigned code running. **Result:** A documented way to run homebrew on a Wii. **Why it matters:** It is a full exploit writeup from start to finish, useful practice in console reverse engineering. *(Written from the title only, because the page was blocked.)* **Glossary:** *Pwn*: take control of a system. *Homebrew*: software the console maker did not approve. *Exploit chain*: several bugs used one after another. *Signed code*: code the console checks before it runs."
   },
   {
-    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "blurb": "**Problem:** A new backdoor called SUOMIRAT is spreading through ClickFix lures, which trick users into pasting attacker commands themselves.\n\n**Approach:** Per the title, it is written in Rust and can spread on its own (worm). Rust binaries are harder to reverse-engineer than C ones.\n\n**Result:** The article could not be fetched (thehackernews.com is blocked by the network policy), so the infection chain, the C2 details and the targets are unverified.\n\n**Why it matters:** Pairing user-run commands with self-spreading lets one bad paste turn into a whole-network compromise.\n\n**Glossary:** *RAT*: remote access trojan. *ClickFix*: fake 'fix' prompt telling the user to run a command. *Worming*: self-propagation. *C2*: command-and-control server."
+    "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+    "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+    "blurb": "**Problem:** The Tomy Tutor, a 1980s home computer, has no easy way to move data on or off it. **Approach:** The author wrote a serial port in TMS9995 assembly, flipping I/O pins with precise timing in software instead of using a UART chip. **Result:** The machine can send and receive files over serial. **Why it matters:** It shows how far careful timing can make up for missing hardware, a technique that works on many vintage machines. *(Written from the title only, because the page was blocked.)* **Glossary:** *Bitbanging*: driving signals directly from software. *UART*: a chip that handles serial communication. *TMS9995*: the Tutor's 16-bit CPU. *Baud*: bits per second on the line."
   }
 ]
