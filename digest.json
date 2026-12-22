@@ -1,52 +1,52 @@
 [
   {
-    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "blurb": "A hacker was sentenced for Russian-backed attacks on the U.S. energy sector, a legal outcome for attacks on critical infrastructure."
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "blurb": "An attachment flaw is chained into code execution with no user tap, the most serious kind of messaging bug."
   },
   {
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "blurb": "Five fake Meta apps on Apple's App Store took over Facebook accounts even with 2FA on, likely by stealing session tokens."
+    "title": "Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux",
+    "link": "https://arxiv.org/abs/2612.30076",
+    "blurb": "Measures whether Linux livepatches really fix the bug they claim to, which matters if you patch without rebooting."
   },
   {
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-    "blurb": "Attackers are using two flaws in an Acronis backup plugin, putting shared Linux hosting servers at risk. Patch now."
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "blurb": "Opening a pull request can be enough to run code in a project's build, even if it is never merged."
   },
   {
-    "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-    "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-    "blurb": "Arrowhead says Helldivers 2's core systems were 'crumbling under their own weight' and it is reworking them, a rare look at live-service technical debt."
+    "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+    "link": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+    "blurb": "New releases got only a tenth of Steam playtime, so new games compete mostly with old favourites."
   },
   {
-    "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-    "blurb": "Queen's Domain, made by two people, sold 500k copies in under two months, a notable indie success."
+    "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+    "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+    "blurb": "The Renegade X team returns with a free, ambitious Tiberian Sun-inspired game."
   },
   {
-    "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
-    "link": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
-    "blurb": "Machine learning picked out thousands of earthquakes off Puerto Rico that earlier methods missed, giving a sharper picture of seismic hazard."
+    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "blurb": "**Problem:** 3SAT asks whether on/off switches can satisfy a set of rules. The exponential time hypothesis (ETH) said no method is much faster than trying everything. **Approach:** OpenAI's algorithm turns 3SAT into computing a matrix \"permanent\". It finds easy cases, then uses them to reconstruct the hard one. Anthropic refuted ETH separately with a partly similar method. **Result:** 3SAT can be solved in subexponential time, so ETH is false. P vs NP stays open. **Why it matters:** Many hardness results assumed ETH. New papers already apply the techniques to factoring, discrete logs and structured lattices, though there is no immediate security threat.\n**Glossary:** *Subexponential*: slower than polynomial, faster than exponential. *Permanent*: a number computed from a matrix's entries. *Interpolation*: rebuilding a curve from a few points. *NP*: problems whose answers are easy to check."
   },
   {
-    "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-    "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-    "blurb": "Gaia's latest data release adds thousands of new exoplanet candidates from star wobble measurements."
+    "title": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
+    "link": "https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html",
+    "blurb": "**Problem:** The origin of snow crystals' fine patterns was unclear, partly because light and vacuum destroy the crystals during study. **Approach:** A Hokkaido University-led team built a microscope cooled to about −100 °C that views one crystal with both light and electrons, then watched fresh crystals slowly vanish. **Result:** Many crystals that look intricate have smooth surfaces. The patterns come partly from internal cavities and the opposite face. One apparent single plate was really two. **Why it matters:** Ordinary microscope photos merge several depths into one image, so visible patterns are not always surface features.\n**Glossary:** *Sublimation*: ice turning straight to vapor. *Cryogenic*: at very low temperature. *Electron microscope*: images mainly the facing surface. *Sixfold symmetry*: repeats every 60 degrees."
   },
   {
-    "title": "A Web Browser From Scratch, In 6000 Lines Of C",
-    "link": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
-    "blurb": "Someone built a working web browser from scratch in 6000 lines of C, a small enough codebase to read and learn from."
+    "title": "Building the Smallest 3D-Printed Seven-Segment Display",
+    "link": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
+    "blurb": "A test of how small a 3D-printed seven-segment display can get."
   },
   {
-    "title": "Pwning the Wii: Contentbomb",
-    "link": "https://layle.me/posts/contentbomb/",
-    "blurb": "**Problem:** The Wii's security has been studied for years, but new entry points still turn up. **Approach:** The author describes a new exploit chain called \"Contentbomb\". Judging by the name, it abuses how the console handles installed content files to get unsigned code running. **Result:** A documented way to run homebrew on a Wii. **Why it matters:** It is a full exploit writeup from start to finish, useful practice in console reverse engineering. *(Written from the title only, because the page was blocked.)* **Glossary:** *Pwn*: take control of a system. *Homebrew*: software the console maker did not approve. *Exploit chain*: several bugs used one after another. *Signed code*: code the console checks before it runs."
+    "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
+    "link": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/",
+    "blurb": "Runs MeshCore mesh networking on a software-defined radio instead of a dedicated LoRa module."
   },
   {
-    "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
-    "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
-    "blurb": "**Problem:** The Tomy Tutor, a 1980s home computer, has no easy way to move data on or off it. **Approach:** The author wrote a serial port in TMS9995 assembly, flipping I/O pins with precise timing in software instead of using a UART chip. **Result:** The machine can send and receive files over serial. **Why it matters:** It shows how far careful timing can make up for missing hardware, a technique that works on many vintage machines. *(Written from the title only, because the page was blocked.)* **Glossary:** *Bitbanging*: driving signals directly from software. *UART*: a chip that handles serial communication. *TMS9995*: the Tutor's 16-bit CPU. *Baud*: bits per second on the line."
+    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+    "link": "https://words.filippo.io/yubikey-agent-pqc/",
+    "blurb": "Adds post-quantum SSH keys to a YubiKey-backed agent."
   }
 ]
