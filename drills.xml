@@ -1,27 +1,37 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-21: decode-instruction</title><link></link><description># Decode drill — 2026-12-21
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-22: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-22
 
-Target: Windows x86-64. This is the first instruction of a function `int f(unsigned x)`:
+Target: Windows x86-64 (MSVC).
 
+Reverse this to equivalent C:
+
+```asm
+f:
+    xorps    xmm0, xmm0       ; xmm0 = 0
+    cvtsi2sd xmm0, ecx        ; convert signed int to double
+    mulsd    xmm0, xmm1       ; multiply doubles
+    addsd    xmm0, xmm2       ; add doubles
+    ret
 ```
-F3 0F BC C1
-```
 
-Decode it: prefix, opcode, operands. If x = `28h`, what ends up in eax? What if x = 0? Bonus: what would `0F BC C1` (no `F3`) be?
+New here: `xmm0`-`xmm15` are the floating-point registers, and the `sd` suffix means &quot;scalar double&quot; (one 64-bit double).
+
+How many arguments are there, and in what order? What does `f(3, 2.5, 1.0)` return?
 
 ---
 
 ## Answer
 
-**`tzcnt eax, ecx`**: count the trailing zero bits of x.
+```c
+double f(int n, double x, double y) {
+    return n * x + y;
+}
+```
 
-- `F3`: here it is a *mandatory prefix*, part of the opcode, not REP. `F3 0F BC` = TZCNT r32, r/m32.
-- ModRM `C1` = 11 000 001: mod=11 (register-direct), reg=000 = **eax** (destination), rm=001 = **ecx** (x, the first argument).
-- x = `28h` = 101000b → **eax = 3**. x = 0 → **eax = 32**, and CF = 1.
-- Bonus: `0F BC C1` is **`bsf eax, ecx`** (bit scan forward). It also gives 3 for `28h`, but for 0 it sets ZF = 1 and leaves eax undefined.
+`f(3, 2.5, 1.0)` = 3.0 * 2.5 + 1.0 = **8.5**.
 
 ## Explanation
 
-- The same `F3` byte that means REP on string instructions changes which instruction this is. SSE and bit-manipulation opcodes use `66`/`F3`/`F2` this way.
-- A CPU without BMI1 ignores the `F3` and runs BSF, so input 0 behaves differently there.
-- MSVC emits TZCNT for `_tzcnt_u32`, and BSF for `_BitScanForward`, which returns 0 when the input is 0.
-</description><guid isPermaLink='false'>2026-12-21</guid><pubDate>Mon, 21 Dec 2026 02:30:54 +0000</pubDate></item></channel></rss>
+- On Windows x64, an argument&#x27;s *position* picks its register: slot 1 is `rcx` or `xmm0`, slot 2 is `rdx` or `xmm1`, slot 3 is `r8` or `xmm2`. `n` uses `ecx`, so `x` lands in `xmm1`, not `xmm0`.
+- `cvtsi2sd` is C&#x27;s implicit int-to-double conversion. It writes only the low half of `xmm0`, so `xorps` clears the register first to avoid waiting on its old value.
+- Floating-point results come back in `xmm0`, not `rax`, so ending with the result in `xmm0` tells you `f` returns a double.
+</description><guid isPermaLink='false'>2026-12-22</guid><pubDate>Tue, 22 Dec 2026 02:30:45 +0000</pubDate></item></channel></rss>
