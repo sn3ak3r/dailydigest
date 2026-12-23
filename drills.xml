@@ -1,37 +1,41 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-22: reverse-function</title><link></link><description># Reverse-a-function drill — 2026-12-22
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-23: crackme</title><link></link><description># Crackme drill — 2026-12-23
 
-Target: Windows x86-64 (MSVC).
-
-Reverse this to equivalent C:
+Target: Windows x86-64. `int check(const char *s)` returns 1 on success.
 
 ```asm
-f:
-    xorps    xmm0, xmm0       ; xmm0 = 0
-    cvtsi2sd xmm0, ecx        ; convert signed int to double
-    mulsd    xmm0, xmm1       ; multiply doubles
-    addsd    xmm0, xmm2       ; add doubles
+check:
+    mov     rax, [rcx]                 ; load 8 bytes of s at once
+    mov     rdx, 0101010101010101h
+    xor     rax, rdx
+    mov     rdx, 52584045484D4E49h
+    cmp     rax, rdx
+    jne     fail
+    cmp     byte ptr [rcx+8], 0
+    jne     fail
+    mov     eax, 1
+    ret
+fail:
+    xor     eax, eax
     ret
 ```
 
-New here: `xmm0`-`xmm15` are the floating-point registers, and the `sd` suffix means &quot;scalar double&quot; (one 64-bit double).
-
-How many arguments are there, and in what order? What does `f(3, 2.5, 1.0)` return?
+Which string passes? Bonus: why load the constant into `rdx` instead of writing `cmp rax, 52584045484D4E49h`?
 
 ---
 
 ## Answer
 
-```c
-double f(int n, double x, double y) {
-    return n * x + y;
-}
-```
+**`&quot;HOLIDAYS&quot;`**
 
-`f(3, 2.5, 1.0)` = 3.0 * 2.5 + 1.0 = **8.5**.
+1. Undo the xor, byte by byte: 52584045484D4E49h ^ 0101010101010101h = `53594144494C4F48h`.
+2. Read it as ASCII, left to right: `S Y A D I L O H`.
+3. x86 is little-endian, so the lowest byte (48h, `H`) is the first character. Reverse it: `HOLIDAYS`.
+
+Bonus: that `cmp` can&#x27;t be encoded. `cmp` takes at most a 32-bit immediate, sign-extended to 64 bits. Only `mov reg, imm64` carries a full 8-byte constant.
 
 ## Explanation
 
-- On Windows x64, an argument&#x27;s *position* picks its register: slot 1 is `rcx` or `xmm0`, slot 2 is `rdx` or `xmm1`, slot 3 is `r8` or `xmm2`. `n` uses `ecx`, so `x` lands in `xmm1`, not `xmm0`.
-- `cvtsi2sd` is C&#x27;s implicit int-to-double conversion. It writes only the low half of `xmm0`, so `xorps` clears the register first to avoid waiting on its old value.
-- Floating-point results come back in `xmm0`, not `rax`, so ending with the result in `xmm0` tells you `f` returns a double.
-</description><guid isPermaLink='false'>2026-12-22</guid><pubDate>Tue, 22 Dec 2026 02:30:45 +0000</pubDate></item></channel></rss>
+- One 8-byte load plus one `cmp` replaces eight character checks, a common compiler trick for short fixed strings.
+- Xor never carries between bytes, so the 64-bit xor is really eight separate byte xors with key 01h.
+- The `[rcx+8]` check requires the null terminator right after 8 characters, so longer strings fail.
+</description><guid isPermaLink='false'>2026-12-23</guid><pubDate>Wed, 23 Dec 2026 02:30:45 +0000</pubDate></item></channel></rss>
