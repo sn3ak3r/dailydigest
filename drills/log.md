@@ -130,3 +130,4 @@
 2026-12-21 | decode-instruction | mandatory prefix F3 changing the opcode (not REP), TZCNT r32,r/m32 (F3 0F BC /r) vs BSF 0F BC, register-direct ModRM C1, trailing-zero count (28h -> 3), zero input: TZCNT 32 + CF vs BSF ZF + undefined dest, F3 ignored on pre-BMI1 CPUs
 2026-12-22 | reverse-function | scalar double SSE math (cvtsi2sd, mulsd, addsd), position-based int/float argument slots (ecx then xmm1, xmm2), xorps clearing xmm0 to break false dependency, floating-point return in xmm0
 2026-12-23 | crackme | 8-byte string compare via one qword load (mov rax,[rcx]), little-endian ASCII in a 64-bit constant, per-byte xor key 01h, mov reg,imm64 needed because cmp only takes a sign-extended imm32, null check at [rcx+8]
+2026-12-24 | decode-instruction | CMPXCHG r/m32,r32 (0F B1 /r) with LOCK prefix F0, implicit eax comparand, ZF=1 store on match vs eax loaded with old value on mismatch, compare-and-swap / InterlockedCompareExchange, mod=00 [rcx] ModRM 11

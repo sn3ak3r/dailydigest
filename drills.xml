@@ -1,41 +1,39 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-23: crackme</title><link></link><description># Crackme drill — 2026-12-23
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-24: decode-instruction</title><link></link><description># Decode drill — 2026-12-24
 
-Target: Windows x86-64. `int check(const char *s)` returns 1 on success.
+Target: Windows x86-64. Decode this instruction:
 
-```asm
-check:
-    mov     rax, [rcx]                 ; load 8 bytes of s at once
-    mov     rdx, 0101010101010101h
-    xor     rax, rdx
-    mov     rdx, 52584045484D4E49h
-    cmp     rax, rdx
-    jne     fail
-    cmp     byte ptr [rcx+8], 0
-    jne     fail
-    mov     eax, 1
-    ret
-fail:
-    xor     eax, eax
-    ret
+```
+F0 0F B1 11
 ```
 
-Which string passes? Bonus: why load the constant into `rdx` instead of writing `cmp rax, 52584045484D4E49h`?
+Hints:
+
+- `F0` is a prefix you have met before.
+- `0F B1 /r` compares **eax** with the r/m32 operand, then conditionally stores the reg operand there.
+
+Then: `eax = 5`, `edx = 9`. What are `[rcx]`, `eax` and ZF afterwards if
+
+- (a) `[rcx]` was 5?
+- (b) `[rcx]` was 7?
 
 ---
 
 ## Answer
 
-**`&quot;HOLIDAYS&quot;`**
+**`lock cmpxchg dword ptr [rcx], edx`**
 
-1. Undo the xor, byte by byte: 52584045484D4E49h ^ 0101010101010101h = `53594144494C4F48h`.
-2. Read it as ASCII, left to right: `S Y A D I L O H`.
-3. x86 is little-endian, so the lowest byte (48h, `H`) is the first character. Reverse it: `HOLIDAYS`.
+| Byte | Meaning |
+|---|---|
+| `F0` | LOCK: make the memory update atomic |
+| `0F B1` | CMPXCHG r/m32, r32 |
+| `11` | ModRM: mod=00, reg=010 (`edx`), rm=001 (`[rcx]`) |
 
-Bonus: that `cmp` can&#x27;t be encoded. `cmp` takes at most a 32-bit immediate, sign-extended to 64 bits. Only `mov reg, imm64` carries a full 8-byte constant.
+- (a) Match: `[rcx]` = 9, `eax` = 5, ZF = 1.
+- (b) No match: `[rcx]` = 7, `eax` = 7, ZF = 0.
 
 ## Explanation
 
-- One 8-byte load plus one `cmp` replaces eight character checks, a common compiler trick for short fixed strings.
-- Xor never carries between bytes, so the 64-bit xor is really eight separate byte xors with key 01h.
-- The `[rcx+8]` check requires the null terminator right after 8 characters, so longer strings fail.
-</description><guid isPermaLink='false'>2026-12-23</guid><pubDate>Wed, 23 Dec 2026 02:30:45 +0000</pubDate></item></channel></rss>
+- `eax` is an implicit operand: it holds the value you *expect* in memory and never appears in the bytes. Either way, it ends up holding the old memory value.
+- This is compare-and-swap, the core of `InterlockedCompareExchange`: `mov eax, r8d` / `lock cmpxchg [rcx], edx` / `ret`.
+- In lock-free code, look for `jne` jumping back to retry. Unlike `xchg`, `cmpxchg` needs an explicit `F0` to be atomic across cores.
+</description><guid isPermaLink='false'>2026-12-24</guid><pubDate>Thu, 24 Dec 2026 02:30:47 +0000</pubDate></item></channel></rss>
