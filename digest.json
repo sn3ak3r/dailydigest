@@ -1,52 +1,52 @@
 [
   {
-    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-    "blurb": "A root-level bug sat in widely used open-source router firmware for 13 years, so OpenWrt users should update."
+    "title": "DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries",
+    "link": "https://arxiv.org/abs/2612.36199",
+    "blurb": "Recovering neural networks from compiled x86 code would extend reverse engineering to shipped AI models."
   },
   {
-    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "blurb": "A flaw in a public validation tool led to stolen password hashes at the web's main standards body."
+    "title": "A Semi-Free-Start Collision for 42-Round SHA-256",
+    "link": "https://arxiv.org/abs/2612.35824",
+    "blurb": "A cryptanalysis result on reduced SHA-256; the full hash has 64 rounds, so this is not a break."
   },
   {
-    "title": "TraceLift: Execution-Distilled Binary Deobfuscation and Sound Differential Verification",
-    "link": "https://arxiv.org/abs/2611.38722",
-    "blurb": "Targets obfuscated binaries and checks the cleaned-up code against the original, directly useful for reverse engineering."
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "blurb": "An exploit chain needing no user action is among the most serious threats to phones."
   },
   {
-    "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
-    "link": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
-    "blurb": "Skipping a demo to avoid AI clones did not stop this one from selling 3 million copies."
+    "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+    "link": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "blurb": "Shelving a long-awaited game while rethinking development signals a major shift at a well-known studio."
   },
   {
-    "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-    "link": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-    "blurb": "A designer of Portal is back with an independent team after the Xbox layoffs."
+    "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+    "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+    "blurb": "Malicious mods pushed a developer to switch off Workshop support, showing mods are a real malware route."
   },
   {
-    "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
-    "link": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
-    "blurb": "Builds a serial port in software, in assembly, to move data on a vintage home computer."
+    "title": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
+    "link": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+    "blurb": "Problem: In 1952 Alan Turing proposed that two spreading, reacting chemicals could create stripes and spots. Lab versions existed, but relied on chemistry that happened to work rather than molecules designed for it. Approach: Weizmann researchers built one from organic molecules in a soft gel. A thiol makes more of itself but is slowed by the gel, while a faster inhibitor hems it in. Both enter through a porous membrane. Result: Changing pore size, pore spacing or inhibitor level gave dots, lines or nets. Dyes made the patterns permanent. Why it matters: Soft materials could be patterned without printing, so chosen regions catalyse reactions, swell or dissolve.\n\nGlossary: Morphogen: chemical signal that guides tissue development. Thiol: sulfur-containing organic molecule. Inhibitor: substance that suppresses a reaction."
   },
   {
-    "title": "Curved-space VR rendering using flat-space game engines",
-    "link": "https://jcgt.org/published/0015/02/05/",
-    "blurb": "Shows a way to render curved-space VR using ordinary game engines built for flat space."
+    "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+    "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+    "blurb": "Problem: Linking quantum computers needs many separately controlled atoms sharing one optical channel. Approach: A Waseda-led team placed a 310 nm glass fiber in a vacuum and projected 200 laser traps along it, 5 μm apart. Some guided light extends outside so thin a fiber, letting it interact with nearby cesium atoms. Result: An average of 155 atoms were trapped. A scanning laser excited them individually, and their photons were detected at the fiber ends. Traps lasted up to 460 ms with a 280 nm fiber, about ten times better than earlier nanofiber traps. Why it matters: It is a possible building block for quantum network nodes, though no network link was shown.\n\nGlossary: Optical tweezer: focused laser beam that holds an atom. Nanofiber: glass fiber thinner than light's wavelength. Guided mode: light pattern that travels along a fiber."
   },
   {
-    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
-    "link": "https://tufalabs.ai/research/tufazip/",
-    "blurb": "Applies learned compression to a billion bytes of Wikipedia, a classic compression test."
+    "title": "Executable PNGs for bare-metal Piet programs",
+    "link": "https://goliath32.com/blog/piet.html",
+    "blurb": "Combines image files, bare-metal code and Piet, a language whose programs are pictures."
   },
   {
-    "title": "Viruses that switch off CRISPR trigger a hidden defense in bacteria",
-    "link": "https://phys.org/news/2026-12-viruses-crispr-trigger-hidden-defense.html",
-    "blurb": "**Problem:** Phages could treat antibiotic-resistant infections. Some carry proteins that switch off CRISPR, the bacteria's immune system. **Approach:** Researchers searched 11,828 *Pseudomonas aeruginosa* genomes and tested phages in mice. **Result:** About 26% of one CRISPR type's sites carry a backup, CreTA. Blocking CRISPR releases its toxin, which sacrifices the infected cell and limits spread. CRISPR-blocking phages formed over 1,000 times fewer plaques on these strains. Mice given them died within two days; those given phages without the blocker survived. **Why it matters:** Adding CRISPR blockers to therapeutic phages could backfire.\n**Glossary:** *Phage*: virus that infects bacteria. *Plaque*: clear spot where phages killed bacteria. *Abortive infection*: an infected cell dies to protect its neighbours."
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "blurb": "Claims ordinary Rust can outperform tuned CUDA, which would challenge a common GPU assumption."
   },
   {
-    "title": "Three time crystals on a chip lock into a shared rhythm",
-    "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
-    "blurb": "**Problem:** A time crystal keeps oscillating in a rhythm nothing imposes on it. One was built on a chip in 2024, but how several interact was an open question. **Approach:** The same team put up to three traps on a gallium arsenide chip. A steady laser fed clouds of part-light, part-matter particles. **Result:** The crystals set each other oscillating and synchronized above 10 GHz, even far apart. Lattice vibrations steadied the rhythm, and laser power chose parallel or antiparallel alignment. **Why it matters:** Synchronized crystals could become compact on-chip clocks and signal sources.\n**Glossary:** *Polariton*: hybrid of light and matter. *Condensate*: many particles sharing one quantum state. *Pseudospin*: compass-like property tied to light polarization. *Phonon*: unit of lattice vibration."
+    "title": "Tree biasing in the Fidget bytecode interpreter",
+    "link": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+    "blurb": "A look at optimising a bytecode interpreter, useful to anyone building fast evaluators."
   }
 ]
