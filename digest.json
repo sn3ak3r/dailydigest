@@ -1,52 +1,52 @@
 [
   {
-    "title": "DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries",
-    "link": "https://arxiv.org/abs/2612.36199",
-    "blurb": "Recovering neural networks from compiled x86 code would extend reverse engineering to shipped AI models."
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "blurb": "Signing is a core SMB protection, so an unpatched way around it matters to anyone running Windows networks."
   },
   {
-    "title": "A Semi-Free-Start Collision for 42-Round SHA-256",
-    "link": "https://arxiv.org/abs/2612.35824",
-    "blurb": "A cryptanalysis result on reduced SHA-256; the full hash has 64 rounds, so this is not a break."
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "blurb": "DNSSEC exists to stop forged DNS answers, so resolvers accepting them undercuts its main promise."
   },
   {
-    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-    "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-    "blurb": "An exploit chain needing no user action is among the most serious threats to phones."
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "blurb": "Malware served through news sites puts ordinary iPhone users at risk, not just hand-picked targets."
   },
   {
-    "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-    "link": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-    "blurb": "Shelving a long-awaited game while rethinking development signals a major shift at a well-known studio."
+    "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+    "link": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+    "blurb": "A development story showing how a missed mocap session shaped a classic's odd animations."
   },
   {
-    "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-    "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-    "blurb": "Malicious mods pushed a developer to switch off Workshop support, showing mods are a real malware route."
+    "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+    "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+    "blurb": "A second free expansion with new bosses and tools extends one of the biggest indie games."
   },
   {
-    "title": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
-    "link": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
-    "blurb": "Problem: In 1952 Alan Turing proposed that two spreading, reacting chemicals could create stripes and spots. Earlier lab versions were not designed at the molecular level. Approach: Weizmann researchers built one from organic molecules in a soft gel. A thiol makes more of itself but is slowed by the gel, while a faster inhibitor hems it in. Both enter through a porous membrane. Result: Changing pore size, pore spacing or inhibitor level gave dots, lines or nets. Dyes made the patterns permanent. Why it matters: Soft materials could be patterned without printing, so chosen regions catalyse reactions, swell or dissolve.\n\nGlossary: Morphogen: chemical signal that guides tissue development. Thiol: sulfur-containing organic molecule. Inhibitor: substance that suppresses a reaction."
+    "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+    "link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+    "blurb": "Problem: Kagome magnets have triangular layouts that stop neighbouring spins from all settling. Magnetization can stall at fixed fractions of its maximum, but higher fractions need extreme fields. Approach: A University of Tokyo-based team used a coil that destroys itself while producing up to 120 tesla and a measurement method that suppresses the electrical noise. Result: They saw a 5/9 plateau for the first time in a kagome quantum magnet, alongside 1/9 and 1/3. Calculations identify it as a magnon crystal. Why it matters: Hard-to-reach quantum states become testable. A predicted spin supersolid remains unconfirmed.\n\nGlossary: Kagome lattice: pattern of corner-sharing triangles. Magnon: quantum of a spin wave. Magnon crystal: magnons in a repeating pattern. Spin supersolid: proposed state mixing solid and superfluid traits."
   },
   {
-    "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-    "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-    "blurb": "Problem: Linking quantum computers needs many controllable atoms sharing one optical channel. Approach: A Waseda-led team projected 200 laser traps along a 310 nm glass fiber. Light leaking outside the fiber interacts with nearby cesium atoms. Result: An average of 155 atoms were trapped. A laser excited them individually, and their photons emerged at the fiber ends. Traps lasted up to 460 ms, about ten times better than earlier nanofiber traps. Why it matters: It could become a quantum network node, though no network link was shown.\n\nGlossary: Optical tweezer: focused laser beam that holds an atom. Nanofiber: glass fiber thinner than light's wavelength. Guided mode: light pattern that travels along a fiber."
+    "title": "How a parasite rewrites the rules of protein production",
+    "link": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+    "blurb": "Problem: In human cells, one extra start signal ahead of a gene can sharply cut protein output. Toxoplasma RNAs often carry many. Approach: Whitehead Institute researchers mapped ribosomes in parasites growing inside human cells, then tested over 30,000 synthetic RNA sequences. Result: Ribosomes assemble at the extra signals but rarely proceed. Output falls gradually as signals accumulate, like a dimmer switch. Four sequences designed for high output were translated 10 to 40 times more efficiently than three designed for low output. Why it matters: Differences from human machinery could guide drug development, though the components responsible are unknown.\n\nGlossary: Ribosome: machine that builds proteins. Upstream AUG: start signal before the main one. Ribosome profiling: mapping ribosome positions on RNA."
   },
   {
-    "title": "Executable PNGs for bare-metal Piet programs",
-    "link": "https://goliath32.com/blog/piet.html",
-    "blurb": "Combines image files, bare-metal code and Piet, a language whose programs are pictures."
+    "title": "AirDrop Me If You Can",
+    "link": "https://calif.io/research/airdrop",
+    "blurb": "A documented no-interaction exploit chain that starts from a TLS bug; top pick for a deep digest, but unreachable."
   },
   {
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "blurb": "Claims ordinary Rust can outperform tuned CUDA, which would challenge a common GPU assumption."
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "blurb": "Combines macOS on non-Apple Arm hardware with a Metal driver for AMD RDNA3 graphics cards."
   },
   {
-    "title": "Tree biasing in the Fidget bytecode interpreter",
-    "link": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
-    "blurb": "A look at optimising a bytecode interpreter, useful to anyone building fast evaluators."
+    "title": "Predictive store forwarding on Zen 3",
+    "link": "https://hexrat.cc/pages/blog/2026_12_23",
+    "blurb": "Looks at a speculative CPU feature on Zen 3, relevant to performance and side-channel work."
   }
 ]
