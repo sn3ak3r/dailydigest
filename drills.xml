@@ -1,39 +1,42 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-24: decode-instruction</title><link></link><description># Decode drill — 2026-12-24
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-25: reverse-function</title><link></link><description># Reverse drill — 2026-12-25
 
-Target: Windows x86-64. Decode this instruction:
+Target: Windows x86-64. Turn this function into equivalent C:
 
 ```
-F0 0F B1 11
+sub  rsp, 28h
+mov  rax, [rcx]
+call qword ptr [rax+10h]
+inc  eax
+add  rsp, 28h
+ret
 ```
 
 Hints:
 
-- `F0` is a prefix you have met before.
-- `0F B1 /r` compares **eax** with the r/m32 operand, then conditionally stores the reg operand there.
-
-Then: `eax = 5`, `edx = 9`. What are `[rcx]`, `eax` and ZF afterwards if
-
-- (a) `[rcx]` was 5?
-- (b) `[rcx]` was 7?
+- `rcx` points to an object. What does its first 8 bytes hold?
+- Pointers are 8 bytes, so which table entry is at `+10h`?
+- `rcx` is never changed before the call. What does the callee receive?
 
 ---
 
 ## Answer
 
-**`lock cmpxchg dword ptr [rcx], edx`**
+```c
+typedef struct Obj Obj;
+struct Obj {
+    int (**vtable)(Obj *self);
+};
 
-| Byte | Meaning |
-|---|---|
-| `F0` | LOCK: make the memory update atomic |
-| `0F B1` | CMPXCHG r/m32, r32 |
-| `11` | ModRM: mod=00, reg=010 (`edx`), rm=001 (`[rcx]`) |
+int f(Obj *o) {
+    return o-&gt;vtable[2](o) + 1;
+}
+```
 
-- (a) Match: `[rcx]` = 9, `eax` = 5, ZF = 1.
-- (b) No match: `[rcx]` = 7, `eax` = 7, ZF = 0.
+In C++: `return o-&gt;thirdVirtual() + 1;`
 
 ## Explanation
 
-- `eax` is an implicit operand: it holds the value you *expect* in memory and never appears in the bytes. Either way, it ends up holding the old memory value.
-- This is compare-and-swap, the core of `InterlockedCompareExchange`: `mov eax, r8d` / `lock cmpxchg [rcx], edx` / `ret`.
-- In lock-free code, look for `jne` jumping back to retry. Unlike `xchg`, `cmpxchg` needs an explicit `F0` to be atomic across cores.
-</description><guid isPermaLink='false'>2026-12-24</guid><pubDate>Thu, 24 Dec 2026 02:30:47 +0000</pubDate></item></channel></rss>
+- Two loads, then a call: `[rcx]` fetches the table pointer (the vtable), and `[rax+10h]` fetches entry 10h / 8 = 2, the third function. This is a C++ virtual call.
+- `rcx` still holds `o`, so the callee gets it as its first argument: the hidden `this` pointer. `28h` is 20h shadow space plus 8 for stack alignment.
+- The bytes don&#x27;t reveal the target. To find it, locate the constructor, which stores the vtable address into `[rcx]`, then read slot 2 of that table.
+</description><guid isPermaLink='false'>2026-12-25</guid><pubDate>Fri, 25 Dec 2026 02:30:46 +0000</pubDate></item></channel></rss>
