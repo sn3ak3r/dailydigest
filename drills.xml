@@ -1,42 +1,37 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-25: reverse-function</title><link></link><description># Reverse drill — 2026-12-25
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-26: crackme</title><link></link><description># Crackme drill — 2026-12-26
 
-Target: Windows x86-64. Turn this function into equivalent C:
+Target: Windows x86-64. `rcx` points to your input, a string in a zero-filled 16-byte buffer. Find an input that makes this return 1:
 
 ```
-sub  rsp, 28h
-mov  rax, [rcx]
-call qword ptr [rax+10h]
-inc  eax
-add  rsp, 28h
+movdqu   xmm0, [rcx]
+pcmpeqb  xmm0, [key]
+pmovmskb eax, xmm0
+and      eax, 3Fh
+cmp      eax, 1Fh
+sete     al
+movzx    eax, al
 ret
+
+key: 56 33 63 74 30 72 00 00
+     00 00 00 00 00 00 00 00
 ```
 
 Hints:
 
-- `rcx` points to an object. What does its first 8 bytes hold?
-- Pointers are 8 bytes, so which table entry is at `+10h`?
-- `rcx` is never changed before the call. What does the callee receive?
+- `movdqu` loads 16 bytes at once.
+- `pcmpeqb` compares each byte pair: equal gives FFh, different gives 00h.
+- `pmovmskb` collects the top bit of each byte into `eax`; byte 0 becomes bit 0.
+- Write 3Fh and 1Fh in binary. Which byte is odd one out?
 
 ---
 
 ## Answer
 
-```c
-typedef struct Obj Obj;
-struct Obj {
-    int (**vtable)(Obj *self);
-};
-
-int f(Obj *o) {
-    return o-&gt;vtable[2](o) + 1;
-}
-```
-
-In C++: `return o-&gt;thirdVirtual() + 1;`
+`V3ct0` (not `V3ct0r`!)
 
 ## Explanation
 
-- Two loads, then a call: `[rcx]` fetches the table pointer (the vtable), and `[rax+10h]` fetches entry 10h / 8 = 2, the third function. This is a C++ virtual call.
-- `rcx` still holds `o`, so the callee gets it as its first argument: the hidden `this` pointer. `28h` is 20h shadow space plus 8 for stack alignment.
-- The bytes don&#x27;t reveal the target. To find it, locate the constructor, which stores the vtable address into `[rcx]`, then read slot 2 of that table.
-</description><guid isPermaLink='false'>2026-12-25</guid><pubDate>Fri, 25 Dec 2026 02:30:46 +0000</pubDate></item></channel></rss>
+- The key decodes to ASCII `V3ct0r`. `and eax, 3Fh` keeps bits 0-5, so only the first six compare results matter.
+- 1Fh = 011111b: bytes 0-4 must match, but bit 5 must be 0, so byte 5 must differ from `r`. The full key gives 3Fh and fails; `V3ct0` plus anything except `r` passes.
+- Fast `strlen` and `memcmp` code uses this same `pcmpeqb` + `pmovmskb` pair. Comparing the mask with 0FFFFh means &quot;all 16 bytes equal&quot;.
+</description><guid isPermaLink='false'>2026-12-26</guid><pubDate>Sat, 26 Dec 2026 02:30:40 +0000</pubDate></item></channel></rss>
