@@ -1,52 +1,52 @@
 [
   {
-    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-    "blurb": "Signing is a core SMB protection, so an unpatched way around it matters to anyone running Windows networks."
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "blurb": "A known state-backed group rebuilding its malware, with browser password decryption, is useful for Windows defenders to track."
   },
   {
-    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-    "blurb": "DNSSEC exists to stop forged DNS answers, so resolvers accepting them undercuts its main promise."
+    "title": "Is Your Radio Fingerprint Just a DC Offset? Then You Can Move It",
+    "link": "https://arxiv.org/abs/2612.40416",
+    "blurb": "If a radio's fingerprint is mostly a movable DC offset, using it to authenticate devices looks fragile."
   },
   {
-    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-    "blurb": "Malware served through news sites puts ordinary iPhone users at risk, not just hand-picked targets."
+    "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+    "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+    "blurb": "A rare explanation from a studio head of why a high-profile remake stalled for years."
   },
   {
-    "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-    "link": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-    "blurb": "A development story showing how a missed mocap session shaped a classic's odd animations."
+    "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+    "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+    "blurb": "Malware reaching a Steam Workshop page puts players at risk through a channel they tend to trust."
   },
   {
-    "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-    "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-    "blurb": "A second free expansion with new bosses and tools extends one of the biggest indie games."
+    "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+    "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+    "blurb": "Steering electrons by color alone suggests a finer way to control single-molecule electronics."
   },
   {
-    "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
-    "link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
-    "blurb": "Problem: Kagome magnets have triangular layouts that stop neighbouring spins from all settling. Magnetization can stall at fixed fractions of its maximum, but higher fractions need extreme fields. Approach: A University of Tokyo-based team used a coil that destroys itself while producing up to 120 tesla and a noise-suppressing measurement method. Result: They saw a 5/9 plateau for the first time in a kagome quantum magnet, alongside 1/9 and 1/3. Calculations identify it as a magnon crystal. Why it matters: Hard-to-reach quantum states become testable. A predicted spin supersolid remains unconfirmed.\n\nGlossary: Kagome lattice: pattern of corner-sharing triangles. Magnon: quantum of a spin wave. Magnon crystal: magnons in a repeating pattern. Spin supersolid: proposed state mixing solid and superfluid traits."
+    "title": "My vibe-coded Go WiFi supplicant gets me online",
+    "link": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "blurb": "A working Go WiFi supplicant is a concrete test of AI-assisted coding on fiddly protocol work."
   },
   {
-    "title": "How a parasite rewrites the rules of protein production",
-    "link": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
-    "blurb": "Problem: In human cells, one extra start signal ahead of a gene can sharply cut protein output. Toxoplasma RNAs often carry many. Approach: Whitehead Institute researchers mapped ribosomes in parasites growing inside human cells, then tested over 30,000 synthetic RNA sequences. Result: Ribosomes assemble at the extra signals but rarely proceed. Output falls gradually as signals accumulate, like a dimmer switch. Four sequences designed for high output were translated 10 to 40 times more efficiently than three designed for low output. Why it matters: Differences from human machinery could guide drug development, though the components responsible are unknown.\n\nGlossary: Ribosome: machine that builds proteins. Upstream AUG: start signal before the main one. Ribosome profiling: mapping ribosome positions on RNA."
+    "title": "Writing an ASan Runtime in Zig #0",
+    "link": "https://dzfrias.dev/blog/asan-zig-0/",
+    "blurb": "Building an AddressSanitizer runtime from scratch shows how memory-bug detection works underneath."
   },
   {
-    "title": "AirDrop Me If You Can",
-    "link": "https://calif.io/research/airdrop",
-    "blurb": "A documented no-interaction exploit chain that starts from a TLS bug; top pick for a deep digest, but unreachable."
+    "title": "I Built a Ruby Compiler",
+    "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "blurb": "A documented compiler build is a good look at the hard parts of compiling a dynamic language."
   },
   {
-    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "blurb": "Combines macOS on non-Apple Arm hardware with a Metal driver for AMD RDNA3 graphics cards."
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "blurb": "**Problem:** Debian's Anacron carried a hidden route from limited access to root. **Approach:** A December 2025 commit, presented as a job-hashing feature, hid code across Anacron's source. It looks for a time-derived filename in /tmp, checks the file against a hash disguised in an error message, then runs it through the email-notification feature. **Result:** Google ran a root command using a modified binary. Versions 2.3-46 to 2.3-53 are affected, including Ubuntu 26.10 and Kali. Debian 13 is not. Debian's fix is 2.3-53.1. **Why it matters:** The original payload and any real-world use remain unknown.\n\n**Glossary:** *Anacron*: runs scheduled tasks missed while a computer was off. *SHA256*: a file's fingerprint. *Stager*: small program that loads more code."
   },
   {
-    "title": "Predictive store forwarding on Zen 3",
-    "link": "https://hexrat.cc/pages/blog/2026_12_23",
-    "blurb": "Looks at a speculative CPU feature on Zen 3, relevant to performance and side-channel work."
+    "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+    "link": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+    "blurb": "**Problem:** The enzyme that makes most of the world's methane dies on contact with oxygen, so its active structure had eluded researchers for almost 40 years. **Approach:** A University of Michigan and SLAC team grew crystals without oxygen and tracked their color during X-ray measurements: green means active, yellow inactive. An X-ray laser provided a second check. **Result:** Both methods gave the same structure. In the active form, water replaces protein bonds at the central nickel atom. Losing one electron closes the tunnel to the active site. **Why it matters:** It could guide methane inhibitors or synthetic fuel.\n\n**Glossary:** *Active site*: where an enzyme's reaction happens. *Oxidation*: loss of electrons. *X-ray diffraction*: locating atoms from scattered X-rays."
   }
 ]
