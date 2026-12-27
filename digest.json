@@ -1,52 +1,52 @@
 [
   {
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "blurb": "A known state-backed group rebuilding its malware, with browser password decryption, is useful for Windows defenders to track."
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "blurb": "Three client-certificate bypasses without CVEs could slip past scanners that track fixes by CVE."
   },
   {
-    "title": "Is Your Radio Fingerprint Just a DC Offset? Then You Can Move It",
-    "link": "https://arxiv.org/abs/2612.40416",
-    "blurb": "If a radio's fingerprint is mostly a movable DC offset, using it to authenticate devices looks fragile."
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "blurb": "Opening a file on a nearby iPhone without a tap removes the user's chance to refuse it."
   },
   {
-    "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-    "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-    "blurb": "A rare explanation from a studio head of why a high-profile remake stalled for years."
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "blurb": "Needing no login makes this serious, and the headline says pulling the official Docker image doesn't yet bring the fix."
   },
   {
-    "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-    "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-    "blurb": "Malware reaching a Steam Workshop page puts players at risk through a channel they tend to trust."
+    "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+    "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+    "blurb": "Fans have now brought a fourth Jak & Daxter game to PC, which helps keep it playable."
   },
   {
-    "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-    "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-    "blurb": "Steering electrons by color alone suggests a finer way to control single-molecule electronics."
+    "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+    "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+    "blurb": "Shows how hard a studio is prepared to push back on leaked footage."
   },
   {
-    "title": "My vibe-coded Go WiFi supplicant gets me online",
-    "link": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-    "blurb": "A working Go WiFi supplicant is a concrete test of AI-assisted coding on fiddly protocol work."
+    "title": "Computer simulations challenge the idea that the womb is completely dark",
+    "link": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+    "blurb": "If some light does reach the womb, assumptions about vision before birth may need another look."
   },
   {
-    "title": "Writing an ASan Runtime in Zig #0",
-    "link": "https://dzfrias.dev/blog/asan-zig-0/",
-    "blurb": "Building an AddressSanitizer runtime from scratch shows how memory-bug detection works underneath."
+    "title": "Moonotype, a font that runs Lua",
+    "link": "https://moonotype.jross.dev/",
+    "blurb": "A font that runs Lua shows how much computing power hides inside font rendering."
   },
   {
-    "title": "I Built a Ruby Compiler",
-    "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-    "blurb": "A documented compiler build is a good look at the hard parts of compiling a dynamic language."
+    "title": "Improving Atari Video Output By Several Decades",
+    "link": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+    "blurb": "Better video output helps old Atari hardware stay usable with newer displays."
   },
   {
-    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-    "blurb": "**Problem:** Debian's Anacron carried a hidden route from limited access to root. **Approach:** A December 2025 commit, presented as a job-hashing feature, hid code across Anacron's source. It looks for a time-derived filename in /tmp, checks the file against a hash disguised in an error message, then runs it through the email-notification feature. **Result:** Google ran a root command using a modified binary. Versions 2.3-46 to 2.3-53 are affected, including Ubuntu 26.10 and Kali. Debian 13 is not. Debian's fix is 2.3-53.1. **Why it matters:** The original payload and any real-world use remain unknown.\n\n**Glossary:** *Anacron*: runs scheduled tasks missed while a computer was off. *SHA256*: a file's fingerprint. *Stager*: small program that loads more code."
+    "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+    "link": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+    "blurb": "**Problem:** Fly brains have been mapped cell by cell, but human brains only region by region. Linking the two scales in a mammal was missing. **Approach:** An international consortium combined individual mouse neurons' shapes, molecular features and long-range projections with maps of how brain regions connect. **Result:** One map joins cell-level and regional wiring, published in Nature. It is a draft: it doesn't capture every connection, and future maps should draw on multiple brains to account for individual differences. **Why it matters:** Mammal brains share many features, so it gives researchers a framework for studying human brains and neurological disorders.\n\n**Glossary:** *Projection*: a neuron's long-distance link to another area. *Connectivity*: which parts link to which. *Consortium*: many labs working jointly."
   },
   {
-    "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
-    "link": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
-    "blurb": "**Problem:** The enzyme that makes most of the world's methane dies on contact with oxygen, so its active structure had eluded researchers for almost 40 years. **Approach:** A University of Michigan and SLAC team grew crystals without oxygen and tracked their color during X-ray measurements: green means active, yellow inactive. An X-ray laser provided a second check. **Result:** Both methods gave the same structure. In the active form, water replaces protein bonds at the central nickel atom. Losing one electron closes the tunnel to the active site. **Why it matters:** It could guide methane inhibitors or synthetic fuel.\n\n**Glossary:** *Active site*: where an enzyme's reaction happens. *Oxidation*: loss of electrons. *X-ray diffraction*: locating atoms from scattered X-rays."
+    "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+    "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+    "blurb": "**Problem:** Can an ordinary-looking image also carry a working computer system? **Approach:** ProgrammingAllar built Dope OS, a Linux virtual machine that runs DOOM, into a GIF and a PNG. Header tricks make each file valid as other types: rename it to .HTML to run it in a browser, .ZIP to unpack it, or .DMG to mount it on macOS. **Result:** The package is about 4 MB. It checks its own hash, which is also printed in the image. Hackaday says few other details were released, and a commenter argues the printed hash is too short to stop forgery. **Why it matters:** A file's extension doesn't settle what it contains.\n\n**Glossary:** *Polyglot file*: one file valid in several formats. *Header*: opening bytes identifying a format. *Hash*: a file's fingerprint. *Virtual machine*: a computer simulated in software."
   }
 ]
