@@ -133,3 +133,4 @@
 2026-12-24 | decode-instruction | CMPXCHG r/m32,r32 (0F B1 /r) with LOCK prefix F0, implicit eax comparand, ZF=1 store on match vs eax loaded with old value on mismatch, compare-and-swap / InterlockedCompareExchange, mod=00 [rcx] ModRM 11
 2026-12-25 | reverse-function | C++ virtual call through a vtable: mov rax,[rcx] loads table pointer, call qword ptr [rax+10h] = slot 2, rcx passed through as hidden this, 28h = shadow space + alignment, constructor stores vtable address
 2026-12-26 | crackme | SSE2 packed byte compare: movdqu 16-byte load, pcmpeqb FFh/00h per byte, pmovmskb top bits into eax, and 3Fh / cmp 1Fh requiring bytes 0-4 equal and byte 5 different (full key fails), SIMD strlen/memcmp idiom
+2026-12-27 | decode-instruction | SHRD r/m32,r32,imm8 (0F AC /r ib) double-precision shift right, vacated top bits filled from reg operand's low bits, register-direct ModRM D0, edx:eax as one 64-bit value, 64-bit shift on 32-bit code / __shiftright128
