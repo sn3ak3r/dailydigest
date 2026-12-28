@@ -1,36 +1,40 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-27: decode-instruction</title><link></link><description># Decode drill — 2026-12-27
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-28: reverse-function</title><link></link><description># Reverse drill — 2026-12-28
 
-Target: Windows x86-64. Decode this instruction:
+Target: Windows x86-64. Turn this function into equivalent C:
 
 ```
-0F AC D0 08
+movsxd rax, edx
+movsxd rdx, r8d
+lea    rax, [rax+rax*2]
+shl    rax, 4
+add    rax, rcx
+mov    eax, [rax+rdx*4]
+ret
 ```
 
 Hints:
 
-- `0F AC /r ib` is SHRD r/m32, r32, imm8: &quot;shift right double&quot;.
-- It shifts the r/m operand right, but fills the empty top bits from the **low bits of the reg operand** instead of zeros.
-- Split `D0` into mod, reg and rm. Which register is which?
+- `rcx` is a pointer. `edx` and `r8d` are signed ints.
+- `lea` then `shl`: what is `edx` multiplied by in total?
+- `r8d` is only scaled by 4. What does that say about the element size?
 
-Then: `eax = 12345678h`, `edx = 000000ABh`. What are `eax` and `edx` afterwards?
+Bonus: `rcx = 1000h`, `edx = 2`, `r8d = 5`. Which address is read?
 
 ---
 
 ## Answer
 
-**`shrd eax, edx, 8`**
+```c
+int get(int grid[][12], int row, int col) {
+    return grid[row][col];
+}
+```
 
-| Byte | Meaning |
-|---|---|
-| `0F AC` | SHRD r/m32, r32, imm8 |
-| `D0` | ModRM: mod=11, reg=010 (`edx`), rm=000 (`eax`) |
-| `08` | shift count |
-
-`eax` = AB123456h, `edx` = 000000ABh (unchanged).
+Bonus: 1000h + 2\*48 + 5\*4 = 1000h + 74h = **1074h**.
 
 ## Explanation
 
-- `78h` falls off the bottom of `eax`, and the low 8 bits of `edx` (`ABh`) slide in at the top. Only the r/m operand is written.
-- Think of `edx:eax` as one 64-bit number: `shrd eax, edx, 8` then `shr edx, 8` shifts the whole pair right by 8.
-- 32-bit code uses this pair for `uint64_t &gt;&gt; n`. In x64, look for the REX.W form (`48 0F AC`) in 128-bit math, such as MSVC&#x27;s `__shiftright128`.
-</description><guid isPermaLink='false'>2026-12-27</guid><pubDate>Sun, 27 Dec 2026 02:30:51 +0000</pubDate></item></channel></rss>
+- `lea` makes `row*3` and `shl 4` multiplies by 16, so each row is 48 bytes. The column scale of 4 means `int` elements, so a row holds 48 / 4 = 12 columns.
+- C stores 2D arrays row by row in one flat block: address = base + row\*rowsize + col\*elemsize. There is only one memory load, whereas an `int **` would need two.
+- The code reveals the column count but never the row count, because C does no bounds check. An array of 48-byte structs, each holding an `int[12]`, would compile identically.
+</description><guid isPermaLink='false'>2026-12-28</guid><pubDate>Mon, 28 Dec 2026 02:30:51 +0000</pubDate></item></channel></rss>
