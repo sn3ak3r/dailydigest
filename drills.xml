@@ -1,40 +1,51 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-28: reverse-function</title><link></link><description># Reverse drill — 2026-12-28
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-29: crackme</title><link></link><description># Crackme drill — 2026-12-29
 
-Target: Windows x86-64. Turn this function into equivalent C:
+Target: Windows x86-64. `rcx` points to your input string. Find the 5 characters that make this return 1:
 
 ```
-movsxd rax, edx
-movsxd rdx, r8d
-lea    rax, [rax+rax*2]
-shl    rax, 4
-add    rax, rcx
-mov    eax, [rax+rdx*4]
-ret
+      lea  rdx, [table]
+      mov  eax, 5Ah
+      xor  r8d, r8d
+next: xor  al, [rcx+r8]
+      cmp  al, [rdx+r8]
+      jne  fail
+      inc  r8
+      cmp  r8, 5
+      jne  next
+      mov  eax, 1
+      ret
+fail: xor  eax, eax
+      ret
+
+table: db 19h, 51h, 10h, 59h, 17h
 ```
 
 Hints:
 
-- `rcx` is a pointer. `edx` and `r8d` are signed ints.
-- `lea` then `shl`: what is `edx` multiplied by in total?
-- `r8d` is only scaled by 4. What does that say about the element size?
+- `al` is never reset inside the loop. What does it hold when the second pass starts?
+- XOR undoes itself: if `a ^ b = c`, then `b = a ^ c`.
 
-Bonus: `rcx = 1000h`, `edx = 2`, `r8d = 5`. Which address is read?
+Bonus: does `CHAINSAW` pass?
 
 ---
 
 ## Answer
 
-```c
-int get(int grid[][12], int row, int col) {
-    return grid[row][col];
-}
+**`CHAIN`**
+
+```
+5A ^ 19 = 43 &#x27;C&#x27;
+19 ^ 51 = 48 &#x27;H&#x27;
+51 ^ 10 = 41 &#x27;A&#x27;
+10 ^ 59 = 49 &#x27;I&#x27;
+59 ^ 17 = 4E &#x27;N&#x27;
 ```
 
-Bonus: 1000h + 2\*48 + 5\*4 = 1000h + 74h = **1074h**.
+Bonus: yes.
 
 ## Explanation
 
-- `lea` makes `row*3` and `shl 4` multiplies by 16, so each row is 48 bytes. The column scale of 4 means `int` elements, so a row holds 48 / 4 = 12 columns.
-- C stores 2D arrays row by row in one flat block: address = base + row\*rowsize + col\*elemsize. There is only one memory load, whereas an `int **` would need two.
-- The code reveals the column count but never the row count, because C does no bounds check. An array of 48-byte structs, each holding an `int[12]`, would compile identically.
-</description><guid isPermaLink='false'>2026-12-28</guid><pubDate>Mon, 28 Dec 2026 02:30:51 +0000</pubDate></item></channel></rss>
+- After each passing `cmp`, `al` equals that table byte, so it becomes the key for the next character. Only the first key, 5Ah, is a constant in the code.
+- So each character is the previous table byte XOR the current one. Cipher-block chaining (CBC) mixes blocks the same way, but adds a secret-key cipher; here everything needed is in the binary.
+- The loop stops after 5 bytes and never checks for a null terminator, so any string starting with `CHAIN` passes.
+</description><guid isPermaLink='false'>2026-12-29</guid><pubDate>Tue, 29 Dec 2026 02:30:49 +0000</pubDate></item></channel></rss>
