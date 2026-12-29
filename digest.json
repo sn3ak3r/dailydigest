@@ -1,52 +1,52 @@
 [
   {
-    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-    "blurb": "Card theft that uses WebRTC, a browser channel for live calls and data, may be missed by defenses focused on ordinary web requests."
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "blurb": "Hiding a Windows installer inside an SVG logo shows that image files in packages deserve scrutiny too."
   },
   {
-    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-    "blurb": "A Kali release with five new tools is worth a look if you use it for security testing."
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "blurb": "If the stealer survives uninstallation, removing the bad package is not enough to clean a machine."
   },
   {
-    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-    "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "blurb": "An $80 million loss on a holiday is a reminder that attackers can strike when staffing is thin."
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "blurb": "A stolen AI gateway master key can let an attacker run up costs on the victim's account."
   },
   {
-    "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-    "link": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-    "blurb": "A new player peak nearly a decade after release shows how long a social game can keep growing."
+    "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+    "link": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+    "blurb": "A co-director puts the end of development and the launch in 2027."
   },
   {
-    "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-    "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-    "blurb": "Credits fan-made missions for a strong official addition to a decades-old series."
+    "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+    "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+    "blurb": "Shows a studio being pressed to separate AI-assisted code from AI-generated art."
   },
   {
-    "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
-    "link": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
-    "blurb": "Merging two extinct species into one would change the record of what lived and died out."
+    "title": "Scientists turned fish cells into lasers",
+    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+    "blurb": "Living cells that act as lasers could point to new ways of studying biology with light."
   },
   {
-    "title": "Honeybees maintain cooling behavior even when some workers are impaired",
-    "link": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
-    "blurb": "Suggests a colony can keep a vital job going even when some of its workers can't do it."
+    "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+    "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+    "blurb": "Motion capture could let researchers measure how an alert spreads between birds."
   },
   {
-    "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-    "link": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
-    "blurb": "**Problem:** An older motorcycle lacks the motion sensors that modern bikes use for traction control and braking. What can cheap add-on sensors reveal? **Approach:** Tendai Bhebhe wired MPU6050 modules to a datalogger on a 2003 Suzuki GSX-R1000, then used some AI help to study what had looked like noise. **Result:** That \"noise\" held real information: engine RPM could be derived from it, and it showed the rear sprocket wasn't the factory size. No accuracy figures are given. **Why it matters:** Data you already logged may answer questions you never planned to ask.\n\n**Glossary:** *IMU*: a sensor measuring motion and rotation. *Datalogger*: a device that records sensor readings. *Sprocket*: the toothed wheel driven by the chain."
+    "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+    "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+    "blurb": "**Problem:** The ESP32-C3 WiFi chip can estimate distance to another device, but its closed firmware returns only a final figure, not the timestamps behind it. **Approach:** Daniel von Kirschten and maxdos reverse-engineered the closed WiFi internals to reach the raw timing data. **Result:** Timestamps are nanosecond-resolution, which should allow roughly 30 cm distance resolution. They can timestamp arbitrary payloads, and their demo is a secure proximity-based unlock. The work is open source. **Why it matters:** Several cheap receivers at known spots could locate devices indoors.\n\n**Glossary:** *FTM*: Fine Timing Measurement, WiFi's distance-measuring exchange. *Time of flight*: distance worked out from signal travel time. *Promiscuous mode*: listening to all nearby packets."
   },
   {
-    "title": "How Computers Align 3D Scans With Iterative Closest Point",
-    "link": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
-    "blurb": "**Problem:** Building one 3D model from several scans means working out how the scans fit together. **Approach:** Iterative closest point (ICP) holds one scan still as the reference, then finds the rotation and shift that make the second match it. **Result:** The scans merge into one, but ICP needs a solid starting reference. This is an explainer of a video, not a new finding, with no benchmarks. **Why it matters:** It explains why hobby scanning often needs markers and plenty of overlap. ICP also serves self-driving vehicles and surgery.\n\n**Glossary:** *Point cloud*: a shape stored as many 3D points. *Mesh*: a surface built from those points. *Photogrammetry*: 3D capture from photos."
+    "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+    "link": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+    "blurb": "**Problem:** How few parts does a mains voltage meter need? **Approach:** Big Clive took apart and reverse-engineered a round 22 mm panel meter, then swapped resistor and capacitor values to see how accuracy and brightness changed. **Result:** It uses just nine components, including the display, an unmarked 14-pin microcontroller and a voltage divider. It seems to work fine on his roughly 250 V AC supply, but is rather inaccurate on DC, especially at the low end. **Why it matters:** It shows how far cost and size can be cut, and that accuracy hangs on component choice.\n\n**Glossary:** *Capacitive dropper*: a cheap supply using a capacitor to limit current. *Voltage divider*: resistors that scale a voltage down."
   },
   {
-    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-    "link": "https://echo.ls/smb1-ace/",
-    "blurb": "Running neural nets through a Super Mario Bros. exploit shows how far a game glitch can be pushed."
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+    "link": "https://chunkofcoal.com/posts/gpu-json/",
+    "blurb": "JSON parsing looks sequential, so an algorithm that runs it on GPUs is an instructive case."
   }
 ]
