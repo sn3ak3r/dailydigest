@@ -1,52 +1,52 @@
 [
   {
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-    "blurb": "Hiding a Windows installer inside an SVG logo shows that image files in packages deserve scrutiny too."
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "blurb": "A guest-to-host escape breaks the isolation VPS customers rely on, and a reboot alone reportedly doesn't finish the fix."
   },
   {
-    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-    "blurb": "If the stealer survives uninstallation, removing the bad package is not enough to clean a machine."
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "blurb": "Services assumed to be shielded by IPv6 firewall rules may be reachable, so filtering alone is not enough."
   },
   {
-    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-    "blurb": "A stolen AI gateway master key can let an attacker run up costs on the victim's account."
+    "title": "A Semi-Free-Start Collision for 45-Round SHA-256",
+    "link": "https://arxiv.org/abs/2612.41972",
+    "blurb": "Tests how much margin SHA-256 has: 45 of its 64 rounds, in a weaker attack setting than a full collision."
   },
   {
-    "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-    "link": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-    "blurb": "A co-director puts the end of development and the launch in 2027."
+    "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+    "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+    "blurb": "Signals Konami plans a sustained run of Silent Hill games, not a one-off revival."
   },
   {
-    "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-    "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-    "blurb": "Shows a studio being pressed to separate AI-assisted code from AI-generated art."
+    "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+    "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+    "blurb": "Another leak of unfinished Pokémon work, with the studio saying development remains on track."
   },
   {
-    "title": "Scientists turned fish cells into lasers",
-    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-    "blurb": "Living cells that act as lasers could point to new ways of studying biology with light."
+    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+    "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+    "blurb": "A hydrogel-soaked sponge that protects eggs over 13 meters hints at better impact cushioning."
   },
   {
-    "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-    "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-    "blurb": "Motion capture could let researchers measure how an alert spreads between birds."
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "link": "https://john-leitch.github.io/win31.html",
+    "blurb": "A direct port, with no emulator or VM, is a much harder way to get Windows 3.1 into a browser."
   },
   {
-    "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
-    "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
-    "blurb": "**Problem:** The ESP32-C3 WiFi chip can estimate distance to another device, but its closed firmware returns only a final figure, not the timestamps behind it. **Approach:** Daniel von Kirschten and maxdos reverse-engineered the closed WiFi internals to reach the raw timing data. **Result:** Timestamps are nanosecond-resolution, which should allow roughly 30 cm distance resolution. They can timestamp arbitrary payloads, and their demo is a secure proximity-based unlock. The work is open source. **Why it matters:** Several cheap receivers at known spots could locate devices indoors.\n\n**Glossary:** *FTM*: Fine Timing Measurement, WiFi's distance-measuring exchange. *Time of flight*: distance worked out from signal travel time. *Promiscuous mode*: listening to all nearby packets."
+    "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+    "link": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+    "blurb": "A documented portable build around a Z80 single-board computer."
   },
   {
-    "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
-    "link": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
-    "blurb": "**Problem:** How few parts does a mains voltage meter need? **Approach:** Big Clive took apart and reverse-engineered a round 22 mm panel meter, then swapped resistor and capacitor values to see how accuracy and brightness changed. **Result:** It uses just nine components, including the display, an unmarked 14-pin microcontroller and a voltage divider. It seems to work fine on his roughly 250 V AC supply, but is rather inaccurate on DC, especially at the low end. **Why it matters:** It shows how far cost and size can be cut, and that accuracy hangs on component choice.\n\n**Glossary:** *Capacitive dropper*: a cheap supply using a capacitor to limit current. *Voltage divider*: resistors that scale a voltage down."
+    "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+    "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+    "blurb": "**Problem:** Electron spin could carry information very fast, but light's strong electric field doesn't normally act on spin directly, and its magnetic field couples only weakly. **Approach:** A University of Regensburg-led team hit a topological insulator with an intense light pulse. Its electric field pushed surface electrons back and forth; because their spin is tied to direction, reversing the motion reversed the spin. A second, very short pulse captured snapshots. **Result:** Spin polarization flipped within a fraction of one light cycle, about a trillionth of a second or less. **Why it matters:** It is a route to much faster electronics, though not yet a device.\n\n**Glossary:** *Spin*: an electron's built-in magnetic orientation. *Topological insulator*: insulating inside, conducting on its surface. *Spin polarization*: how strongly spins line up."
   },
   {
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-    "link": "https://chunkofcoal.com/posts/gpu-json/",
-    "blurb": "JSON parsing looks sequential, so an algorithm that runs it on GPUs is an instructive case."
+    "title": "A USB WiFi Driver for Android Userspace",
+    "link": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+    "blurb": "**Problem:** Ahmet Berk Çetiner's Android phone had a broken built-in WiFi chip. **Approach:** He ported the Linux rt2800usb driver into an ordinary Android app that talks to a USB WiFi adapter through Android's USB API. It presents itself to the system as a VPN, so other apps' traffic can pass through it. **Result:** The phone gets online through the adapter without rooting. It only supports cards using the Ralink RT3572 chipset, and open networks don't work yet. **Why it matters:** It shows hardware support can be added to a locked-down phone without touching the kernel, which could keep damaged phones useful.\n\n**Glossary:** *Userspace*: where ordinary apps run, outside the kernel. *Rooting*: gaining full admin control of a phone. *Chipset*: the chips that determine which driver an adapter needs."
   }
 ]
