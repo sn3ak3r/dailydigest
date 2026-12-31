@@ -137,3 +137,4 @@
 2026-12-28 | reverse-function | 2D array indexing grid[row][col], row-major flat layout, row stride 48 via lea x3 + shl 4, recovering column count = stride / element size, single load vs int** double load, row count not recoverable
 2026-12-29 | crackme | chained XOR check where al carries over between loop passes (each table byte is the key for the next char), backward-solving as table[i-1]^table[i], CBC-style chaining, missing null-terminator check accepts longer inputs
 2026-12-30 | decode-instruction | INT imm8 (CD ib) no ModRM, int 29h = __fastfail, reason code in ecx (2 = stack cookie failure, 3 = corrupt list, 7 = fatal app exit), kernel terminates without exception handlers, exception code C0000409h
+2026-12-31 | reverse-function | FNV-1a string hash loop, recognising algorithms by magic constants (811C9DC5h offset basis, 1000193h prime), xor-then-multiply (FNV-1a) vs multiply-then-xor (FNV-1), low-32-bit truncation, API-name hashing in malware

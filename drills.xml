@@ -1,36 +1,50 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-30: decode one instruction</title><link></link><description># Decode drill — 2026-12-30
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-31: reverse a short function</title><link></link><description># Reverse drill — 2026-12-31
 
-Target: Windows x86-64. Decode the last instruction, `CD 29`:
+Target: Windows x86-64. Write equivalent C, and name the algorithm.
 
 ```
-B9 02 00 00 00    mov ecx, 2
-CD 29             ???
+mystery:
+    mov   eax, 811C9DC5h
+    jmp   check
+next:
+    xor   eax, edx
+    imul  eax, eax, 1000193h
+    inc   rcx
+check:
+    movzx edx, byte ptr [rcx]
+    test  edx, edx
+    jne   next
+    ret
 ```
 
 Hints:
 
-- `CD ib` is INT imm8: raise software interrupt number `ib`.
-- There is no ModRM byte. The second byte is just a number.
-- `ecx` carries a reason code to the Windows kernel.
-
-Then: does the next instruction ever run? Can a `__try/__except` block catch this?
+- `rcx` is the first argument, a pointer. The return value is in `eax`.
+- What ends the loop?
+- Two odd-looking constants are a fingerprint. Try searching for them.
 
 ---
 
 ## Answer
 
-**`int 29h`**, which is what the MSVC intrinsic `__fastfail(2)` compiles to.
+**32-bit FNV-1a**, a string hash:
 
-| Byte | Meaning |
-|---|---|
-| `CD` | INT imm8 |
-| `29` | interrupt number 29h (41) |
+```c
+unsigned mystery(const unsigned char *s) {
+    unsigned h = 0x811C9DC5;
+    while (*s) {
+        h ^= *s++;
+        h *= 0x01000193;
+    }
+    return h;
+}
+```
 
-No to both: Windows kills the process on the spot.
+Check: `mystery(&quot;a&quot;)` returns `E40C292Ch`.
 
 ## Explanation
 
-- Interrupt 29h is Windows&#x27; &quot;fail fast&quot; entry. The kernel ends the process without running its exception handlers, because corrupted memory could let an attacker hijack them.
-- `ecx` = 2 means a stack cookie check failed (a buffer overflow was caught). Code 3 means a corrupted linked list, and 7 is a fatal app exit, used by `abort()`.
-- In a crash dump, expect exception code `C0000409h`. Its name says &quot;stack buffer overrun&quot;, but every fast-fail uses it, so read the `ecx` code for the real reason.
-</description><guid isPermaLink='false'>2026-12-30</guid><pubDate>Wed, 30 Dec 2026 02:30:47 +0000</pubDate></item></channel></rss>
+- `eax` starts at a fixed seed (the &quot;offset basis&quot;). Each byte is XORed in, then the hash is multiplied by the FNV prime, keeping only the low 32 bits.
+- Order matters: XOR then multiply is FNV-1a. Multiply then XOR is the older FNV-1, which uses the same constants.
+- Unknown constants are often the fastest way to identify code. Malware commonly hashes API names like this, so no readable strings appear in the file.
+</description><guid isPermaLink='false'>2026-12-31</guid><pubDate>Thu, 31 Dec 2026 02:30:44 +0000</pubDate></item></channel></rss>
