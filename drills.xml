@@ -1,50 +1,60 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2026-12-31: reverse a short function</title><link></link><description># Reverse drill — 2026-12-31
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2027-01-01: reverse a short function</title><link></link><description># Reverse drill — 2027-01-01
 
-Target: Windows x86-64. Write equivalent C, and name the algorithm.
+Target: Windows x86-64. Write equivalent C, and name the data structure.
 
 ```
 mystery:
-    mov   eax, 811C9DC5h
-    jmp   check
-next:
-    xor   eax, edx
-    imul  eax, eax, 1000193h
-    inc   rcx
-check:
-    movzx edx, byte ptr [rcx]
-    test  edx, edx
-    jne   next
+    test  rcx, rcx
+    jne   work
+    xor   eax, eax
+    ret
+work:
+    push  rbx
+    push  rsi
+    sub   rsp, 28h
+    mov   rbx, rcx
+    mov   esi, [rcx]
+    mov   rcx, [rbx+8]
+    call  mystery
+    add   esi, eax
+    mov   rcx, [rbx+10h]
+    call  mystery
+    add   eax, esi
+    add   rsp, 28h
+    pop   rsi
+    pop   rbx
     ret
 ```
 
 Hints:
 
 - `rcx` is the first argument, a pointer. The return value is in `eax`.
-- What ends the loop?
-- Two odd-looking constants are a fingerprint. Try searching for them.
+- What does the function call?
+- What sits at offsets 0, 8 and 10h?
 
 ---
 
 ## Answer
 
-**32-bit FNV-1a**, a string hash:
+It sums a **binary tree**, recursively:
 
 ```c
-unsigned mystery(const unsigned char *s) {
-    unsigned h = 0x811C9DC5;
-    while (*s) {
-        h ^= *s++;
-        h *= 0x01000193;
-    }
-    return h;
+struct Node {
+    int value;           // +0
+    struct Node *left;   // +8
+    struct Node *right;  // +10h
+};
+
+int mystery(struct Node *n) {
+    if (!n) return 0;
+    return n-&gt;value + mystery(n-&gt;left)
+                    + mystery(n-&gt;right);
 }
 ```
 
-Check: `mystery(&quot;a&quot;)` returns `E40C292Ch`.
-
 ## Explanation
 
-- `eax` starts at a fixed seed (the &quot;offset basis&quot;). Each byte is XORed in, then the hash is multiplied by the FNV prime, keeping only the low 32 bits.
-- Order matters: XOR then multiply is FNV-1a. Multiply then XOR is the older FNV-1, which uses the same constants.
-- Unknown constants are often the fastest way to identify code. Malware commonly hashes API names like this, so no readable strings appear in the file.
-</description><guid isPermaLink='false'>2026-12-31</guid><pubDate>Thu, 31 Dec 2026 02:30:44 +0000</pubDate></item></channel></rss>
+- A function that calls its own address is recursive. The null test at the top is the base case that stops it.
+- Two self-calls on two pointer fields suggest a tree. One pointer field would suggest a linked list.
+- `rbx` (node) and `rsi` (running sum) must survive the calls, so each level pushes its caller&#x27;s copies onto the stack.
+</description><guid isPermaLink='false'>2027-01-01</guid><pubDate>Fri, 01 Jan 2027 02:31:04 +0000</pubDate></item></channel></rss>
