@@ -1,52 +1,52 @@
 [
   {
-    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-    "blurb": "The NSA confirming weaknesses in the public-key methods behind most secure connections makes post-quantum migration more pressing."
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "blurb": "**Problem:** Vim reads settings called modelines from inside the files it opens. A strict mode should limit them to safe options, but terminal key-code options weren't checked properly. **Approach:** A crafted file changes how Vim interprets the terminal's automatic replies, turning them into commands. No keystroke is needed and no warning appears. **Result:** Opening the file runs the attacker's commands with your privileges. Terminal Vim before 9.2.1608 is affected; graphical Vim is not. Exploit code is public, but no attacks have been reported. **Why it matters:** Untrusted repositories and text files are risky until you update.\n\n**Glossary:** *Modeline*: editor settings embedded in a file. *Key code*: the character sequence a terminal sends for a key. *CVE-2026-160591*: this flaw's ID, rated 8.5."
   },
   {
-    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-    "blurb": "Hiding command-server addresses inside logo images makes the malware's traffic harder to spot, and this one is on thousands of iPhones."
+    "title": "Meet-in-the-Middle Preimage and Key-Recovery Attacks on AES",
+    "link": "https://arxiv.org/abs/2612.47703",
+    "blurb": "New attack work on AES, the cipher protecting most encrypted data; the title doesn't say how many rounds it reaches."
   },
   {
-    "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-    "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-    "blurb": "A short slip for Owlcat's next big RPG, now due in February 2027."
+    "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+    "link": "https://arxiv.org/abs/2612.47482",
+    "blurb": "Plants decoy code to mislead automated systems that exploit binaries, a new angle on defense."
   },
   {
-    "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-    "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-    "blurb": "PlayStation users' data can feed Sony's AI training, with no dedicated way to refuse."
+    "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+    "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+    "blurb": "The designation against the studio lands just weeks before its next Metro game."
   },
   {
-    "title": "A new family of exotic particles made entirely of charm quarks",
-    "link": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
-    "blurb": "All-charm particles offer a cleaner test of how the strong force binds quarks."
+    "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+    "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+    "blurb": "Opening the code gives the stealth game a possible life after official development ended."
   },
   {
-    "title": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
-    "link": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
-    "blurb": "A museum specimen settles a long-running question about Kenya's fabled spotted lion."
+    "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+    "link": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+    "blurb": "**Problem:** Solar neutrinos almost never interact with matter, and their absorption by argon, proposed as a detection method in 1986, had no experimental evidence. **Approach:** The DEAP team searched over 800 days of data from DEAP-3600, a dark matter detector 2 km underground. They looked in an energy range where neutrino signals should outnumber background. **Result:** Six candidate events appeared where fewer than one background event was expected. The estimated interaction rate is 2.4 times the reference prediction, but with large uncertainty. **Why it matters:** Liquid-argon detectors could eventually study neutrinos from the sun and nearby supernovae in detail.\n\n**Glossary:** *Neutrino*: a nearly undetectable neutral particle. *Background*: other events that mimic the signal. *Cross section*: how likely an interaction is."
   },
   {
-    "title": "FPGA Tetris Does It All Without a CPU",
-    "link": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
-    "blurb": "The whole game runs as hardware logic, with no processor or software underneath."
+    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+    "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+    "blurb": "Corrects the record on specimens that had been classed as a fungus."
   },
   {
-    "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
-    "link": "https://kol-ot.org/en/",
-    "blurb": "Puts Hebrew vowel marking in the font itself, so it works offline."
+    "title": "Building a tiny proof checker",
+    "link": "https://bernsteinbear.com/blog/tiny-proof/",
+    "blurb": "A small build is an approachable way to see how proof checkers work."
   },
   {
-    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-    "blurb": "Problem: Privileged programs such as su let any user choose the text encoding for error messages. Approach: Wakefield researchers, using AI agents, asked for UTF-7. Converting to it turns a message's end marker into ordinary letters, so the program reads on into attacker-planted commands. Result: Root without a password on default Debian, Ubuntu Desktop, RHEL 8 and 9, Fedora and others, within seconds on Ubuntu. Alpine and most containers are unaffected. glibc's fix came out December 8; the exploit is unreleased. Why it matters: Any local account can become root, so update glibc now.\n\nGlossary: glibc: the core C library on most Linux systems. setuid: programs that run with their owner's privileges. CVE-2026-136270: this flaw's ID, nicknamed glib*hit."
+    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "link": "https://orlp.net/blog/anchorsort/",
+    "blurb": "Stable, in-place and O(n log n) is a hard combination to get in a simple sorting algorithm."
   },
   {
-    "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-    "link": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
-    "blurb": "Problem: Windows NT 4.0 had a MIPS version, but the PlayStation 2's MIPS-based chip lacks instructions NT needs, and its registers and interrupts differ. Approach: Ricardo oversaw creation of a custom firmware that acts like a BIOS, catches unsupported operations and emulates the expected processor. Drivers talk to the second processor controlling the hardware. Result: Stock NT 4.0 boots without patching and runs recompiled DOOM and Wolfenstein 3D. Code is on GitHub; you need a console and a valid NT copy. Why it matters: A thin firmware layer can replace missing hardware support without altering the operating system.\n\nGlossary: MIPS: a processor family once used in workstations. Firmware: low-level code that starts the hardware. Opcode: a single processor instruction."
+    "title": "Firecracker for macOS",
+    "link": "https://github.com/exoharness/firecracker-macos",
+    "blurb": "Brings Firecracker, the lightweight virtual machine tool built for Linux, to Macs."
   }
 ]
