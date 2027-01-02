@@ -1,52 +1,52 @@
 [
   {
-    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-    "blurb": "**Problem:** Vim reads settings called modelines from inside the files it opens. A strict mode should limit them to safe options, but terminal key-code options weren't checked properly. **Approach:** A crafted file changes how Vim interprets the terminal's automatic replies, turning them into commands. No keystroke is needed and no warning appears. **Result:** Opening the file runs the attacker's commands with your privileges. Terminal Vim before 9.2.1608 is affected; graphical Vim is not. Exploit code is public, but no attacks have been reported. **Why it matters:** Untrusted repositories and files are risky until you update.\n\n**Glossary:** *Modeline*: editor settings embedded in a file. *Key code*: the character sequence a terminal sends for a key. *CVE-2026-160591*: this flaw's ID, rated 8.5."
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "blurb": "An iPhone exploit kit built for session theft matters because stolen cookies can let attackers into accounts without a password."
   },
   {
-    "title": "Meet-in-the-Middle Preimage and Key-Recovery Attacks on AES",
-    "link": "https://arxiv.org/abs/2612.47703",
-    "blurb": "New attack work on AES, the cipher protecting most encrypted data; the title doesn't say how many rounds it reaches."
+    "title": "Winclave: Cross-Process SGX Enclave Hijacking",
+    "link": "https://arxiv.org/abs/2612.50219",
+    "blurb": "Targets SGX, Intel's hardware isolation for sensitive code, by hijacking enclaves across processes."
   },
   {
-    "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
-    "link": "https://arxiv.org/abs/2612.47482",
-    "blurb": "Plants decoy code to mislead automated systems that exploit binaries, a new angle on defense."
+    "title": "DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings",
+    "link": "https://arxiv.org/abs/2612.50466",
+    "blurb": "Knowing how addresses map to physical memory is groundwork for Rowhammer-style attacks and defenses."
   },
   {
-    "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
-    "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-    "blurb": "The designation against the studio lands just weeks before its next Metro game."
+    "title": "It's happening! Skyblivion finally has a release date",
+    "link": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+    "blurb": "The long-running fan remake of Oblivion in Skyrim's engine now has a date."
   },
   {
-    "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
-    "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-    "blurb": "Opening the code gives the stealth game a possible life after official development ended."
+    "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+    "link": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+    "blurb": "A test of how far one experienced developer can take an open-world RPG with AI tools."
   },
   {
-    "title": "Experiment finds first evidence of solar neutrino absorption on argon",
-    "link": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
-    "blurb": "**Problem:** Solar neutrinos almost never interact with matter, and their absorption by argon, proposed as a detection method in 1986, had no experimental evidence. **Approach:** The DEAP team searched over 800 days of data from DEAP-3600, a dark matter detector 2 km underground. They looked in an energy range where neutrino signals should outnumber background. **Result:** Six candidate events appeared where fewer than one background event was expected. The estimated interaction rate is 2.4 times the reference prediction, but with large uncertainty. **Why it matters:** Liquid-argon detectors could eventually study neutrinos from the sun and nearby supernovae in detail.\n\n**Glossary:** *Neutrino*: a nearly undetectable neutral particle. *Background*: other events that mimic the signal. *Cross section*: how likely an interaction is."
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "blurb": "An everyday material could stand in for quantum vortexes that are hard to study directly."
   },
   {
-    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-    "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-    "blurb": "Corrects the record on specimens that had been classed as a fungus."
+    "title": "Outperforming Rust's HashMap with 300 Lines of C",
+    "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+    "blurb": "A compact C hash table claims to beat a heavily optimized standard library one."
   },
   {
-    "title": "Building a tiny proof checker",
-    "link": "https://bernsteinbear.com/blog/tiny-proof/",
-    "blurb": "A small build is an approachable way to see how proof checkers work."
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "link": "https://ooopsie.dev/",
+    "blurb": "Lets you explore how modern processors run instructions out of order."
   },
   {
-    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-    "link": "https://orlp.net/blog/anchorsort/",
-    "blurb": "Stable, in-place and O(n log n) is a hard combination to get in a simple sorting algorithm."
+    "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+    "link": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+    "blurb": "**Problem:** When molten alloys freeze, the solid edge can form rows of fingers separated by liquid grooves so deep that microscopes can't find the bottom. **Approach:** A computer model tracks the boundary as a sharp surface. The usual method blurs it, which breaks down inside very thin grooves. **Result:** One groove grew about 5,000 times deeper than its narrowest width and stayed open. Small ripples died out, but a large enough disturbance plunged into a deep groove. The model can't show whether a groove eventually closes. **Why it matters:** Grooves affect how impurities spread in cast metals and semiconductor crystals.\n\n**Glossary:** *Directional solidification*: freezing a material steadily from one end. *Phase-field method*: simulation using a blurred boundary."
   },
   {
-    "title": "Firecracker for macOS",
-    "link": "https://github.com/exoharness/firecracker-macos",
-    "blurb": "Brings Firecracker, the lightweight virtual machine tool built for Linux, to Macs."
+    "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+    "link": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+    "blurb": "**Problem:** Instruments such as atomic force microscopes need nanoscale precision and long travel in one device. **Approach:** The team built an open-source XYZ stage measuring 21 x 21 x 40 mm, printed in PLA on a hobby printer. Magnets and a piezo actuator move it by stick-slip, driven by an Arduino Mega-based controller. **Result:** It covers about 3.7 µm in fine scanning mode or 12 mm in stepping mode. It has moved 12 kg of granite horizontally. **Why it matters:** Labs and hobbyists can build a precision stage themselves.\n\n**Glossary:** *Piezo actuator*: a part that changes length slightly under voltage. *Stick-slip*: moving slowly with friction's grip, then snapping back so the load stays put."
   }
 ]
