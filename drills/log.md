@@ -139,3 +139,4 @@
 2026-12-30 | decode-instruction | INT imm8 (CD ib) no ModRM, int 29h = __fastfail, reason code in ecx (2 = stack cookie failure, 3 = corrupt list, 7 = fatal app exit), kernel terminates without exception handlers, exception code C0000409h
 2026-12-31 | reverse-function | FNV-1a string hash loop, recognising algorithms by magic constants (811C9DC5h offset basis, 1000193h prime), xor-then-multiply (FNV-1a) vs multiply-then-xor (FNV-1), low-32-bit truncation, API-name hashing in malware
 2027-01-01 | reverse-function | recursion (function calling itself) summing a binary tree, null-pointer base case, node layout value/+8 left/+10h right, two self-calls = tree vs one pointer = list, callee-saved rbx/rsi preserved per level on the stack
+2027-01-02 | crackme | atoi decimal-parse loop (eax*10 + c - 30h) via two chained lea (x5, then x2 plus digit), converting a hex constant to decimal text, missing digit validation accepts non-digit input (3132A) and leading zeros

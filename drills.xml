@@ -1,60 +1,54 @@
-<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2027-01-01: reverse a short function</title><link></link><description># Reverse drill — 2027-01-01
+<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>Assembly Drill</title><link>https://example.com</link><description>Daily assembly drill</description><item><title>Assembly Drill 2027-01-02: mini crackme</title><link></link><description># Crackme drill — 2027-01-02
 
-Target: Windows x86-64. Write equivalent C, and name the data structure.
+Target: Windows x86-64. `rcx` points to your input string. Find a string that makes this return 1:
 
 ```
-mystery:
-    test  rcx, rcx
-    jne   work
+check:
     xor   eax, eax
-    ret
-work:
-    push  rbx
-    push  rsi
-    sub   rsp, 28h
-    mov   rbx, rcx
-    mov   esi, [rcx]
-    mov   rcx, [rbx+8]
-    call  mystery
-    add   esi, eax
-    mov   rcx, [rbx+10h]
-    call  mystery
-    add   eax, esi
-    add   rsp, 28h
-    pop   rsi
-    pop   rbx
+    jmp   test_end
+next:
+    lea   eax, [rax+rax*4]
+    lea   eax, [rdx+rax*2-30h]
+    inc   rcx
+test_end:
+    movzx edx, byte ptr [rcx]
+    test  edx, edx
+    jne   next
+    cmp   eax, 7A69h
+    sete  al
+    movzx eax, al
     ret
 ```
 
 Hints:
 
-- `rcx` is the first argument, a pointer. The return value is in `eax`.
-- What does the function call?
-- What sits at offsets 0, 8 and 10h?
+- `lea` here is just arithmetic; it reads no memory.
+- Combine the two `lea` lines. What is `eax` multiplied by?
+- Which character has ASCII code 30h?
+
+Bonus: does `3132A` pass?
 
 ---
 
 ## Answer
 
-It sums a **binary tree**, recursively:
+**`31337`**
 
-```c
-struct Node {
-    int value;           // +0
-    struct Node *left;   // +8
-    struct Node *right;  // +10h
-};
+Each pass computes `eax = eax*10 + (c - &#x27;0&#x27;)`:
 
-int mystery(struct Node *n) {
-    if (!n) return 0;
-    return n-&gt;value + mystery(n-&gt;left)
-                    + mystery(n-&gt;right);
-}
 ```
+&#x27;3&#x27; -&gt; 3
+&#x27;1&#x27; -&gt; 31
+&#x27;3&#x27; -&gt; 313
+&#x27;3&#x27; -&gt; 3133
+&#x27;7&#x27; -&gt; 31337 = 7A69h
+```
+
+Bonus: yes. `&#x27;A&#x27;` is 41h, and 41h - 30h = 17, so 3132*10 + 17 = 31337.
 
 ## Explanation
 
-- A function that calls its own address is recursive. The null test at the top is the base case that stops it.
-- Two self-calls on two pointer fields suggest a tree. One pointer field would suggest a linked list.
-- `rbx` (node) and `rsi` (running sum) must survive the calls, so each level pushes its caller&#x27;s copies onto the stack.
-</description><guid isPermaLink='false'>2027-01-01</guid><pubDate>Fri, 01 Jan 2027 02:31:04 +0000</pubDate></item></channel></rss>
+- The first `lea` makes `eax*5`. The second doubles that, adds the character, and subtracts 30h (`&#x27;0&#x27;`). This is how compilers write &quot;times 10 plus digit&quot;.
+- That pattern means text is being parsed as a decimal number, as `atoi` does. So convert the constant to decimal and type it in.
+- Nothing checks that characters are digits, so odd inputs like `3132A` slip through. Leading zeros (`031337`) work too.
+</description><guid isPermaLink='false'>2027-01-02</guid><pubDate>Sat, 02 Jan 2027 02:30:57 +0000</pubDate></item></channel></rss>
